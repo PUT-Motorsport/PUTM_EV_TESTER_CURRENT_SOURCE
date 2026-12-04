@@ -1,0 +1,8301 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7f7174ec-d21a-437c-b20e-c6dafeb03df2")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Connector:TestPoint_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint_Small"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_Small_0_1"
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_Small_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:FerriteBead_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FB"
+				(at 1.905 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "FerriteBead_Small"
+				(at 1.905 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Ferrite bead, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "L ferrite bead inductor filter"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FerriteBead_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.8288 0.2794) (xy -1.1176 1.4986) (xy 1.8288 -0.2032) (xy 1.1176 -1.4224) (xy -1.8288 0.2794)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.889) (xy 0 1.2954)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -0.7874)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FerriteBead_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0.762 0.508 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "R_Small"
+				(at 0.762 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_0_1"
+				(rectangle
+					(start -0.762 1.778)
+					(end 0.762 -1.778)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:Jumper_2_Small_Bridged"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Jumper_2_Small_Bridged"
+				(at 0 -2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Jumper, 2-pole, small symbol, bridged"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Jumper_2_Small_Bridged_0_0"
+				(circle
+					(center -1.016 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.016 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Small_Bridged_0_1"
+				(arc
+					(start -0.762 0.254)
+					(mid 0 0.5696)
+					(end 0.762 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Small_Bridged_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.27)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.27)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LM4040:LM4040"
+			(pin_names
+				(offset 0.0254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 1.27 -2.54 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "LM4040C33FTA"
+				(at -1.27 -2.54 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "Precision Micropower Shunt Voltage Reference, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode device voltage reference shunt"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LM4040_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 0 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy 0.635 0) (xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0.635 -1.27) (xy 0.635 1.27) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LM4040_1_1"
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 0 3.81 270)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MCU_ST_STM32G4:STM32G484RETx"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -15.24 46.99 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "STM32G484RETx"
+				(at 10.16 46.99 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
+				(at -15.24 -45.72 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g484re.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 512KB flash, 128KB RAM, 170 MHz, 1.71-3.6V, 52 GPIO, LQFP64"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Arm Cortex-M4 STM32G4 STM32G4x4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LQFP*10x10mm*P0.5mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "STM32G484RETx_0_1"
+				(rectangle
+					(start -15.24 -45.72)
+					(end 15.24 45.72)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "STM32G484RETx_1_1"
+				(pin power_in line
+					(at -5.08 48.26 270)
+					(length 2.54)
+					(name "VBAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -15.24 0)
+					(length 2.54)
+					(name "PC13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "RTC_OUT1" bidirectional line)
+					(alternate "RTC_TAMP1" bidirectional line)
+					(alternate "RTC_TS" bidirectional line)
+					(alternate "SYS_WKUP2" bidirectional line)
+					(alternate "TIM1_BKIN" bidirectional line)
+					(alternate "TIM1_CH1N" bidirectional line)
+					(alternate "TIM8_CH4N" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 -17.78 0)
+					(length 2.54)
+					(name "PC14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "RCC_OSC32_IN" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 -20.32 0)
+					(length 2.54)
+					(name "PC15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_EXTI15" bidirectional line)
+					(alternate "ADC2_EXTI15" bidirectional line)
+					(alternate "RCC_OSC32_OUT" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 30.48 0)
+					(length 2.54)
+					(name "PF0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_IN10" bidirectional line)
+					(alternate "I2C2_SDA" bidirectional line)
+					(alternate "I2S2_WS" bidirectional line)
+					(alternate "RCC_OSC_IN" bidirectional line)
+					(alternate "SPI2_NSS" bidirectional line)
+					(alternate "TIM1_CH3N" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 27.94 0)
+					(length 2.54)
+					(name "PF1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC2_IN10" bidirectional line)
+					(alternate "COMP3_INM" bidirectional line)
+					(alternate "I2S2_CK" bidirectional line)
+					(alternate "RCC_OSC_OUT" bidirectional line)
+					(alternate "SPI2_SCK" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 35.56 0)
+					(length 2.54)
+					(name "PG10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "DAC1_EXTI10" bidirectional line)
+					(alternate "DAC2_EXTI10" bidirectional line)
+					(alternate "DAC3_EXTI10" bidirectional line)
+					(alternate "DAC4_EXTI10" bidirectional line)
+					(alternate "RCC_MCO" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 17.78 0)
+					(length 2.54)
+					(name "PC0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_IN6" bidirectional line)
+					(alternate "ADC2_IN6" bidirectional line)
+					(alternate "COMP3_INM" bidirectional line)
+					(alternate "LPTIM1_IN1" bidirectional line)
+					(alternate "LPUART1_RX" bidirectional line)
+					(alternate "TIM1_CH1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 15.24 0)
+					(length 2.54)
+					(name "PC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_IN7" bidirectional line)
+					(alternate "ADC2_IN7" bidirectional line)
+					(alternate "COMP3_INP" bidirectional line)
+					(alternate "LPTIM1_OUT" bidirectional line)
+					(alternate "LPUART1_TX" bidirectional line)
+					(alternate "QUADSPI1_BK2_IO0" bidirectional line)
+					(alternate "SAI1_SD_A" bidirectional line)
+					(alternate "TIM1_CH2" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 12.7 0)
+					(length 2.54)
+					(name "PC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_IN8" bidirectional line)
+					(alternate "ADC2_IN8" bidirectional line)
+					(alternate "ADC3_EXTI2" bidirectional line)
+					(alternate "ADC4_EXTI2" bidirectional line)
+					(alternate "ADC5_EXTI2" bidirectional line)
+					(alternate "COMP3_OUT" bidirectional line)
+					(alternate "LPTIM1_IN2" bidirectional line)
+					(alternate "QUADSPI1_BK2_IO1" bidirectional line)
+					(alternate "TIM1_CH3" bidirectional line)
+					(alternate "TIM20_CH2" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 10.16 0)
+					(length 2.54)
+					(name "PC3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_IN9" bidirectional line)
+					(alternate "ADC2_IN9" bidirectional line)
+					(alternate "ADC3_EXTI3" bidirectional line)
+					(alternate "ADC4_EXTI3" bidirectional line)
+					(alternate "ADC5_EXTI3" bidirectional line)
+					(alternate "LPTIM1_ETR" bidirectional line)
+					(alternate "OPAMP5_VINP" bidirectional line)
+					(alternate "OPAMP5_VINP_SEC" bidirectional line)
+					(alternate "QUADSPI1_BK2_IO2" bidirectional line)
+					(alternate "SAI1_D1" bidirectional line)
+					(alternate "SAI1_SD_A" bidirectional line)
+					(alternate "TIM1_BKIN2" bidirectional line)
+					(alternate "TIM1_CH4" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 40.64 180)
+					(length 2.54)
+					(name "PA0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_IN1" bidirectional line)
+					(alternate "ADC2_IN1" bidirectional line)
+					(alternate "COMP1_INM" bidirectional line)
+					(alternate "COMP1_OUT" bidirectional line)
+					(alternate "COMP3_INP" bidirectional line)
+					(alternate "RTC_TAMP2" bidirectional line)
+					(alternate "SYS_WKUP1" bidirectional line)
+					(alternate "TIM2_CH1" bidirectional line)
+					(alternate "TIM2_ETR" bidirectional line)
+					(alternate "TIM5_CH1" bidirectional line)
+					(alternate "TIM8_BKIN" bidirectional line)
+					(alternate "TIM8_ETR" bidirectional line)
+					(alternate "USART2_CTS" bidirectional line)
+					(alternate "USART2_NSS" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 38.1 180)
+					(length 2.54)
+					(name "PA1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_IN2" bidirectional line)
+					(alternate "ADC2_IN2" bidirectional line)
+					(alternate "COMP1_INP" bidirectional line)
+					(alternate "OPAMP1_VINP" bidirectional line)
+					(alternate "OPAMP1_VINP_SEC" bidirectional line)
+					(alternate "OPAMP3_VINP" bidirectional line)
+					(alternate "OPAMP3_VINP_SEC" bidirectional line)
+					(alternate "OPAMP6_VINM" bidirectional line)
+					(alternate "OPAMP6_VINM0" bidirectional line)
+					(alternate "OPAMP6_VINM_SEC" bidirectional line)
+					(alternate "RTC_REFIN" bidirectional line)
+					(alternate "TIM15_CH1N" bidirectional line)
+					(alternate "TIM2_CH2" bidirectional line)
+					(alternate "TIM5_CH2" bidirectional line)
+					(alternate "USART2_DE" bidirectional line)
+					(alternate "USART2_RTS" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 35.56 180)
+					(length 2.54)
+					(name "PA2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_IN3" bidirectional line)
+					(alternate "ADC3_EXTI2" bidirectional line)
+					(alternate "ADC4_EXTI2" bidirectional line)
+					(alternate "ADC5_EXTI2" bidirectional line)
+					(alternate "COMP2_INM" bidirectional line)
+					(alternate "COMP2_OUT" bidirectional line)
+					(alternate "LPUART1_TX" bidirectional line)
+					(alternate "OPAMP1_VOUT" bidirectional line)
+					(alternate "QUADSPI1_BK1_NCS" bidirectional line)
+					(alternate "RCC_LSCO" bidirectional line)
+					(alternate "SYS_WKUP4" bidirectional line)
+					(alternate "TIM15_CH1" bidirectional line)
+					(alternate "TIM2_CH3" bidirectional line)
+					(alternate "TIM5_CH3" bidirectional line)
+					(alternate "UCPD1_FRSTX1" bidirectional line)
+					(alternate "UCPD1_FRSTX2" bidirectional line)
+					(alternate "USART2_TX" bidirectional line)
+				)
+				(pin power_in line
+					(at 0 -48.26 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 48.26 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 33.02 180)
+					(length 2.54)
+					(name "PA3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_IN4" bidirectional line)
+					(alternate "ADC3_EXTI3" bidirectional line)
+					(alternate "ADC4_EXTI3" bidirectional line)
+					(alternate "ADC5_EXTI3" bidirectional line)
+					(alternate "COMP2_INP" bidirectional line)
+					(alternate "LPUART1_RX" bidirectional line)
+					(alternate "OPAMP1_VINM" bidirectional line)
+					(alternate "OPAMP1_VINM0" bidirectional line)
+					(alternate "OPAMP1_VINM_SEC" bidirectional line)
+					(alternate "OPAMP1_VINP" bidirectional line)
+					(alternate "OPAMP1_VINP_SEC" bidirectional line)
+					(alternate "OPAMP5_VINM" bidirectional line)
+					(alternate "OPAMP5_VINM1" bidirectional line)
+					(alternate "OPAMP5_VINM_SEC" bidirectional line)
+					(alternate "QUADSPI1_CLK" bidirectional line)
+					(alternate "SAI1_CK1" bidirectional line)
+					(alternate "SAI1_MCLK_A" bidirectional line)
+					(alternate "TIM15_CH2" bidirectional line)
+					(alternate "TIM2_CH4" bidirectional line)
+					(alternate "TIM5_CH4" bidirectional line)
+					(alternate "USART2_RX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 30.48 180)
+					(length 2.54)
+					(name "PA4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC2_IN17" bidirectional line)
+					(alternate "COMP1_INM" bidirectional line)
+					(alternate "DAC1_OUT1" bidirectional line)
+					(alternate "I2S3_WS" bidirectional line)
+					(alternate "SAI1_FS_B" bidirectional line)
+					(alternate "SPI1_NSS" bidirectional line)
+					(alternate "SPI3_NSS" bidirectional line)
+					(alternate "TIM3_CH2" bidirectional line)
+					(alternate "USART2_CK" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 27.94 180)
+					(length 2.54)
+					(name "PA5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC2_IN13" bidirectional line)
+					(alternate "COMP2_INM" bidirectional line)
+					(alternate "DAC1_OUT2" bidirectional line)
+					(alternate "OPAMP2_VINM" bidirectional line)
+					(alternate "OPAMP2_VINM0" bidirectional line)
+					(alternate "OPAMP2_VINM_SEC" bidirectional line)
+					(alternate "SPI1_SCK" bidirectional line)
+					(alternate "TIM2_CH1" bidirectional line)
+					(alternate "TIM2_ETR" bidirectional line)
+					(alternate "UCPD1_FRSTX1" bidirectional line)
+					(alternate "UCPD1_FRSTX2" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 25.4 180)
+					(length 2.54)
+					(name "PA6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC2_IN3" bidirectional line)
+					(alternate "COMP1_OUT" bidirectional line)
+					(alternate "DAC2_OUT1" bidirectional line)
+					(alternate "LPUART1_CTS" bidirectional line)
+					(alternate "OPAMP2_VOUT" bidirectional line)
+					(alternate "QUADSPI1_BK1_IO3" bidirectional line)
+					(alternate "SPI1_MISO" bidirectional line)
+					(alternate "TIM16_CH1" bidirectional line)
+					(alternate "TIM1_BKIN" bidirectional line)
+					(alternate "TIM3_CH1" bidirectional line)
+					(alternate "TIM8_BKIN" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 22.86 180)
+					(length 2.54)
+					(name "PA7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC2_IN4" bidirectional line)
+					(alternate "COMP2_INP" bidirectional line)
+					(alternate "COMP2_OUT" bidirectional line)
+					(alternate "OPAMP1_VINP" bidirectional line)
+					(alternate "OPAMP1_VINP_SEC" bidirectional line)
+					(alternate "OPAMP2_VINP" bidirectional line)
+					(alternate "OPAMP2_VINP_SEC" bidirectional line)
+					(alternate "QUADSPI1_BK1_IO2" bidirectional line)
+					(alternate "SPI1_MOSI" bidirectional line)
+					(alternate "TIM17_CH1" bidirectional line)
+					(alternate "TIM1_CH1N" bidirectional line)
+					(alternate "TIM3_CH2" bidirectional line)
+					(alternate "TIM8_CH1N" bidirectional line)
+					(alternate "UCPD1_FRSTX1" bidirectional line)
+					(alternate "UCPD1_FRSTX2" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 7.62 0)
+					(length 2.54)
+					(name "PC4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC2_IN5" bidirectional line)
+					(alternate "I2C2_SCL" bidirectional line)
+					(alternate "QUADSPI1_BK2_IO3" bidirectional line)
+					(alternate "TIM1_ETR" bidirectional line)
+					(alternate "USART1_TX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 5.08 0)
+					(length 2.54)
+					(name "PC5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC2_IN11" bidirectional line)
+					(alternate "HRTIM1_EEV10" bidirectional line)
+					(alternate "OPAMP1_VINM" bidirectional line)
+					(alternate "OPAMP1_VINM1" bidirectional line)
+					(alternate "OPAMP1_VINM_SEC" bidirectional line)
+					(alternate "OPAMP2_VINM" bidirectional line)
+					(alternate "OPAMP2_VINM1" bidirectional line)
+					(alternate "OPAMP2_VINM_SEC" bidirectional line)
+					(alternate "SAI1_D3" bidirectional line)
+					(alternate "SYS_WKUP5" bidirectional line)
+					(alternate "TIM15_BKIN" bidirectional line)
+					(alternate "TIM1_CH4N" bidirectional line)
+					(alternate "USART1_RX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 -2.54 180)
+					(length 2.54)
+					(name "PB0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_IN15" bidirectional line)
+					(alternate "ADC3_IN12" bidirectional line)
+					(alternate "COMP4_INP" bidirectional line)
+					(alternate "HRTIM1_FLT5" bidirectional line)
+					(alternate "OPAMP2_VINP" bidirectional line)
+					(alternate "OPAMP2_VINP_SEC" bidirectional line)
+					(alternate "OPAMP3_VINP" bidirectional line)
+					(alternate "OPAMP3_VINP_SEC" bidirectional line)
+					(alternate "QUADSPI1_BK1_IO1" bidirectional line)
+					(alternate "TIM1_CH2N" bidirectional line)
+					(alternate "TIM3_CH3" bidirectional line)
+					(alternate "TIM8_CH2N" bidirectional line)
+					(alternate "UCPD1_FRSTX1" bidirectional line)
+					(alternate "UCPD1_FRSTX2" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 -5.08 180)
+					(length 2.54)
+					(name "PB1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_IN12" bidirectional line)
+					(alternate "ADC3_IN1" bidirectional line)
+					(alternate "COMP1_INP" bidirectional line)
+					(alternate "COMP4_OUT" bidirectional line)
+					(alternate "HRTIM1_SCOUT" bidirectional line)
+					(alternate "LPUART1_DE" bidirectional line)
+					(alternate "LPUART1_RTS" bidirectional line)
+					(alternate "OPAMP3_VOUT" bidirectional line)
+					(alternate "OPAMP6_VINM" bidirectional line)
+					(alternate "OPAMP6_VINM1" bidirectional line)
+					(alternate "OPAMP6_VINM_SEC" bidirectional line)
+					(alternate "QUADSPI1_BK1_IO0" bidirectional line)
+					(alternate "TIM1_CH3N" bidirectional line)
+					(alternate "TIM3_CH4" bidirectional line)
+					(alternate "TIM8_CH3N" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 -7.62 180)
+					(length 2.54)
+					(name "PB2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC2_IN12" bidirectional line)
+					(alternate "ADC3_EXTI2" bidirectional line)
+					(alternate "ADC4_EXTI2" bidirectional line)
+					(alternate "ADC5_EXTI2" bidirectional line)
+					(alternate "COMP4_INM" bidirectional line)
+					(alternate "HRTIM1_SCIN" bidirectional line)
+					(alternate "I2C3_SMBA" bidirectional line)
+					(alternate "LPTIM1_OUT" bidirectional line)
+					(alternate "OPAMP3_VINM" bidirectional line)
+					(alternate "OPAMP3_VINM0" bidirectional line)
+					(alternate "OPAMP3_VINM_SEC" bidirectional line)
+					(alternate "QUADSPI1_BK2_IO1" bidirectional line)
+					(alternate "RTC_OUT2" bidirectional line)
+					(alternate "TIM20_CH1" bidirectional line)
+					(alternate "TIM5_CH1" bidirectional line)
+				)
+				(pin power_in line
+					(at 2.54 -48.26 90)
+					(length 2.54)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 40.64 0)
+					(length 2.54)
+					(name "VREF+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "VREFBUF_OUT" bidirectional line)
+				)
+				(pin power_in line
+					(at 7.62 48.26 270)
+					(length 2.54)
+					(name "VDDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -27.94 180)
+					(length 2.54)
+					(name "PB10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "COMP5_INM" bidirectional line)
+					(alternate "DAC1_EXTI10" bidirectional line)
+					(alternate "DAC2_EXTI10" bidirectional line)
+					(alternate "DAC3_EXTI10" bidirectional line)
+					(alternate "DAC4_EXTI10" bidirectional line)
+					(alternate "HRTIM1_FLT3" bidirectional line)
+					(alternate "LPUART1_RX" bidirectional line)
+					(alternate "OPAMP3_VINM" bidirectional line)
+					(alternate "OPAMP3_VINM1" bidirectional line)
+					(alternate "OPAMP3_VINM_SEC" bidirectional line)
+					(alternate "OPAMP4_VINM" bidirectional line)
+					(alternate "OPAMP4_VINM0" bidirectional line)
+					(alternate "OPAMP4_VINM_SEC" bidirectional line)
+					(alternate "QUADSPI1_CLK" bidirectional line)
+					(alternate "SAI1_SCK_A" bidirectional line)
+					(alternate "TIM1_BKIN" bidirectional line)
+					(alternate "TIM2_CH3" bidirectional line)
+					(alternate "USART3_TX" bidirectional line)
+				)
+				(pin passive line
+					(at 0 -48.26 90)
+					(length 2.54)
+					(hide yes)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 48.26 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -30.48 180)
+					(length 2.54)
+					(name "PB11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_EXTI11" bidirectional line)
+					(alternate "ADC1_IN14" bidirectional line)
+					(alternate "ADC2_EXTI11" bidirectional line)
+					(alternate "ADC2_IN14" bidirectional line)
+					(alternate "COMP6_INP" bidirectional line)
+					(alternate "HRTIM1_FLT4" bidirectional line)
+					(alternate "LPUART1_TX" bidirectional line)
+					(alternate "OPAMP4_VINP" bidirectional line)
+					(alternate "OPAMP4_VINP_SEC" bidirectional line)
+					(alternate "OPAMP6_VOUT" bidirectional line)
+					(alternate "QUADSPI1_BK1_NCS" bidirectional line)
+					(alternate "TIM2_CH4" bidirectional line)
+					(alternate "USART3_RX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 -33.02 180)
+					(length 2.54)
+					(name "PB12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_IN11" bidirectional line)
+					(alternate "ADC4_IN3" bidirectional line)
+					(alternate "COMP7_INM" bidirectional line)
+					(alternate "FDCAN2_RX" bidirectional line)
+					(alternate "HRTIM1_CHC1" bidirectional line)
+					(alternate "I2C2_SMBA" bidirectional line)
+					(alternate "I2S2_WS" bidirectional line)
+					(alternate "LPUART1_DE" bidirectional line)
+					(alternate "LPUART1_RTS" bidirectional line)
+					(alternate "OPAMP4_VOUT" bidirectional line)
+					(alternate "OPAMP6_VINP" bidirectional line)
+					(alternate "OPAMP6_VINP_SEC" bidirectional line)
+					(alternate "SPI2_NSS" bidirectional line)
+					(alternate "TIM1_BKIN" bidirectional line)
+					(alternate "TIM5_ETR" bidirectional line)
+					(alternate "USART3_CK" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 -35.56 180)
+					(length 2.54)
+					(name "PB13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC3_IN5" bidirectional line)
+					(alternate "COMP5_INP" bidirectional line)
+					(alternate "FDCAN2_TX" bidirectional line)
+					(alternate "HRTIM1_CHC2" bidirectional line)
+					(alternate "I2S2_CK" bidirectional line)
+					(alternate "LPUART1_CTS" bidirectional line)
+					(alternate "OPAMP3_VINP" bidirectional line)
+					(alternate "OPAMP3_VINP_SEC" bidirectional line)
+					(alternate "OPAMP4_VINP" bidirectional line)
+					(alternate "OPAMP4_VINP_SEC" bidirectional line)
+					(alternate "OPAMP6_VINP" bidirectional line)
+					(alternate "OPAMP6_VINP_SEC" bidirectional line)
+					(alternate "SPI2_SCK" bidirectional line)
+					(alternate "TIM1_CH1N" bidirectional line)
+					(alternate "USART3_CTS" bidirectional line)
+					(alternate "USART3_NSS" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 -38.1 180)
+					(length 2.54)
+					(name "PB14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_IN5" bidirectional line)
+					(alternate "ADC4_IN4" bidirectional line)
+					(alternate "COMP4_OUT" bidirectional line)
+					(alternate "COMP7_INP" bidirectional line)
+					(alternate "HRTIM1_CHD1" bidirectional line)
+					(alternate "OPAMP2_VINP" bidirectional line)
+					(alternate "OPAMP2_VINP_SEC" bidirectional line)
+					(alternate "OPAMP5_VINP" bidirectional line)
+					(alternate "OPAMP5_VINP_SEC" bidirectional line)
+					(alternate "SPI2_MISO" bidirectional line)
+					(alternate "TIM15_CH1" bidirectional line)
+					(alternate "TIM1_CH2N" bidirectional line)
+					(alternate "USART3_DE" bidirectional line)
+					(alternate "USART3_RTS" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 -40.64 180)
+					(length 2.54)
+					(name "PB15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_EXTI15" bidirectional line)
+					(alternate "ADC2_EXTI15" bidirectional line)
+					(alternate "ADC2_IN15" bidirectional line)
+					(alternate "ADC4_IN5" bidirectional line)
+					(alternate "COMP3_OUT" bidirectional line)
+					(alternate "COMP6_INM" bidirectional line)
+					(alternate "HRTIM1_CHD2" bidirectional line)
+					(alternate "I2S2_SD" bidirectional line)
+					(alternate "OPAMP5_VINM" bidirectional line)
+					(alternate "OPAMP5_VINM0" bidirectional line)
+					(alternate "OPAMP5_VINM_SEC" bidirectional line)
+					(alternate "RTC_REFIN" bidirectional line)
+					(alternate "SPI2_MOSI" bidirectional line)
+					(alternate "TIM15_CH1N" bidirectional line)
+					(alternate "TIM15_CH2" bidirectional line)
+					(alternate "TIM1_CH3N" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 2.54 0)
+					(length 2.54)
+					(name "PC6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "COMP6_OUT" bidirectional line)
+					(alternate "HRTIM1_CHF1" bidirectional line)
+					(alternate "HRTIM1_EEV10" bidirectional line)
+					(alternate "I2C4_SCL" bidirectional line)
+					(alternate "I2S2_MCK" bidirectional line)
+					(alternate "TIM3_CH1" bidirectional line)
+					(alternate "TIM8_CH1" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 0 0)
+					(length 2.54)
+					(name "PC7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "COMP5_OUT" bidirectional line)
+					(alternate "HRTIM1_CHF2" bidirectional line)
+					(alternate "HRTIM1_FLT5" bidirectional line)
+					(alternate "I2C4_SDA" bidirectional line)
+					(alternate "I2S3_MCK" bidirectional line)
+					(alternate "TIM3_CH2" bidirectional line)
+					(alternate "TIM8_CH2" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 -2.54 0)
+					(length 2.54)
+					(name "PC8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "COMP7_OUT" bidirectional line)
+					(alternate "HRTIM1_CHE1" bidirectional line)
+					(alternate "I2C3_SCL" bidirectional line)
+					(alternate "TIM20_CH3" bidirectional line)
+					(alternate "TIM3_CH3" bidirectional line)
+					(alternate "TIM8_CH3" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 -5.08 0)
+					(length 2.54)
+					(name "PC9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "DAC1_EXTI9" bidirectional line)
+					(alternate "DAC2_EXTI9" bidirectional line)
+					(alternate "DAC3_EXTI9" bidirectional line)
+					(alternate "DAC4_EXTI9" bidirectional line)
+					(alternate "HRTIM1_CHE2" bidirectional line)
+					(alternate "I2C3_SDA" bidirectional line)
+					(alternate "I2S_CKIN" bidirectional line)
+					(alternate "TIM3_CH4" bidirectional line)
+					(alternate "TIM8_BKIN2" bidirectional line)
+					(alternate "TIM8_CH4" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 20.32 180)
+					(length 2.54)
+					(name "PA8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC5_IN1" bidirectional line)
+					(alternate "COMP7_OUT" bidirectional line)
+					(alternate "FDCAN3_RX" bidirectional line)
+					(alternate "HRTIM1_CHA1" bidirectional line)
+					(alternate "I2C2_SDA" bidirectional line)
+					(alternate "I2C3_SCL" bidirectional line)
+					(alternate "I2S2_MCK" bidirectional line)
+					(alternate "OPAMP5_VOUT" bidirectional line)
+					(alternate "RCC_MCO" bidirectional line)
+					(alternate "SAI1_CK2" bidirectional line)
+					(alternate "SAI1_SCK_A" bidirectional line)
+					(alternate "TIM1_CH1" bidirectional line)
+					(alternate "TIM4_ETR" bidirectional line)
+					(alternate "USART1_CK" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 17.78 180)
+					(length 2.54)
+					(name "PA9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC5_IN2" bidirectional line)
+					(alternate "COMP5_OUT" bidirectional line)
+					(alternate "DAC1_EXTI9" bidirectional line)
+					(alternate "DAC2_EXTI9" bidirectional line)
+					(alternate "DAC3_EXTI9" bidirectional line)
+					(alternate "DAC4_EXTI9" bidirectional line)
+					(alternate "HRTIM1_CHA2" bidirectional line)
+					(alternate "I2C2_SCL" bidirectional line)
+					(alternate "I2C3_SMBA" bidirectional line)
+					(alternate "I2S3_MCK" bidirectional line)
+					(alternate "SAI1_FS_A" bidirectional line)
+					(alternate "TIM15_BKIN" bidirectional line)
+					(alternate "TIM1_CH2" bidirectional line)
+					(alternate "TIM2_CH3" bidirectional line)
+					(alternate "UCPD1_DBCC1" bidirectional line)
+					(alternate "USART1_TX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 15.24 180)
+					(length 2.54)
+					(name "PA10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "COMP6_OUT" bidirectional line)
+					(alternate "CRS_SYNC" bidirectional line)
+					(alternate "DAC1_EXTI10" bidirectional line)
+					(alternate "DAC2_EXTI10" bidirectional line)
+					(alternate "DAC3_EXTI10" bidirectional line)
+					(alternate "DAC4_EXTI10" bidirectional line)
+					(alternate "HRTIM1_CHB1" bidirectional line)
+					(alternate "I2C2_SMBA" bidirectional line)
+					(alternate "SAI1_D1" bidirectional line)
+					(alternate "SAI1_SD_A" bidirectional line)
+					(alternate "SPI2_MISO" bidirectional line)
+					(alternate "TIM17_BKIN" bidirectional line)
+					(alternate "TIM1_CH3" bidirectional line)
+					(alternate "TIM2_CH4" bidirectional line)
+					(alternate "TIM8_BKIN" bidirectional line)
+					(alternate "UCPD1_DBCC2" bidirectional line)
+					(alternate "USART1_RX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 12.7 180)
+					(length 2.54)
+					(name "PA11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_EXTI11" bidirectional line)
+					(alternate "ADC2_EXTI11" bidirectional line)
+					(alternate "COMP1_OUT" bidirectional line)
+					(alternate "FDCAN1_RX" bidirectional line)
+					(alternate "HRTIM1_CHB2" bidirectional line)
+					(alternate "I2S2_SD" bidirectional line)
+					(alternate "SPI2_MOSI" bidirectional line)
+					(alternate "TIM1_BKIN2" bidirectional line)
+					(alternate "TIM1_CH1N" bidirectional line)
+					(alternate "TIM1_CH4" bidirectional line)
+					(alternate "TIM4_CH1" bidirectional line)
+					(alternate "USART1_CTS" bidirectional line)
+					(alternate "USART1_NSS" bidirectional line)
+					(alternate "USB_DM" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 10.16 180)
+					(length 2.54)
+					(name "PA12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "COMP2_OUT" bidirectional line)
+					(alternate "FDCAN1_TX" bidirectional line)
+					(alternate "HRTIM1_FLT1" bidirectional line)
+					(alternate "I2S_CKIN" bidirectional line)
+					(alternate "TIM16_CH1" bidirectional line)
+					(alternate "TIM1_CH2N" bidirectional line)
+					(alternate "TIM1_ETR" bidirectional line)
+					(alternate "TIM4_CH2" bidirectional line)
+					(alternate "USART1_DE" bidirectional line)
+					(alternate "USART1_RTS" bidirectional line)
+					(alternate "USB_DP" bidirectional line)
+				)
+				(pin passive line
+					(at 0 -48.26 90)
+					(length 2.54)
+					(hide yes)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 48.26 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 7.62 180)
+					(length 2.54)
+					(name "PA13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "I2C1_SCL" bidirectional line)
+					(alternate "I2C4_SCL" bidirectional line)
+					(alternate "IR_OUT" bidirectional line)
+					(alternate "SAI1_SD_B" bidirectional line)
+					(alternate "SYS_JTMS-SWDIO" bidirectional line)
+					(alternate "TIM16_CH1N" bidirectional line)
+					(alternate "TIM4_CH3" bidirectional line)
+					(alternate "USART3_CTS" bidirectional line)
+					(alternate "USART3_NSS" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 5.08 180)
+					(length 2.54)
+					(name "PA14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "50"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "I2C1_SDA" bidirectional line)
+					(alternate "I2C4_SMBA" bidirectional line)
+					(alternate "LPTIM1_OUT" bidirectional line)
+					(alternate "SAI1_FS_B" bidirectional line)
+					(alternate "SYS_JTCK-SWCLK" bidirectional line)
+					(alternate "TIM1_BKIN" bidirectional line)
+					(alternate "TIM8_CH2" bidirectional line)
+					(alternate "USART2_TX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 2.54 180)
+					(length 2.54)
+					(name "PA15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_EXTI15" bidirectional line)
+					(alternate "ADC2_EXTI15" bidirectional line)
+					(alternate "FDCAN3_TX" bidirectional line)
+					(alternate "HRTIM1_FLT2" bidirectional line)
+					(alternate "I2C1_SCL" bidirectional line)
+					(alternate "I2S3_WS" bidirectional line)
+					(alternate "SPI1_NSS" bidirectional line)
+					(alternate "SPI3_NSS" bidirectional line)
+					(alternate "SYS_JTDI" bidirectional line)
+					(alternate "TIM1_BKIN" bidirectional line)
+					(alternate "TIM2_CH1" bidirectional line)
+					(alternate "TIM2_ETR" bidirectional line)
+					(alternate "TIM8_CH1" bidirectional line)
+					(alternate "UART4_DE" bidirectional line)
+					(alternate "UART4_RTS" bidirectional line)
+					(alternate "USART2_RX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 -7.62 0)
+					(length 2.54)
+					(name "PC10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "52"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "DAC1_EXTI10" bidirectional line)
+					(alternate "DAC2_EXTI10" bidirectional line)
+					(alternate "DAC3_EXTI10" bidirectional line)
+					(alternate "DAC4_EXTI10" bidirectional line)
+					(alternate "HRTIM1_FLT6" bidirectional line)
+					(alternate "I2S3_CK" bidirectional line)
+					(alternate "SPI3_SCK" bidirectional line)
+					(alternate "TIM8_CH1N" bidirectional line)
+					(alternate "UART4_TX" bidirectional line)
+					(alternate "USART3_TX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 -10.16 0)
+					(length 2.54)
+					(name "PC11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "53"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC1_EXTI11" bidirectional line)
+					(alternate "ADC2_EXTI11" bidirectional line)
+					(alternate "HRTIM1_EEV2" bidirectional line)
+					(alternate "I2C3_SDA" bidirectional line)
+					(alternate "SPI3_MISO" bidirectional line)
+					(alternate "TIM8_CH2N" bidirectional line)
+					(alternate "UART4_RX" bidirectional line)
+					(alternate "USART3_RX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 -12.7 0)
+					(length 2.54)
+					(name "PC12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "54"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "HRTIM1_EEV1" bidirectional line)
+					(alternate "I2S3_SD" bidirectional line)
+					(alternate "SPI3_MOSI" bidirectional line)
+					(alternate "TIM5_CH2" bidirectional line)
+					(alternate "TIM8_CH3N" bidirectional line)
+					(alternate "UART5_TX" bidirectional line)
+					(alternate "UCPD1_FRSTX1" bidirectional line)
+					(alternate "UCPD1_FRSTX2" bidirectional line)
+					(alternate "USART3_CK" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -17.78 22.86 0)
+					(length 2.54)
+					(name "PD2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "55"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC3_EXTI2" bidirectional line)
+					(alternate "ADC4_EXTI2" bidirectional line)
+					(alternate "ADC5_EXTI2" bidirectional line)
+					(alternate "TIM3_ETR" bidirectional line)
+					(alternate "TIM8_BKIN" bidirectional line)
+					(alternate "UART5_RX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 -10.16 180)
+					(length 2.54)
+					(name "PB3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "56"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "ADC3_EXTI3" bidirectional line)
+					(alternate "ADC4_EXTI3" bidirectional line)
+					(alternate "ADC5_EXTI3" bidirectional line)
+					(alternate "CRS_SYNC" bidirectional line)
+					(alternate "FDCAN3_RX" bidirectional line)
+					(alternate "HRTIM1_EEV9" bidirectional line)
+					(alternate "HRTIM1_SCOUT" bidirectional line)
+					(alternate "I2S3_CK" bidirectional line)
+					(alternate "SAI1_SCK_B" bidirectional line)
+					(alternate "SPI1_SCK" bidirectional line)
+					(alternate "SPI3_SCK" bidirectional line)
+					(alternate "SYS_JTDO-SWO" bidirectional line)
+					(alternate "TIM2_CH2" bidirectional line)
+					(alternate "TIM3_ETR" bidirectional line)
+					(alternate "TIM4_ETR" bidirectional line)
+					(alternate "TIM8_CH1N" bidirectional line)
+					(alternate "USART2_TX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 -12.7 180)
+					(length 2.54)
+					(name "PB4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "57"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "FDCAN3_TX" bidirectional line)
+					(alternate "HRTIM1_EEV7" bidirectional line)
+					(alternate "SAI1_MCLK_B" bidirectional line)
+					(alternate "SPI1_MISO" bidirectional line)
+					(alternate "SPI3_MISO" bidirectional line)
+					(alternate "SYS_JTRST" bidirectional line)
+					(alternate "TIM16_CH1" bidirectional line)
+					(alternate "TIM17_BKIN" bidirectional line)
+					(alternate "TIM3_CH1" bidirectional line)
+					(alternate "TIM8_CH2N" bidirectional line)
+					(alternate "UART5_DE" bidirectional line)
+					(alternate "UART5_RTS" bidirectional line)
+					(alternate "UCPD1_CC2" bidirectional line)
+					(alternate "USART2_RX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 -15.24 180)
+					(length 2.54)
+					(name "PB5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "58"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "FDCAN2_RX" bidirectional line)
+					(alternate "HRTIM1_EEV6" bidirectional line)
+					(alternate "I2C1_SMBA" bidirectional line)
+					(alternate "I2C3_SDA" bidirectional line)
+					(alternate "I2S3_SD" bidirectional line)
+					(alternate "LPTIM1_IN1" bidirectional line)
+					(alternate "SAI1_SD_B" bidirectional line)
+					(alternate "SPI1_MOSI" bidirectional line)
+					(alternate "SPI3_MOSI" bidirectional line)
+					(alternate "TIM16_BKIN" bidirectional line)
+					(alternate "TIM17_CH1" bidirectional line)
+					(alternate "TIM3_CH2" bidirectional line)
+					(alternate "TIM8_CH3N" bidirectional line)
+					(alternate "UART5_CTS" bidirectional line)
+					(alternate "USART2_CK" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 -17.78 180)
+					(length 2.54)
+					(name "PB6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "59"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "COMP4_OUT" bidirectional line)
+					(alternate "FDCAN2_TX" bidirectional line)
+					(alternate "HRTIM1_EEV4" bidirectional line)
+					(alternate "HRTIM1_SCIN" bidirectional line)
+					(alternate "LPTIM1_ETR" bidirectional line)
+					(alternate "SAI1_FS_B" bidirectional line)
+					(alternate "TIM16_CH1N" bidirectional line)
+					(alternate "TIM4_CH1" bidirectional line)
+					(alternate "TIM8_BKIN2" bidirectional line)
+					(alternate "TIM8_CH1" bidirectional line)
+					(alternate "TIM8_ETR" bidirectional line)
+					(alternate "UCPD1_CC1" bidirectional line)
+					(alternate "USART1_TX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 -20.32 180)
+					(length 2.54)
+					(name "PB7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "60"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "COMP3_OUT" bidirectional line)
+					(alternate "HRTIM1_EEV3" bidirectional line)
+					(alternate "I2C1_SDA" bidirectional line)
+					(alternate "I2C4_SDA" bidirectional line)
+					(alternate "LPTIM1_IN2" bidirectional line)
+					(alternate "SYS_PVD_IN" bidirectional line)
+					(alternate "TIM17_CH1N" bidirectional line)
+					(alternate "TIM3_CH4" bidirectional line)
+					(alternate "TIM4_CH2" bidirectional line)
+					(alternate "TIM8_BKIN" bidirectional line)
+					(alternate "UART4_CTS" bidirectional line)
+					(alternate "USART1_RX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 -22.86 180)
+					(length 2.54)
+					(name "PB8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "61"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "COMP1_OUT" bidirectional line)
+					(alternate "FDCAN1_RX" bidirectional line)
+					(alternate "HRTIM1_EEV8" bidirectional line)
+					(alternate "I2C1_SCL" bidirectional line)
+					(alternate "SAI1_CK1" bidirectional line)
+					(alternate "SAI1_MCLK_A" bidirectional line)
+					(alternate "TIM16_CH1" bidirectional line)
+					(alternate "TIM1_BKIN" bidirectional line)
+					(alternate "TIM4_CH3" bidirectional line)
+					(alternate "TIM8_CH2" bidirectional line)
+					(alternate "USART3_RX" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 17.78 -25.4 180)
+					(length 2.54)
+					(name "PB9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "62"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "COMP2_OUT" bidirectional line)
+					(alternate "DAC1_EXTI9" bidirectional line)
+					(alternate "DAC2_EXTI9" bidirectional line)
+					(alternate "DAC3_EXTI9" bidirectional line)
+					(alternate "DAC4_EXTI9" bidirectional line)
+					(alternate "FDCAN1_TX" bidirectional line)
+					(alternate "HRTIM1_EEV5" bidirectional line)
+					(alternate "I2C1_SDA" bidirectional line)
+					(alternate "IR_OUT" bidirectional line)
+					(alternate "SAI1_D2" bidirectional line)
+					(alternate "SAI1_FS_A" bidirectional line)
+					(alternate "TIM17_CH1" bidirectional line)
+					(alternate "TIM1_CH3N" bidirectional line)
+					(alternate "TIM4_CH4" bidirectional line)
+					(alternate "TIM8_CH3" bidirectional line)
+					(alternate "USART3_TX" bidirectional line)
+				)
+				(pin passive line
+					(at 0 -48.26 90)
+					(length 2.54)
+					(hide yes)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "63"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 5.08 48.26 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "64"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3.3V"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3.3V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3.3V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+3.3V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3.3VA"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3.3VA"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3.3VA_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3VA_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+3.3VA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5V"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "MCU"
+		(exclude_from_sim no)
+		(at 119.888 50.292 0)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "500b1405-a2b2-4076-82db-59d89ad64a7f")
+	)
+	(text "Decoupling capacitors"
+		(exclude_from_sim no)
+		(at 176.784 31.496 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d76c6cb-aabf-4b2d-8ff2-d99f3783f8a1")
+	)
+	(junction
+		(at 124.714 56.896)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "05483352-79ea-4725-8f9a-2e7c61dae461")
+	)
+	(junction
+		(at 194.564 35.306)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06f6d2c8-bfdc-4e6b-9a0b-c61b0eb7920e")
+	)
+	(junction
+		(at 123.444 154.686)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "15be553e-6d12-4e79-9ed7-3cf0f8f874d9")
+	)
+	(junction
+		(at 169.164 35.306)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e9746d8-140b-405a-bde3-90604f8f2593")
+	)
+	(junction
+		(at 230.124 35.306)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f980ef8-6bf6-4133-8d35-188e641e9c02")
+	)
+	(junction
+		(at 181.864 46.736)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e18d660-b5e3-4f49-a450-de545d394c15")
+	)
+	(junction
+		(at 194.564 46.736)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ef17735-9b9f-49ca-af4c-5ec1bc5697de")
+	)
+	(junction
+		(at 119.634 56.896)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "61f5f750-aa47-46ca-bf6e-ceaa9a251151")
+	)
+	(junction
+		(at 181.864 35.306)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7a53a116-cd4c-449f-b121-32f9847af7fc")
+	)
+	(junction
+		(at 62.23 75.946)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9cc0e42a-c903-4fc5-bbb2-8128dbe65a69")
+	)
+	(junction
+		(at 175.514 129.286)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ddb5715-99d1-45c8-89f7-690e11e4640f")
+	)
+	(junction
+		(at 245.364 69.596)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1cbfc44-0e42-44d7-8558-e81e07ffc1a6")
+	)
+	(junction
+		(at 122.174 56.896)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae62b7e4-6677-4666-b97b-11d9f1f3d296")
+	)
+	(junction
+		(at 207.264 35.306)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6964d35-82ef-4fe9-b98c-b6e0bde8ea1f")
+	)
+	(junction
+		(at 169.164 46.736)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba8faa7f-9499-423b-b6d8-c88f694c2f86")
+	)
+	(junction
+		(at 156.464 35.306)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bfce53f8-1793-4065-84c3-57b36b1b7d19")
+	)
+	(junction
+		(at 156.464 46.736)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca69dbdb-5a66-4bed-9405-83b4e695e56f")
+	)
+	(junction
+		(at 62.23 65.786)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec7c27c6-4d8b-4235-a96c-c62831aa66c4")
+	)
+	(no_connect
+		(at 139.954 91.186)
+		(uuid "1e7182c5-e490-4325-a331-c9d563294f9e")
+	)
+	(no_connect
+		(at 139.954 93.726)
+		(uuid "2ba05103-be33-4391-83f5-d78aa5c18ae5")
+	)
+	(no_connect
+		(at 139.954 121.666)
+		(uuid "3a775e26-f1c5-475a-8e37-1b86c11ef97e")
+	)
+	(no_connect
+		(at 139.954 114.046)
+		(uuid "4d499de5-4b4e-4284-a50c-1f3294c0f875")
+	)
+	(no_connect
+		(at 139.954 119.126)
+		(uuid "4db07d36-2905-46a1-8b91-f3943dbcf03f")
+	)
+	(no_connect
+		(at 139.954 124.206)
+		(uuid "9d845c7b-ee97-4c8a-a07c-ec6077fc4160")
+	)
+	(no_connect
+		(at 139.954 103.886)
+		(uuid "a0166480-1c22-44db-8b54-caf63df57c60")
+	)
+	(no_connect
+		(at 104.394 75.946)
+		(uuid "a62e8e69-4227-4fd9-bf87-ecfa3d21945b")
+	)
+	(no_connect
+		(at 104.394 121.666)
+		(uuid "ab3bf705-e28d-413a-9096-25f99cff9060")
+	)
+	(no_connect
+		(at 139.954 126.746)
+		(uuid "bb0922aa-5aa3-4304-a63e-a80e6c71fd2c")
+	)
+	(no_connect
+		(at 104.394 124.206)
+		(uuid "c234e898-4a4d-440a-a65f-59d5711d2a0b")
+	)
+	(no_connect
+		(at 139.954 131.826)
+		(uuid "c429153e-a0e1-4ab8-a0d5-1bf2a9bcad54")
+	)
+	(no_connect
+		(at 104.394 116.586)
+		(uuid "e8e2de6c-9bfc-41e3-a6f0-d4e3a55e8bf6")
+	)
+	(no_connect
+		(at 104.394 83.566)
+		(uuid "ed1087b9-a036-4752-84fb-b656022f23ba")
+	)
+	(no_connect
+		(at 104.394 119.126)
+		(uuid "f2792070-d36b-4f7f-bd44-514dd13be529")
+	)
+	(no_connect
+		(at 104.394 126.746)
+		(uuid "f6652fc8-e6c0-43a2-a92e-5cc59ee52864")
+	)
+	(no_connect
+		(at 139.954 96.266)
+		(uuid "fa065733-a852-42bf-9b4f-63a8e9d351f1")
+	)
+	(no_connect
+		(at 104.394 114.046)
+		(uuid "fb4ed011-c70f-4fa4-a4ed-f78407621889")
+	)
+	(bus_entry
+		(at 74.422 98.806)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "055caff3-a392-45c5-987a-93b1472d3016")
+	)
+	(bus_entry
+		(at 169.418 65.786)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "066f9e50-b046-40e7-a77d-f6d6463d20e1")
+	)
+	(bus_entry
+		(at 55.626 151.638)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07f0912d-f59d-46ef-96d9-675f3ac8fab8")
+	)
+	(bus_entry
+		(at 169.418 68.326)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25396915-ff24-4a6e-8333-b7dd5ca6f13b")
+	)
+	(bus_entry
+		(at 169.418 73.406)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c3e87c2-c258-4414-9a72-0f60ddea2186")
+	)
+	(bus_entry
+		(at 74.422 93.726)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ca43c38-77a4-4861-bbf3-c9d48d9f42a3")
+	)
+	(bus_entry
+		(at 55.626 140.208)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42e67ab8-9bd8-4da2-b39e-469dbb909510")
+	)
+	(bus_entry
+		(at 55.626 144.018)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f0605db-c1d9-4f48-8b24-1f39cafee643")
+	)
+	(bus_entry
+		(at 55.626 147.828)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "574c0441-95af-4f6a-beb7-ed67f6aeebbb")
+	)
+	(bus_entry
+		(at 177.546 77.216)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fccd9bf-325f-472f-8528-7beedbd28920")
+	)
+	(bus_entry
+		(at 74.422 96.266)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6713c21f-db4f-4c63-a178-110f6de9a282")
+	)
+	(bus_entry
+		(at 160.02 139.446)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7675b8ec-dfba-4684-bd90-30bed8b5d106")
+	)
+	(bus_entry
+		(at 74.422 101.346)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b65075c-a5eb-4bed-b44a-50e5d2b97035")
+	)
+	(bus_entry
+		(at 74.422 88.646)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7befc6ae-5603-4a3a-aac4-e905ae9da759")
+	)
+	(bus_entry
+		(at 169.418 111.506)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c2e6daa-7d31-4707-9a81-43b7681455df")
+	)
+	(bus_entry
+		(at 169.418 70.866)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a087366f-9748-4aae-a595-2501ec4c98de")
+	)
+	(bus_entry
+		(at 160.02 144.526)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8033b08-b9fd-45f2-a2b0-116a6e9e2b23")
+	)
+	(bus_entry
+		(at 169.418 78.486)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b89dc952-0e89-41da-b14c-e5d10f38d723")
+	)
+	(bus_entry
+		(at 160.02 141.986)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3dac4fd-6fb8-44c6-8fbe-8a5055e9b28b")
+	)
+	(bus_entry
+		(at 160.02 147.066)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d10be832-1432-4682-80e1-501541df08fd")
+	)
+	(bus_entry
+		(at 160.02 136.906)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d96e8ba6-2c9c-4ddf-a6a2-54f4499874eb")
+	)
+	(bus_entry
+		(at 169.418 86.106)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9b322b8-eb41-4d6f-b8d1-4bb3f24512b0")
+	)
+	(bus_entry
+		(at 169.418 88.646)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb047f3a-f5a6-4c54-9b34-bcb34f954b60")
+	)
+	(bus_entry
+		(at 177.546 82.55)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee297239-2e59-4167-9ff2-1ba76ed8734d")
+	)
+	(bus_entry
+		(at 169.418 83.566)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0769a5f-2a06-485b-a1d5-4772432df8e3")
+	)
+	(bus_entry
+		(at 169.418 108.966)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4fcb25f-62a9-4547-ae4e-d6b4c76b27ab")
+	)
+	(bus
+		(pts
+			(xy 71.882 98.806) (xy 71.882 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "003bd47c-69c2-4a79-a4be-e914108d9fdc")
+	)
+	(wire
+		(pts
+			(xy 62.23 64.516) (xy 62.23 65.786)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0126725e-c08c-4ec6-9f4a-aec5459e42fd")
+	)
+	(wire
+		(pts
+			(xy 122.174 154.686) (xy 123.444 154.686)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05a2356b-1aa8-48b8-ba4d-5f2279e90bca")
+	)
+	(wire
+		(pts
+			(xy 169.164 42.926) (xy 169.164 46.736)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "072b8818-2189-4002-a41f-29bc93bff569")
+	)
+	(wire
+		(pts
+			(xy 139.954 65.786) (xy 169.418 65.786)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d000433-8d88-484c-8b48-7856a6e69878")
+	)
+	(wire
+		(pts
+			(xy 117.094 56.896) (xy 119.634 56.896)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ff6fedb-bffb-4886-86ed-6ebdad898b5c")
+	)
+	(wire
+		(pts
+			(xy 122.174 56.896) (xy 122.174 58.166)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1025080e-7972-4cd3-82b8-c259154e856f")
+	)
+	(wire
+		(pts
+			(xy 160.02 141.986) (xy 139.954 141.986)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14356dbc-a0ea-4062-bdd7-4d0227927925")
+	)
+	(wire
+		(pts
+			(xy 74.422 88.646) (xy 104.394 88.646)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14cd2f84-a1cd-498c-abaa-971147250600")
+	)
+	(wire
+		(pts
+			(xy 58.166 141.478) (xy 60.706 141.478)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15fb8082-b88b-4afa-8b2a-cc00a7ee1688")
+	)
+	(wire
+		(pts
+			(xy 92.202 91.186) (xy 104.394 91.186)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19736a5a-a268-4120-bdfa-2f5421db8924")
+	)
+	(wire
+		(pts
+			(xy 50.8 67.056) (xy 50.8 65.786)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19ea3332-a10b-4c9a-b8da-ca2a53a9acc9")
+	)
+	(wire
+		(pts
+			(xy 156.464 35.306) (xy 169.164 35.306)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a17808b-3285-45de-b62f-3090897bb991")
+	)
+	(wire
+		(pts
+			(xy 160.02 144.526) (xy 139.954 144.526)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1be346de-233e-4b61-ac0b-4100611f6524")
+	)
+	(wire
+		(pts
+			(xy 129.794 56.896) (xy 129.794 58.166)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ed4d8b9-223c-4908-982f-523aca7c9499")
+	)
+	(wire
+		(pts
+			(xy 122.174 55.626) (xy 122.174 56.896)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fa4667d-a9d2-4e2d-9c9d-afbc7a5d3c5b")
+	)
+	(wire
+		(pts
+			(xy 139.954 108.966) (xy 169.418 108.966)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2142910c-3b3d-4715-b1a0-af3d4bf2e5f2")
+	)
+	(wire
+		(pts
+			(xy 194.564 42.926) (xy 194.564 46.736)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21a35c2c-a67c-47f1-9000-1982774bf44d")
+	)
+	(wire
+		(pts
+			(xy 143.764 46.736) (xy 156.464 46.736)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24fffc0f-cc8c-414f-ad7c-1fb398aba8f1")
+	)
+	(wire
+		(pts
+			(xy 139.954 70.866) (xy 169.418 70.866)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "257fddc5-b26c-4fff-b476-2c92da0b3f6a")
+	)
+	(wire
+		(pts
+			(xy 169.926 77.216) (xy 177.546 77.216)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27646817-b010-40a0-87e4-3a6ec1c0ca4a")
+	)
+	(wire
+		(pts
+			(xy 62.23 67.056) (xy 62.23 65.786)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f6c5f79-79c3-4bb8-8ec0-8438cff80a39")
+	)
+	(wire
+		(pts
+			(xy 119.634 56.896) (xy 122.174 56.896)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3032754d-9b23-4898-8802-008a13368ea3")
+	)
+	(wire
+		(pts
+			(xy 96.774 111.506) (xy 104.394 111.506)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3150ad70-28c3-4966-a0c8-087cd5e4c953")
+	)
+	(wire
+		(pts
+			(xy 74.422 96.266) (xy 104.394 96.266)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "326136a4-587e-4d58-ae36-e28bdc46ab69")
+	)
+	(wire
+		(pts
+			(xy 139.954 88.646) (xy 169.418 88.646)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3351f79f-2fbc-4f5e-b793-19c39b9c982d")
+	)
+	(wire
+		(pts
+			(xy 123.444 154.686) (xy 123.444 155.956)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "345192e5-9006-4498-91c8-a75f226f16c2")
+	)
+	(wire
+		(pts
+			(xy 236.474 69.596) (xy 236.474 73.406)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a521608-fea7-4e52-b0af-c099d5fd68d9")
+	)
+	(bus
+		(pts
+			(xy 55.626 147.828) (xy 55.626 151.638)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48dc3cce-71e7-4f50-8104-76a9de177146")
+	)
+	(wire
+		(pts
+			(xy 58.166 149.098) (xy 60.706 149.098)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a794954-4b6d-45a0-a5c6-e7f8bc86fe63")
+	)
+	(wire
+		(pts
+			(xy 62.23 58.166) (xy 62.23 59.436)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4aef2d0e-9692-4bb9-aa31-1a368d800123")
+	)
+	(wire
+		(pts
+			(xy 139.954 134.366) (xy 156.464 134.366)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b9b803a-4c66-4a19-8e55-f7888784a62f")
+	)
+	(wire
+		(pts
+			(xy 123.444 154.686) (xy 124.714 154.686)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e84fa8c-ff94-4743-a7fd-cdb5802445c1")
+	)
+	(wire
+		(pts
+			(xy 122.174 56.896) (xy 124.714 56.896)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ed6f59f-e6b4-4497-b6f9-07f5ada18ea8")
+	)
+	(wire
+		(pts
+			(xy 207.264 35.306) (xy 194.564 35.306)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4feed794-1f19-4318-9fbd-42a03c35ada7")
+	)
+	(wire
+		(pts
+			(xy 230.124 42.926) (xy 230.124 45.466)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54d10223-6ae5-4d96-a9f8-8b1d4af8fa57")
+	)
+	(wire
+		(pts
+			(xy 50.8 75.946) (xy 62.23 75.946)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "587540de-1839-4b7a-82b9-7df352ed8f6d")
+	)
+	(wire
+		(pts
+			(xy 221.234 35.306) (xy 230.124 35.306)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5950f67e-fef0-405c-90ac-e951d3febc34")
+	)
+	(wire
+		(pts
+			(xy 181.864 35.306) (xy 194.564 35.306)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a012ecc-ef83-47ab-90d1-a2005a075fb3")
+	)
+	(wire
+		(pts
+			(xy 169.926 75.946) (xy 169.926 77.216)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d8a3e0e-40d1-4fbc-9bb8-614b269173ce")
+	)
+	(wire
+		(pts
+			(xy 139.954 78.486) (xy 169.418 78.486)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5db03d25-8215-4dc5-8177-aad6e0704a8f")
+	)
+	(wire
+		(pts
+			(xy 142.494 98.806) (xy 139.954 98.806)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e0dafe1-ee50-4eae-b229-eb7198c1b651")
+	)
+	(wire
+		(pts
+			(xy 139.954 75.946) (xy 169.926 75.946)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e5cdc75-3499-4441-9194-6632885ce4d7")
+	)
+	(wire
+		(pts
+			(xy 117.094 58.166) (xy 117.094 56.896)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "649f7533-29f7-4b93-b0f8-54901d36d008")
+	)
+	(wire
+		(pts
+			(xy 139.954 116.586) (xy 142.494 116.586)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69708ac7-f0e7-49ff-8e16-fefa41734ebe")
+	)
+	(wire
+		(pts
+			(xy 74.422 98.806) (xy 104.394 98.806)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e448779-04a3-4b3b-bb5b-bdc5b38f73a7")
+	)
+	(wire
+		(pts
+			(xy 143.764 42.926) (xy 143.764 46.736)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e5efb77-8c43-4a1d-ac6f-e4073d35e903")
+	)
+	(bus
+		(pts
+			(xy 171.958 68.326) (xy 171.958 115.316)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "722477a8-f8cf-49f8-8f94-c893d96ed8bc")
+	)
+	(wire
+		(pts
+			(xy 207.264 37.846) (xy 207.264 35.306)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "725c60ba-87fb-4f8f-92c5-98f956d70bee")
+	)
+	(bus
+		(pts
+			(xy 162.56 153.67) (xy 168.91 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72935ae8-d419-4ada-b91f-60507bd0cec4")
+	)
+	(wire
+		(pts
+			(xy 58.166 137.668) (xy 60.706 137.668)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7aef5547-e1bc-49c2-bd32-b4b8027efa23")
+	)
+	(wire
+		(pts
+			(xy 139.954 86.106) (xy 169.418 86.106)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b6d590e-5222-4c0c-a2c8-1fae2dcd60b8")
+	)
+	(wire
+		(pts
+			(xy 99.314 70.866) (xy 104.394 70.866)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bee92d7-f63a-4cb2-908a-0107f8e0e276")
+	)
+	(wire
+		(pts
+			(xy 156.464 46.736) (xy 156.464 42.926)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dbf79dd-7b2c-4b78-ac4d-16d15729202c")
+	)
+	(bus
+		(pts
+			(xy 55.626 140.208) (xy 55.626 144.018)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fcc726e-65c8-40ba-bfed-f40f5eb2e1bf")
+	)
+	(wire
+		(pts
+			(xy 143.764 35.306) (xy 156.464 35.306)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80fe3ecb-62aa-4eba-a7df-f30fa666b0f0")
+	)
+	(bus
+		(pts
+			(xy 180.086 85.344) (xy 186.436 85.344)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "858e6710-2500-475c-b0e7-be0af5529fd3")
+	)
+	(wire
+		(pts
+			(xy 139.954 68.326) (xy 169.418 68.326)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85d80aad-69fb-429f-9fb2-f9930352c253")
+	)
+	(wire
+		(pts
+			(xy 245.364 78.486) (xy 245.364 82.296)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86dd4340-6ee6-4347-86f7-53cb8c5cfd76")
+	)
+	(wire
+		(pts
+			(xy 207.264 35.306) (xy 216.154 35.306)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89be23b3-a8a7-46d3-bb35-194745bec7a6")
+	)
+	(bus
+		(pts
+			(xy 53.086 151.638) (xy 55.626 151.638)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8aa62609-a421-45a2-a1ce-dee38dacea3d")
+	)
+	(wire
+		(pts
+			(xy 245.364 69.596) (xy 254.254 69.596)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c3c72f5-916c-48ed-b5de-76baf1612b8e")
+	)
+	(wire
+		(pts
+			(xy 207.264 42.926) (xy 207.264 46.736)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90f1923d-6332-4a42-a868-d985fe7bfef3")
+	)
+	(wire
+		(pts
+			(xy 96.774 103.886) (xy 104.394 103.886)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9131d6fe-b4a2-4256-84fa-a73c4e2b77de")
+	)
+	(wire
+		(pts
+			(xy 245.364 69.596) (xy 245.364 73.406)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9597ffe3-0b93-4e72-a6f8-1e9956b1eab5")
+	)
+	(wire
+		(pts
+			(xy 207.264 46.736) (xy 194.564 46.736)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c544044-15bc-4cf0-a9f1-26be47c9115a")
+	)
+	(wire
+		(pts
+			(xy 169.164 46.736) (xy 169.164 49.276)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ecba55d-3133-491c-a5db-149eb14ad988")
+	)
+	(wire
+		(pts
+			(xy 175.514 136.906) (xy 175.514 134.366)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fe23825-9f23-4e67-8e9f-e9150dda44ea")
+	)
+	(wire
+		(pts
+			(xy 169.164 34.036) (xy 169.164 35.306)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a09b5dee-a3d5-42ef-ada0-093d8e854956")
+	)
+	(wire
+		(pts
+			(xy 181.864 42.926) (xy 181.864 46.736)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1fc7261-8959-4f18-8b6c-6351eabd55cb")
+	)
+	(wire
+		(pts
+			(xy 156.464 37.846) (xy 156.464 35.306)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a732056c-ac40-4bfc-958b-565ae784e942")
+	)
+	(bus
+		(pts
+			(xy 55.626 144.018) (xy 55.626 147.828)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9f5a088-e535-4c89-abdd-9df559bd89be")
+	)
+	(wire
+		(pts
+			(xy 181.864 35.306) (xy 181.864 37.846)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa813466-bf88-4c05-9813-0a26cce7c600")
+	)
+	(wire
+		(pts
+			(xy 139.954 139.446) (xy 160.02 139.446)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acaeb29d-c06f-4789-8441-50aa238c2084")
+	)
+	(wire
+		(pts
+			(xy 194.564 35.306) (xy 194.564 37.846)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aedbfa9e-948b-4663-a687-abac9de9fb1a")
+	)
+	(wire
+		(pts
+			(xy 160.02 147.066) (xy 139.954 147.066)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b02b6b50-2b8e-45fa-b8be-6d6e7015a4ce")
+	)
+	(wire
+		(pts
+			(xy 245.364 67.056) (xy 245.364 69.596)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b14ea415-65dd-4117-86c6-cc29567bf097")
+	)
+	(wire
+		(pts
+			(xy 236.474 78.486) (xy 236.474 82.296)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b50fed24-1bfb-4906-b73d-177f5aed28d1")
+	)
+	(wire
+		(pts
+			(xy 230.124 35.306) (xy 230.124 37.846)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5871efb-aca1-418f-b227-a858300de2e9")
+	)
+	(wire
+		(pts
+			(xy 139.954 83.566) (xy 169.418 83.566)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b84601c4-525c-4cb2-8814-5af4321e86bd")
+	)
+	(bus
+		(pts
+			(xy 71.882 91.186) (xy 71.882 98.806)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8c0ac8a-9eed-49ed-91ce-5d1fc6b7d00a")
+	)
+	(wire
+		(pts
+			(xy 181.864 46.736) (xy 169.164 46.736)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb857292-f59b-44a2-ae95-5511dfd15455")
+	)
+	(bus
+		(pts
+			(xy 71.882 109.22) (xy 61.468 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "beafede5-3e58-46e0-8300-a30561da79a1")
+	)
+	(wire
+		(pts
+			(xy 143.764 37.846) (xy 143.764 35.306)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "befe5319-c31b-4e4c-a859-ce95c5468efe")
+	)
+	(wire
+		(pts
+			(xy 62.23 74.676) (xy 62.23 75.946)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfe95d9d-cff2-4ce3-8de8-e1471795cec6")
+	)
+	(wire
+		(pts
+			(xy 50.8 65.786) (xy 62.23 65.786)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1ccd4ce-353d-474c-a24b-564ae9f05d4b")
+	)
+	(wire
+		(pts
+			(xy 50.8 72.136) (xy 50.8 75.946)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c23aecb7-f336-42af-99d8-3547fe5fd923")
+	)
+	(wire
+		(pts
+			(xy 245.364 58.166) (xy 245.364 61.976)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6d1a80f-23de-4e9b-b522-8d56b64c7ee6")
+	)
+	(wire
+		(pts
+			(xy 62.23 65.786) (xy 104.394 65.786)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cac0d327-8edb-48bb-b834-f16ee5be92da")
+	)
+	(wire
+		(pts
+			(xy 170.18 81.026) (xy 170.18 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc2ace7f-15c0-4d11-9f2c-a850cbddbde2")
+	)
+	(wire
+		(pts
+			(xy 139.954 129.286) (xy 175.514 129.286)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccff7610-071a-433d-9518-48117c24ca67")
+	)
+	(wire
+		(pts
+			(xy 194.564 46.736) (xy 181.864 46.736)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cea8f7e2-a2b7-4bf0-8fd7-70984cfd03d0")
+	)
+	(wire
+		(pts
+			(xy 74.422 101.346) (xy 104.394 101.346)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d04ab73b-2861-441e-9c38-bb292a02b4b6")
+	)
+	(bus
+		(pts
+			(xy 162.56 139.446) (xy 162.56 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d113757c-9640-4110-868b-ca96587e5f1d")
+	)
+	(bus
+		(pts
+			(xy 182.118 115.316) (xy 171.958 115.316)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1652cf2-4b8e-4a14-8608-aced444434e0")
+	)
+	(wire
+		(pts
+			(xy 74.422 93.726) (xy 104.394 93.726)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d425ca13-0d6f-4faa-80cb-55e3bc348fdc")
+	)
+	(wire
+		(pts
+			(xy 58.166 145.288) (xy 60.706 145.288)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4d96256-796e-4186-8058-6d69a4ceabc5")
+	)
+	(bus
+		(pts
+			(xy 180.086 79.756) (xy 180.086 85.344)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9c62a46-e6c0-46fb-8024-c73b44a0dd18")
+	)
+	(wire
+		(pts
+			(xy 245.364 69.596) (xy 236.474 69.596)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daac5be6-c7af-40c9-a03d-48f76aaa344c")
+	)
+	(wire
+		(pts
+			(xy 96.774 106.426) (xy 104.394 106.426)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbb23b40-d517-443a-b792-1ca9c97e1de9")
+	)
+	(wire
+		(pts
+			(xy 124.714 56.896) (xy 124.714 58.166)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de583af3-4813-4dee-9cfb-b0fd4ed0dda2")
+	)
+	(wire
+		(pts
+			(xy 119.634 56.896) (xy 119.634 58.166)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "def97616-3609-4204-a004-41c5ab7e60ec")
+	)
+	(wire
+		(pts
+			(xy 139.954 73.406) (xy 169.418 73.406)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e376cd2f-22c6-4feb-be21-e0fffdf2d73d")
+	)
+	(wire
+		(pts
+			(xy 142.494 101.346) (xy 139.954 101.346)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e494a94c-ddbf-44d9-a8dd-b83807f7462f")
+	)
+	(wire
+		(pts
+			(xy 169.164 46.736) (xy 156.464 46.736)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e60fa423-18f1-4af6-aeb7-b9cd970f6997")
+	)
+	(wire
+		(pts
+			(xy 170.18 82.55) (xy 177.546 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6f2ccca-8c73-4a9b-856a-954476c01afa")
+	)
+	(wire
+		(pts
+			(xy 96.774 108.966) (xy 104.394 108.966)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9cd14f3-5703-4c54-ba7b-571411379e8b")
+	)
+	(wire
+		(pts
+			(xy 169.164 35.306) (xy 181.864 35.306)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea09b149-1b0b-4a0f-8702-524168b76726")
+	)
+	(wire
+		(pts
+			(xy 169.164 35.306) (xy 169.164 37.846)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebc0244e-5d4d-4b20-98df-ade6f0301b25")
+	)
+	(wire
+		(pts
+			(xy 139.954 81.026) (xy 170.18 81.026)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eca7b68b-c17c-48a4-bca1-feebdd003fb4")
+	)
+	(wire
+		(pts
+			(xy 127.254 56.896) (xy 127.254 58.166)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f16e0801-513c-4cda-b027-db6778d27261")
+	)
+	(wire
+		(pts
+			(xy 139.954 111.506) (xy 169.418 111.506)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4565219-ddf6-4982-ad22-4f3e9758e54a")
+	)
+	(wire
+		(pts
+			(xy 124.714 56.896) (xy 127.254 56.896)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffad00b0-e672-4221-9ed4-7868f7bb9186")
+	)
+	(wire
+		(pts
+			(xy 139.954 136.906) (xy 160.02 136.906)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fff4880c-2f85-4aeb-a4df-1ea2fd2121d4")
+	)
+	(label "Source_17_Current"
+		(at 140.97 144.526 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "01dadf5d-c4e2-4c18-aec7-8117317063e9")
+	)
+	(label "NRST"
+		(at 254.254 69.596 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "04309266-0af6-4e3e-9956-8084ef9f3104")
+	)
+	(label "Source_19_Current"
+		(at 146.05 86.106 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0961197e-4eb3-4201-867e-f854115d2b12")
+	)
+	(label "SWO"
+		(at 60.706 145.288 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b3b1af5-6863-4f6d-8be5-1d39cd410f83")
+	)
+	(label "DEBUG_LED4"
+		(at 96.774 111.506 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0c2a7b53-d584-4ff6-b2d1-d417e1b30de5")
+	)
+	(label "Source_4_Current"
+		(at 146.304 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1591f9ba-edb5-4b85-996a-ad544fd7f4b4")
+	)
+	(label "UART_RX_PROG"
+		(at 142.494 134.366 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "174e2347-ef71-461c-b23e-e6fdc533f811")
+	)
+	(label "Source_9_Current"
+		(at 97.79 96.266 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "175fc087-30fb-40f5-94df-e1ef0d65fd16")
+	)
+	(label "SWDIO"
+		(at 60.706 137.668 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a2543a4-a924-4864-b8a5-71c026e09040")
+	)
+	(label "SWO"
+		(at 142.494 116.586 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1aa2f4f6-71e9-44d5-a6eb-98a74331859f")
+	)
+	(label "BOOT"
+		(at 158.369 129.286 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1bf43df3-98cf-4ca1-813f-332419ec8617")
+	)
+	(label "Source_3_Current"
+		(at 146.05 70.866 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "21798fb2-7ceb-4769-a437-668bc2526ae4")
+	)
+	(label "Source_6_Current"
+		(at 140.208 136.906 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "260f3d13-9e83-4141-9ad4-f9ff6c2b3c80")
+	)
+	(label "DEBUG_LED2"
+		(at 96.774 103.886 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2c4dadc4-4da2-4485-abaa-49964045e1de")
+	)
+	(label "Source_8_Current"
+		(at 146.05 78.486 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "31160760-cf31-45a9-9374-ee04fa2a27a4")
+	)
+	(label "UART_TX_PROG"
+		(at 103.886 91.186 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "348d693e-cbfc-4bdb-a9ee-0a0430f62ace")
+	)
+	(label "Source_12_Current"
+		(at 84.836 101.346 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "39b0f684-840c-472a-97f5-8886e8e25620")
+	)
+	(label "Source_20_Current"
+		(at 146.05 88.646 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e46d149-3aa9-4989-ba53-5c487cda1e8d")
+	)
+	(label "SWCLK"
+		(at 142.494 101.346 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ad972e4-6438-41bc-915c-770850a61f39")
+	)
+	(label "Source_10_Current"
+		(at 146.05 83.566 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "56dd893f-923f-492c-b350-7d53399d065c")
+	)
+	(label "DEBUG_LED1"
+		(at 96.774 106.426 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "57467e74-46e2-4538-b75d-5ef8d4168038")
+	)
+	(label "NRST"
+		(at 99.314 70.866 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60889287-fd3d-4887-8c68-bd986328081a")
+	)
+	(label "Source_16_Current"
+		(at 140.208 139.446 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63b87210-c42a-44cf-b140-87e85a3b96b8")
+	)
+	(label "NRST"
+		(at 60.706 149.098 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6b912643-c6b3-402c-926f-2b621bef4b2a")
+	)
+	(label "Source_14"
+		(at 147.32 111.506 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "730a990b-c567-434b-a7cf-c5f1f2c7e2eb")
+	)
+	(label "SWDIO"
+		(at 142.494 98.806 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7478633d-87df-49ab-94ae-934703f83a35")
+	)
+	(label "Source_2__Current"
+		(at 146.05 68.326 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "80094d16-ba4a-4b88-a8af-95fdb9da5f3a")
+	)
+	(label "Source_11_Current"
+		(at 85.09 98.806 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "83597037-8050-49b4-9d03-1c105c6a0465")
+	)
+	(label "Source_1_Current"
+		(at 146.304 65.786 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87e27f77-1c0c-4d7e-94b5-92b749c58953")
+	)
+	(label "Source_15_Current"
+		(at 140.97 141.986 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9dac0f7c-7b07-42a7-84b5-c7545703aa40")
+	)
+	(label "Source_18_Current"
+		(at 140.97 147.066 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9c9271d-e172-4234-a30c-1eee9d2cd941")
+	)
+	(label "VREF"
+		(at 69.596 65.786 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf140bc1-073d-4a00-b6e1-ddc516ba196e")
+	)
+	(label "DEBUG_LED3"
+		(at 96.774 108.966 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c2dd7623-daae-45f3-b124-ee794f3005e8")
+	)
+	(label "SWCLK"
+		(at 60.706 141.478 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c35767f0-cfd9-42bc-8235-aedb13807e07")
+	)
+	(label "Source_7_Current"
+		(at 97.536 93.726 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d1132c4e-76bf-4e45-8e65-c6c68486e1d1")
+	)
+	(label "Source_13_Current"
+		(at 147.066 108.966 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d6cfcdd7-3da0-49f4-a7ec-4e602d8deb45")
+	)
+	(label "Source_5_Current"
+		(at 85.09 88.646 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d829037c-56cd-48e5-a88e-061770201e56")
+	)
+	(hierarchical_label "{Current Values}"
+		(shape input)
+		(at 61.468 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "36e03d2d-8966-4024-8ee9-621303414399")
+	)
+	(hierarchical_label "{Current Preset Value}"
+		(shape input)
+		(at 186.436 85.344 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "42a4c278-8846-4373-9a2e-3dec6955e636")
+	)
+	(hierarchical_label "{Current Values}"
+		(shape input)
+		(at 168.91 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "439232f2-0a82-4fb9-9178-85355c76ed26")
+	)
+	(hierarchical_label "{Current Values}"
+		(shape input)
+		(at 182.118 115.316 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4be492b6-7976-4e37-8dde-9d5758d17001")
+	)
+	(hierarchical_label "{ST-LINK}"
+		(shape input)
+		(at 53.086 151.638 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9239fd79-b5d1-4e28-9415-8f057bb65c69")
+	)
+	(hierarchical_label "UART_TX_PROG"
+		(shape input)
+		(at 92.202 91.186 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9380e873-b6fe-4ce4-9e7e-44a57346de1f")
+	)
+	(hierarchical_label "UART_RX_PROG"
+		(shape input)
+		(at 156.464 134.366 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e03427e0-14ae-42f2-a735-31d35522cb2b")
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 181.864 40.386 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "045fcd98-622b-4b79-89d1-efa1caeb6243")
+		(property "Reference" "C22"
+			(at 184.404 39.7573 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 184.404 42.2973 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 181.864 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.864 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 181.864 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 181.864 40.386 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3842e5fd-15c7-4d50-bf3c-55584f681d42")
+		)
+		(pin "2"
+			(uuid "94132e5b-142c-4739-ac4f-ff0b1be69c95")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MCU_ST_STM32G4:STM32G484RETx")
+		(at 122.174 106.426 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0888d03a-a2f2-4319-9982-6c0b1251e9a4")
+		(property "Reference" "U6"
+			(at 121.158 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "STM32G484RETx"
+			(at 114.554 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
+			(at 106.934 152.146 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g484re.pdf"
+			(at 122.174 106.426 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 512KB flash, 128KB RAM, 170 MHz, 1.71-3.6V, 52 GPIO, LQFP64"
+			(at 122.174 106.426 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 122.174 106.426 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e23ef18-1092-49ed-b78d-aa7781d1565c")
+		)
+		(pin "47"
+			(uuid "dae69506-b239-4a5b-bbb9-30d2985375d4")
+		)
+		(pin "29"
+			(uuid "27750870-2a54-4e27-8b6d-964dd9fe348f")
+		)
+		(pin "24"
+			(uuid "e2f6d075-edfb-4626-ae45-3fec04f4a44a")
+			(alternate "ADC3_IN12")
+		)
+		(pin "41"
+			(uuid "5bb9b857-b0c7-40ec-b7a7-be5c948615b0")
+		)
+		(pin "57"
+			(uuid "f1dc9634-0fc3-4c77-955e-e7476df89d9e")
+		)
+		(pin "55"
+			(uuid "fb8bb457-377a-41a8-90f1-f56c9771c0d4")
+		)
+		(pin "11"
+			(uuid "ff6115bd-4869-4c7f-9695-76aa71fa96bf")
+			(alternate "ADC2_IN9")
+		)
+		(pin "39"
+			(uuid "2bdabb41-e62c-48cd-882c-6875ddc45d70")
+		)
+		(pin "22"
+			(uuid "4240be47-691f-4e5a-bfde-f07476cd0ff6")
+			(alternate "ADC2_IN5")
+		)
+		(pin "2"
+			(uuid "a3d83d2f-08ff-4fad-adbf-012f2b5bd367")
+		)
+		(pin "40"
+			(uuid "b70d7c32-e58a-4911-82de-8c7d97843fee")
+		)
+		(pin "8"
+			(uuid "c8b450b4-6415-44a9-82bc-8b5ce033bc4a")
+			(alternate "ADC1_IN6")
+		)
+		(pin "4"
+			(uuid "7f3c818d-d19a-4d69-85a6-33ad7fd44d24")
+		)
+		(pin "54"
+			(uuid "37bf3d3f-7c42-42a2-b57b-57bb6b6917c3")
+		)
+		(pin "15"
+			(uuid "6bebf66d-5f79-4de6-a899-977b45e2776d")
+		)
+		(pin "6"
+			(uuid "ae3f98c2-76b1-4623-b89f-5c013a60d895")
+			(alternate "ADC2_IN10")
+		)
+		(pin "5"
+			(uuid "a02c5612-4f00-45bd-b5eb-0a7f5447427a")
+		)
+		(pin "9"
+			(uuid "716f36b4-054e-4782-b607-45f4aee6fc3c")
+			(alternate "LPUART1_TX")
+		)
+		(pin "31"
+			(uuid "1e3a4756-a955-4cde-96a0-fbf24c3d0ee4")
+		)
+		(pin "48"
+			(uuid "bf15ad38-fac4-42c3-b2e7-aabf8e81512c")
+		)
+		(pin "12"
+			(uuid "2c2e31f1-c164-4728-91e1-bfa4f7ab739d")
+			(alternate "ADC1_IN1")
+		)
+		(pin "19"
+			(uuid "83a67c90-e3d0-45cd-b98a-75266c475e69")
+			(alternate "ADC2_IN13")
+		)
+		(pin "14"
+			(uuid "65fc11c4-cf3a-4c88-8f74-820df9496ff4")
+			(alternate "ADC1_IN3")
+		)
+		(pin "16"
+			(uuid "2bddb95a-676a-48a1-87fe-df5c03f22dfe")
+		)
+		(pin "21"
+			(uuid "98075015-3bfc-4965-9b3a-2710aca37a12")
+			(alternate "ADC2_IN4")
+		)
+		(pin "42"
+			(uuid "52653e8c-1560-44bd-ac23-74e44f24c979")
+			(alternate "ADC5_IN1")
+		)
+		(pin "28"
+			(uuid "941aaba8-921d-4515-a0e9-504b5f2ba065")
+		)
+		(pin "38"
+			(uuid "c0186845-36d8-460b-8f12-796b393e9fbc")
+		)
+		(pin "52"
+			(uuid "4bb171ad-1201-4463-999f-f7905b991608")
+		)
+		(pin "43"
+			(uuid "5509fdef-7bc9-4daf-9887-4ba86c219f84")
+			(alternate "ADC5_IN2")
+		)
+		(pin "7"
+			(uuid "8a46d640-9f1b-464c-81fb-6e293723af68")
+		)
+		(pin "44"
+			(uuid "8c5a145b-bc9b-42c5-bf56-76cba2d24437")
+		)
+		(pin "49"
+			(uuid "2fe73f8e-69b5-49ac-b782-d470556021f0")
+			(alternate "SYS_JTMS-SWDIO")
+		)
+		(pin "32"
+			(uuid "7afe1975-55f8-424e-997f-050eaf8f5eee")
+		)
+		(pin "10"
+			(uuid "6389a25f-2e61-4c0e-89ef-1773cfe0b380")
+			(alternate "ADC2_IN8")
+		)
+		(pin "64"
+			(uuid "76790583-dbda-46ac-b9f2-077a8f322988")
+		)
+		(pin "17"
+			(uuid "80824900-525d-4af5-9e0b-c42325e04580")
+			(alternate "ADC1_IN4")
+		)
+		(pin "18"
+			(uuid "9b096b6e-941f-46e2-928d-ff3dc8130dc3")
+			(alternate "DAC1_OUT1")
+		)
+		(pin "63"
+			(uuid "adbd36c0-1c41-4fff-bd44-06015c83f774")
+		)
+		(pin "27"
+			(uuid "1dcf6260-6a02-4235-8fb5-1899f82c39cf")
+		)
+		(pin "53"
+			(uuid "82c64dd5-78d4-40b0-95de-348a8b4ab036")
+		)
+		(pin "3"
+			(uuid "4510907b-8714-410b-a2f3-64827bcc3420")
+		)
+		(pin "20"
+			(uuid "91bff3d4-ba9d-4e2a-814d-ddbd7c53fd5a")
+			(alternate "DAC2_OUT1")
+		)
+		(pin "45"
+			(uuid "8cfebacb-24bb-430d-84ec-8987df8789a0")
+		)
+		(pin "50"
+			(uuid "60af7e06-7f12-463e-b6ca-54b29732052d")
+			(alternate "SYS_JTCK-SWCLK")
+		)
+		(pin "23"
+			(uuid "3565e7c2-6770-4bb5-8714-75b348dfe20c")
+			(alternate "ADC2_IN11")
+		)
+		(pin "51"
+			(uuid "bbb2b730-2660-460c-95d9-ad1568401a54")
+		)
+		(pin "26"
+			(uuid "559137a9-79e6-4165-ab28-4f46f0ca672e")
+			(alternate "ADC2_IN12")
+		)
+		(pin "46"
+			(uuid "61e88743-16df-41ae-990b-f0ff9b529042")
+		)
+		(pin "13"
+			(uuid "b2ac87c8-7486-48d6-b6a4-73c8c8f4f05c")
+			(alternate "ADC1_IN2")
+		)
+		(pin "25"
+			(uuid "a92b580f-5be5-42ae-8a2c-3a1de8ae3a2b")
+			(alternate "ADC3_IN1")
+		)
+		(pin "56"
+			(uuid "34c82a77-ac1a-4d2a-839d-9465e4b111cf")
+			(alternate "SYS_JTDO-SWO")
+		)
+		(pin "58"
+			(uuid "a95a037d-b975-42c0-89bd-1629c6a17599")
+		)
+		(pin "60"
+			(uuid "f2418fc0-0b55-4e08-b599-e22175b19976")
+		)
+		(pin "61"
+			(uuid "096457c4-4fe9-4328-ad0c-be6df4b84e09")
+		)
+		(pin "62"
+			(uuid "1eb9de30-9b6a-4b5d-a48f-8b578e65f22a")
+		)
+		(pin "30"
+			(uuid "1e7c35eb-1b76-43ea-b1f0-ad4e8b96144f")
+			(alternate "LPUART1_RX")
+		)
+		(pin "33"
+			(uuid "0c6a894e-ec98-44ee-83ef-d7f472841c21")
+			(alternate "ADC1_IN14")
+		)
+		(pin "59"
+			(uuid "2768cf7a-16d5-408e-9662-9a582afa5598")
+		)
+		(pin "34"
+			(uuid "851b6837-10d9-4dd8-8ad3-dd57e42051c6")
+			(alternate "ADC4_IN3")
+		)
+		(pin "35"
+			(uuid "3be81656-4f83-474d-a713-6a799fa555d4")
+			(alternate "ADC3_IN5")
+		)
+		(pin "36"
+			(uuid "7eb4a44f-2aa3-4e09-88a4-489540e2d1e1")
+			(alternate "ADC4_IN4")
+		)
+		(pin "37"
+			(uuid "06c2e570-fda3-4d36-8025-0f28079bca74")
+			(alternate "ADC4_IN5")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 230.124 35.306 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10e3affd-b0b7-4474-9fdf-600e5a45f8e5")
+		(property "Reference" "#PWR041"
+			(at 230.124 39.116 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 230.124 31.496 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 230.124 35.306 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 230.124 35.306 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 230.124 35.306 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "497efce5-10f0-496d-a7d9-30a0ee232eab")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 62.23 61.976 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "245f471d-b6b5-45f3-8b26-da92085ba2ed")
+		(property "Reference" "R6"
+			(at 63.5 60.706 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1k"
+			(at 63.5 63.246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 62.23 61.976 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 61.976 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 61.976 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 62.23 61.976 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7c56a5b-b279-4794-97e7-b5da717c9985")
+		)
+		(pin "2"
+			(uuid "f9ad3a78-1ec1-4a43-ae45-99e604628e7b")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 169.164 34.036 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "38aa16b4-0386-4244-b834-0a48f199f871")
+		(property "Reference" "#PWR040"
+			(at 169.164 37.846 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 169.164 30.226 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 169.164 34.036 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 169.164 34.036 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 169.164 34.036 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d27ba9e8-34b5-434d-857d-d86f588bf4b9")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 175.514 136.906 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "53b352f3-eab7-4a05-9cea-dfe8ff179296")
+		(property "Reference" "#PWR052"
+			(at 175.514 143.256 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 175.514 141.986 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.514 136.906 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.514 136.906 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.514 136.906 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "68b76f98-4dd6-452d-b0ad-e0f897d9ee4a")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 245.364 64.516 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53f9aa8a-176a-4523-86b1-c05c5f45145f")
+		(property "Reference" "R7"
+			(at 246.634 63.246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 246.634 65.786 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 245.364 64.516 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.364 64.516 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 245.364 64.516 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 245.364 64.516 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d2bf091-cc47-4fb6-9718-a49b570bbba9")
+		)
+		(pin "2"
+			(uuid "7d244aa7-148c-4539-b38a-7949a91b26bc")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 169.164 40.386 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "54ff3df4-ffcd-4865-b5b5-11f46c25221b")
+		(property "Reference" "C21"
+			(at 171.704 39.7573 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 171.704 42.2973 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 169.164 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 169.164 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 169.164 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 169.164 40.386 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cacc9574-b997-429d-99a2-3af40e11196f")
+		)
+		(pin "2"
+			(uuid "6a85fd56-0b1d-461c-b125-0cac3a9a5e44")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:FerriteBead_Small")
+		(at 218.694 35.306 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5725c9f2-4818-488f-9639-677d806309de")
+		(property "Reference" "FB10"
+			(at 218.6559 28.956 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2K@100MHz"
+			(at 218.6559 31.496 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder"
+			(at 218.694 37.084 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Fair-Rite/2508052027Y1?qs=paL1wOLBYNcCgyNDp2sTMQ%3D%3D"
+			(at 218.694 35.306 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ferrite bead, small symbol"
+			(at 218.694 35.306 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "623-2508052027Y1"
+			(at 218.694 35.306 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "614b368f-5c74-4319-8e5d-e227e2928998")
+		)
+		(pin "1"
+			(uuid "4159a3e0-3fc4-417a-8a4d-a7bec06d448d")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "FB10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 156.464 40.386 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f31a9c9-2d2c-4fc0-b744-e3476d035dc5")
+		(property "Reference" "C20"
+			(at 159.004 39.7573 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 159.004 42.2973 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 156.464 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.464 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 156.464 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 156.464 40.386 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7076ca28-94fe-4882-a5d4-b32ecbf0fa64")
+		)
+		(pin "2"
+			(uuid "d859c583-3d10-46ce-987e-5ba7fc41fc41")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 207.264 40.386 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "61343b16-7942-4913-b9d2-01eb5bc47207")
+		(property "Reference" "C24"
+			(at 209.804 39.7573 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 209.804 42.2973 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 207.264 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.264 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 207.264 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 207.264 40.386 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "759b5112-b723-400e-9869-b28022647e2e")
+		)
+		(pin "2"
+			(uuid "e178dd8e-5fdd-4ed7-a9a8-f802edf68ac9")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 62.23 75.946 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6733911b-98f4-4dad-8ad3-a9985a96f7b8")
+		(property "Reference" "#PWR048"
+			(at 62.23 82.296 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 62.23 81.026 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 75.946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 75.946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 75.946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6bfe83db-2317-438a-a1ed-8080127c422b")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR048")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 50.8 69.596 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "693479c8-e7d0-452b-9bd5-37f24f21b52e")
+		(property "Reference" "C26"
+			(at 53.34 68.9673 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 53.34 71.5073 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 50.8 69.596 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 69.596 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 69.596 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 50.8 69.596 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ccb3f8e3-db5a-42f7-b29d-e0c5aa4cad3c")
+		)
+		(pin "2"
+			(uuid "616a8398-3546-4cf9-83de-9b5f06d49641")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 62.23 58.166 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7098189e-92d1-4c0b-b696-b2913cb7ebb8")
+		(property "Reference" "#PWR046"
+			(at 62.23 61.976 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 62.23 53.086 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 58.166 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 58.166 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 58.166 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36522966-0dee-4aec-8b8f-824a71d3c059")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 245.364 82.296 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7491fd5a-752f-4407-938d-975970a737a5")
+		(property "Reference" "#PWR050"
+			(at 245.364 88.646 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 245.364 87.376 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.364 82.296 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.364 82.296 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 245.364 82.296 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "475960bd-9978-42c0-aaea-41adb47d5374")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 245.364 58.166 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "74eed799-334b-4037-8980-2f779e682a53")
+		(property "Reference" "#PWR047"
+			(at 245.364 61.976 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 245.364 54.356 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.364 58.166 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.364 58.166 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 245.364 58.166 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "74c5facc-6b68-41d2-a575-0f9251042e81")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 175.514 124.206 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "797e6587-e5d1-4cac-bebb-fa21f9281fde")
+		(property "Reference" "#PWR051"
+			(at 175.514 128.016 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 175.514 120.396 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.514 124.206 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.514 124.206 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.514 124.206 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb674429-2717-4bef-a40f-0e761bbbfb6a")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 175.514 126.746 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "91d48c42-ae31-440c-bf71-96d89c0c4502")
+		(property "Reference" "R8"
+			(at 177.419 125.476 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 177.419 128.016 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 175.514 126.746 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.514 126.746 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.514 126.746 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 175.514 126.746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b832b0ff-073f-4037-9c05-dcc1d8ac8209")
+		)
+		(pin "1"
+			(uuid "8bfd41de-feec-4702-b32a-92d7202dbf98")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 236.474 82.296 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "99e4ab2e-17bf-4d5b-ab9f-88d2be86dc6e")
+		(property "Reference" "#PWR049"
+			(at 236.474 88.646 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 236.474 87.376 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.474 82.296 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.474 82.296 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 236.474 82.296 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "feb9a92e-57a6-4b3e-9b75-a24b9131ab0f")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 123.444 155.956 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a6d47e73-c5be-4edd-9e7c-f8ec8ea1a49c")
+		(property "Reference" "#PWR053"
+			(at 123.444 162.306 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 123.444 160.401 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.444 155.956 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.444 155.956 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 123.444 155.956 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4cffb114-c609-4b11-be85-fda85d6b57f6")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 175.514 131.826 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aecdf69f-3a41-4264-944b-aaf6ad3282d2")
+		(property "Reference" "R9"
+			(at 177.419 130.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 177.419 133.096 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 175.514 131.826 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.514 131.826 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.514 131.826 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 175.514 131.826 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "831208d2-6fce-4aa4-ae04-be98d3b98e29")
+		)
+		(pin "1"
+			(uuid "8732d48e-d7fc-4b87-b105-ae95fd25fdb1")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LM4040:LM4040")
+		(at 62.23 70.866 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b338d18e-a227-4b65-bc57-cecc82280d7a")
+		(property "Reference" "U5"
+			(at 64.77 69.596 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LM4040C33FTA"
+			(at 64.77 72.136 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 67.31 70.866 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+			(at 68.58 70.866 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 70.866 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "621-LM4040C33FTA"
+			(at 62.23 70.866 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f02a7e64-2abd-41c7-a975-cb0c47462bfb")
+		)
+		(pin "2"
+			(uuid "16eace0b-fd8e-4605-ba52-d8b71a73ac6c")
+		)
+		(pin "3"
+			(uuid "8183b184-9a2c-40e5-97e8-758a14757b8b")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 143.764 40.386 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b4ebc0f1-a13d-41ae-9e89-8c7d057dacdb")
+		(property "Reference" "C19"
+			(at 146.304 39.7573 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 146.304 42.2973 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 143.764 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.764 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 143.764 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 143.764 40.386 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c7349c61-5ac9-4cf2-80c3-f3de87b6b626")
+		)
+		(pin "2"
+			(uuid "1803e086-fa35-4197-8449-bf7051859dd4")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 230.124 40.386 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c173564c-2567-46ad-ba6c-cc1ff532bd6a")
+		(property "Reference" "C25"
+			(at 232.664 39.7573 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 232.664 42.2973 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 230.124 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 230.124 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 230.124 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 230.124 40.386 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed136e38-94f7-4a08-8441-8954286a0fc3")
+		)
+		(pin "2"
+			(uuid "c9e6c5c9-1a9a-4ac1-b7bd-af67ed6fc93f")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 62.23 65.786 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce53f789-9df1-4294-99a4-2e78f2d08571")
+		(property "Reference" "TP3"
+			(at 58.42 64.516 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 63.5 67.691 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 67.31 65.786 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 65.786 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 65.786 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abf696e9-c1c8-4eda-813e-b10a9550f025")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 194.564 40.386 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d0afe8d4-7b1f-4815-a3d5-e5587e97af07")
+		(property "Reference" "C23"
+			(at 197.104 39.7573 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 197.104 42.2973 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 194.564 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.564 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 194.564 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 194.564 40.386 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7c9c79c-b1ae-4dda-a4be-3032d9452044")
+		)
+		(pin "2"
+			(uuid "fb287f16-428c-4557-9f65-6b80c873eb87")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 230.124 45.466 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d565d852-7b54-47a9-b80d-6b928583b248")
+		(property "Reference" "#PWR042"
+			(at 230.124 51.816 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 230.124 49.276 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 230.124 45.466 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 230.124 45.466 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 230.124 45.466 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "98cdf653-4533-4728-8255-fb4cbe97b8e1")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 169.164 49.276 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "de9d18b8-4b94-4f4b-9c59-0d760ffc24c0")
+		(property "Reference" "#PWR043"
+			(at 169.164 55.626 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 169.164 53.086 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 169.164 49.276 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 169.164 49.276 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 169.164 49.276 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69a68ea6-5d2f-481f-a458-5b40fb5585de")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 129.794 56.896 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e62ee886-48ca-443c-8920-b49b6c46941b")
+		(property "Reference" "#PWR045"
+			(at 129.794 60.706 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 129.794 53.086 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.794 56.896 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.794 56.896 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 129.794 56.896 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c84c2bf4-4d58-45f9-809f-d567d4157a99")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:Jumper_2_Small_Bridged")
+		(at 236.474 75.946 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec9e1a92-ef63-42ed-827a-7f323bd49d17")
+		(property "Reference" "JP2"
+			(at 228.854 74.676 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Jumper_2_Small_Bridged"
+			(at 211.074 77.216 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 236.474 75.946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.474 75.946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper, 2-pole, small symbol, bridged"
+			(at 236.474 75.946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 236.474 75.946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e638d00-bbc9-429c-8ec9-e624ed1f801e")
+		)
+		(pin "2"
+			(uuid "21e6085a-6c5d-4fa1-ba93-8c6137218e62")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 122.174 55.626 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f741800b-39ae-4357-b276-ca973bf1f3e9")
+		(property "Reference" "#PWR044"
+			(at 122.174 59.436 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 122.174 51.816 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 122.174 55.626 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 122.174 55.626 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 122.174 55.626 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a211ab30-d964-4ec2-aa07-d52a65a1af90")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 245.364 75.946 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fba2a27e-b726-4442-8938-699c5b1184e0")
+		(property "Reference" "C27"
+			(at 247.904 74.6822 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 247.904 77.2222 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 245.364 75.946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.364 75.946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 245.364 75.946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 245.364 75.946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8194357b-881e-4a4f-85c7-4e93a88258a4")
+		)
+		(pin "2"
+			(uuid "c506f716-69b1-4360-888a-e26e895cf211")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

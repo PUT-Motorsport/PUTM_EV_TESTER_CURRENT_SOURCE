@@ -270,7 +270,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "${REVISION}"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -693,7 +693,7 @@
       {
         "filename": "PUTM_EV_TESTER_CURRENT_SOURCE.kicad_sch",
         "name": "PUTM_EV_TESTER_CURRENT_SOURCE",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "b652b05a-4e3d-4ad1-b032-18886abe7d45"
       }
     ],
     "used_designators": "",
@@ -702,7 +702,11 @@
   "sheets": [
     [
       "b652b05a-4e3d-4ad1-b032-18886abe7d45",
-      ""
+      "PUTM_EV_TESTER_CURRENT_SOURCE"
+    ],
+    [
+      "8cd4f3ef-3a98-4f31-809d-057605df5c61",
+      "STM32G4"
     ]
   ],
   "text_variables": {
