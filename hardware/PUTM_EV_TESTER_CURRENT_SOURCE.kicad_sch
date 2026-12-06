@@ -11,8 +11,54 @@
 	)
 	(lib_symbols)
 	(sheet
-		(at 170.18 49.784)
-		(size 52.832 26.924)
+		(at 54.61 52.832)
+		(size 38.1 25.146)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4b11c833-8c98-4c15-8f07-af06c76b46d7")
+		(property "Sheetname" "Power"
+			(at 54.61 52.1204 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 54.61 78.5626 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 170.18 49.53)
+		(size 53.34 26.67)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -27,7 +73,7 @@
 		)
 		(uuid "8cd4f3ef-3a98-4f31-809d-057605df5c61")
 		(property "Sheetname" "STM32G4"
-			(at 170.18 49.0724 0)
+			(at 170.18 48.8184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38,7 +84,7 @@
 			)
 		)
 		(property "Sheetfile" "STM32G4.kicad_sch"
-			(at 170.18 77.2926 0)
+			(at 170.18 77.0386 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -49,7 +95,7 @@
 			)
 		)
 		(pin "UART_RX_PROG" input
-			(at 223.012 54.864 0)
+			(at 223.52 54.61 0)
 			(uuid "8c8843ad-deba-4252-970a-f0b1f3a2c359")
 			(effects
 				(font
@@ -59,7 +105,7 @@
 			)
 		)
 		(pin "UART_TX_PROG" input
-			(at 223.012 58.674 0)
+			(at 223.52 58.42 0)
 			(uuid "adac8bf9-ee9a-46f4-8daf-bacf3c2c43c6")
 			(effects
 				(font
@@ -69,7 +115,7 @@
 			)
 		)
 		(pin "{Current Preset Value}" input
-			(at 223.012 63.246 0)
+			(at 223.52 63.5 0)
 			(uuid "c91d6d1f-d9ac-4dc7-babc-6b1f7f79bc3d")
 			(effects
 				(font
@@ -79,7 +125,7 @@
 			)
 		)
 		(pin "{Current Values}" input
-			(at 223.012 68.326 0)
+			(at 223.52 68.58 0)
 			(uuid "e146a996-17a9-4339-99be-b5cb486c876d")
 			(effects
 				(font
@@ -102,6 +148,128 @@
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 116.84 53.34)
+		(size 31.75 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8d957dd9-4cdf-4fb5-9974-94b768252e40")
+		(property "Sheetname" "Connectors"
+			(at 116.84 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Connectors.kicad_sch"
+			(at 116.84 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "UART_RX_PROG" input
+			(at 148.59 58.42 0)
+			(uuid "5d51aa16-4840-495c-b40b-3b6e41577a9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_TX_PROG" input
+			(at 148.59 62.23 0)
+			(uuid "7d0a25a7-c5f8-4acb-ab59-224e4ab4d164")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{ST-LINK}" output
+			(at 148.59 69.85 0)
+			(uuid "6a540d48-a886-4eb5-999e-6ed75e91206c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 91.186 104.14)
+		(size 39.116 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cf7b52a6-2ecf-4566-bc0b-f628322d8d47")
+		(property "Sheetname" "Current Sources"
+			(at 91.186 103.4284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Current_Sources.kicad_sch"
+			(at 91.186 127.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
+					(page "5")
 				)
 			)
 		)

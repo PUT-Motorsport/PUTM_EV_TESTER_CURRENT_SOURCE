@@ -641,7 +641,40 @@
       "sort_asc": true,
       "sort_field": "Oznaczenie"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "Current Preset Value": [
+        "Preset_Current_1",
+        "Preset_Current_2"
+      ],
+      "Current Values": [
+        "Source_1_Current",
+        "Source_2_Current",
+        "Source_3_Current",
+        "Source_4_Current",
+        "Source_5_Current",
+        "Source_6_Current",
+        "Source_7_Current",
+        "Source_8_Current",
+        "Source_9_Current",
+        "Source_10_Current",
+        "Source_11_Current",
+        "Source_12_Current",
+        "Source_13_Current",
+        "Source_14_Current",
+        "Source_15_Current",
+        "Source_16_Current",
+        "Source_17_Current",
+        "Source_18_Current",
+        "Source_19_Current",
+        "Source_20_Current"
+      ],
+      "ST-LINK": [
+        "SWDIO",
+        "SWO",
+        "SWCLK",
+        "NRST"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -707,6 +740,18 @@
     [
       "8cd4f3ef-3a98-4f31-809d-057605df5c61",
       "STM32G4"
+    ],
+    [
+      "8d957dd9-4cdf-4fb5-9974-94b768252e40",
+      "Connectors"
+    ],
+    [
+      "4b11c833-8c98-4c15-8f07-af06c76b46d7",
+      "Power"
+    ],
+    [
+      "cf7b52a6-2ecf-4566-bc0b-f628322d8d47",
+      "Current Sources"
     ]
   ],
   "text_variables": {
