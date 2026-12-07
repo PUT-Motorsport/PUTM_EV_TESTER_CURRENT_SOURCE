@@ -3867,7 +3867,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 91.44) (xy 104.14 91.44)
+			(xy 90.17 91.44) (xy 104.14 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5326,7 +5326,7 @@
 		(uuid "d6cfcdd7-3da0-49f4-a7ec-4e602d8deb45")
 	)
 	(label "Source_5_Current"
-		(at 85.09 88.9 0)
+		(at 81.788 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5412,7 +5412,7 @@
 	)
 	(hierarchical_label "UART_TX_PROG"
 		(shape input)
-		(at 92.71 91.44 180)
+		(at 91.44 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)

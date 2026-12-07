@@ -1,0 +1,116 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5dbd081f-8dbe-4f68-b56b-2a3a5cfccd68")
+	(paper "A4")
+	(lib_symbols)
+	(bus
+		(pts
+			(xy 64.77 67.31) (xy 74.93 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71826e92-fb9e-48bd-a343-26c6cc3617a7")
+	)
+	(bus
+		(pts
+			(xy 64.77 58.42) (xy 74.93 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df49364f-c1fb-49a0-9937-55b82adb7616")
+	)
+	(hierarchical_label "{Current Preset Value}"
+		(shape input)
+		(at 64.77 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5092f023-d3de-4ab6-ba90-40428db09b4d")
+	)
+	(hierarchical_label "{Current Values}"
+		(shape input)
+		(at 64.77 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5cec339f-f6a0-4d09-ae6c-c7b0282c18a3")
+	)
+	(sheet
+		(at 74.93 50.8)
+		(size 41.91 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "018d76e4-3bb8-45ed-9a42-2c553c133ab8")
+		(property "Sheetname" "Sources_1_to_4"
+			(at 74.93 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sources_1_to_4.kicad_sch"
+			(at 74.93 74.7526 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{Current Preset Value}" input
+			(at 74.93 58.42 180)
+			(uuid "f1eb9583-27ec-4249-8f6e-984a5a0344fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{Current Values}" input
+			(at 74.93 67.31 180)
+			(uuid "45d68cc3-88fc-4360-be4c-b970bb0b4cc1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47"
+					(page "6")
+				)
+			)
+		)
+	)
+)
