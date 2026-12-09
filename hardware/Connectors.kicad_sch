@@ -189,7 +189,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "ESDA5V3SC5_3"
+		(symbol "Power_Protection:ESDA5V3SC5"
 			(pin_names
 				(hide yes)
 			)
@@ -198,29 +198,29 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D1"
-				(at -6.35 1.27 0)
+			(property "Reference" "D"
+				(at 7.62 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 			)
 			(property "Value" "ESDA5V3SC5"
-				(at -6.35 -1.27 0)
+				(at 7.62 0.635 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 				(at 7.62 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -232,7 +232,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.pl/datasheet/2/916/PESD4USB5BTTS_Q-3435620.pdf"
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/esda5v3sc6.pdf"
 				(at 3.175 3.175 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -244,39 +244,6 @@
 				)
 			)
 			(property "Description" "Quad TVS Diode Array, 5.3V Standoff, 4 Channels, 400W, ±30kV, SOT-23-5"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer_Part_Number" "PESD4USB5BTTS-QX"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mouser Part Number" "771-PESD4USB5BTTS-QX"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/Nexperia/PESD4USB5BTTS-QX?qs=3Rah4i%252BhyCGBzp%2FlR%252BCCbg%3D%3D"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -309,7 +276,27 @@
 					)
 				)
 			)
-			(symbol "ESDA5V3SC5_3_0_1"
+			(symbol "ESDA5V3SC5_0_0"
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "ESDA5V3SC5_0_1"
 				(rectangle
 					(start -4.445 2.54)
 					(end 6.985 -2.54)
@@ -536,49 +523,11 @@
 					)
 				)
 			)
-			(symbol "ESDA5V3SC5_3_1_0"
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 5.08 270)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "ESDA5V3SC5_3_1_1"
+			(symbol "ESDA5V3SC5_1_1"
 				(pin passive line
 					(at -2.54 5.08 270)
 					(length 2.54)
-					(name "A"
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -594,7 +543,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -5.08 90)
+					(at 0 5.08 270)
 					(length 2.54)
 					(name "K"
 						(effects
@@ -603,7 +552,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -614,7 +563,7 @@
 				(pin passive line
 					(at 2.54 5.08 270)
 					(length 2.54)
-					(name "A"
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -630,10 +579,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -5.08 90)
+					(at 5.08 5.08 270)
 					(length 2.54)
-					(hide yes)
-					(name "NC"
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -651,36 +599,35 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Samacsys_kicad_sym:FTSH-107-01-L-D-K"
-			(pin_names
-				(hide yes)
-			)
+		(symbol "Tester:FTSH-107-01-L-D-K"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 13.97 0)
+				(at 19.05 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 				)
 			)
 			(property "Value" "FTSH-107-01-L-D-K"
-				(at 0 11.43 0)
+				(at 19.05 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 				)
 			)
-			(property "Footprint" "Samacsys:FTSH-107-XX-YYY-D-K"
+			(property "Footprint" "FTSH-107-XX-YYY-D-K"
 				(at 19.05 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -692,7 +639,7 @@
 					(justify left top)
 				)
 			)
-			(property "Datasheet" "http://suddendocs.samtec.com/prints/ftsh-1xx-xx-xxx-d-xxx-xx-mkt.pdf"
+			(property "Datasheet" ""
 				(at 19.05 -194.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -777,8 +724,8 @@
 			)
 			(symbol "FTSH-107-01-L-D-K_1_1"
 				(rectangle
-					(start -2.54 8.89)
-					(end 2.54 -8.89)
+					(start 5.08 2.54)
+					(end 17.78 -17.78)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -787,164 +734,10 @@
 						(type background)
 					)
 				)
-				(rectangle
-					(start -2.54 7.747)
-					(end -1.27 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -2.54 5.207)
-					(end -1.27 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -2.54 2.667)
-					(end -1.27 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -2.54 0.127)
-					(end -1.27 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -2.54 -2.413)
-					(end -1.27 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -2.54 -4.953)
-					(end -1.27 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -2.54 -7.493)
-					(end -1.27 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 7.747)
-					(end 1.27 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 5.207)
-					(end 1.27 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 2.667)
-					(end 1.27 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 0.127)
-					(end 1.27 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 -2.413)
-					(end 1.27 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 -4.953)
-					(end 1.27 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 -7.493)
-					(end 1.27 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(pin passive line
-					(at -6.35 7.62 0)
-					(length 3.81)
-					(name "Pin_1"
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -960,9 +753,9 @@
 					)
 				)
 				(pin passive line
-					(at 6.35 7.62 180)
-					(length 3.81)
-					(name "Pin_2"
+					(at 22.86 0 180)
+					(length 5.08)
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -978,9 +771,9 @@
 					)
 				)
 				(pin passive line
-					(at -6.35 5.08 0)
-					(length 3.81)
-					(name "Pin_3"
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -996,9 +789,9 @@
 					)
 				)
 				(pin passive line
-					(at 6.35 5.08 180)
-					(length 3.81)
-					(name "Pin_4"
+					(at 22.86 -2.54 180)
+					(length 5.08)
+					(name "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1014,9 +807,9 @@
 					)
 				)
 				(pin passive line
-					(at -6.35 2.54 0)
-					(length 3.81)
-					(name "Pin_5"
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1032,9 +825,9 @@
 					)
 				)
 				(pin passive line
-					(at 6.35 2.54 180)
-					(length 3.81)
-					(name "Pin_6"
+					(at 22.86 -5.08 180)
+					(length 5.08)
+					(name "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1050,9 +843,9 @@
 					)
 				)
 				(pin passive line
-					(at -6.35 0 0)
-					(length 3.81)
-					(name "Pin_7"
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1068,9 +861,9 @@
 					)
 				)
 				(pin passive line
-					(at 6.35 0 180)
-					(length 3.81)
-					(name "Pin_8"
+					(at 22.86 -7.62 180)
+					(length 5.08)
+					(name "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1086,9 +879,9 @@
 					)
 				)
 				(pin passive line
-					(at -6.35 -2.54 0)
-					(length 3.81)
-					(name "Pin_9"
+					(at 0 -10.16 0)
+					(length 5.08)
+					(name "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1104,9 +897,9 @@
 					)
 				)
 				(pin passive line
-					(at 6.35 -2.54 180)
-					(length 3.81)
-					(name "Pin_10"
+					(at 22.86 -10.16 180)
+					(length 5.08)
+					(name "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1122,9 +915,9 @@
 					)
 				)
 				(pin passive line
-					(at -6.35 -5.08 0)
-					(length 3.81)
-					(name "Pin_11"
+					(at 0 -12.7 0)
+					(length 5.08)
+					(name "11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1140,9 +933,9 @@
 					)
 				)
 				(pin passive line
-					(at 6.35 -5.08 180)
-					(length 3.81)
-					(name "Pin_12"
+					(at 22.86 -12.7 180)
+					(length 5.08)
+					(name "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1158,9 +951,9 @@
 					)
 				)
 				(pin passive line
-					(at -6.35 -7.62 0)
-					(length 3.81)
-					(name "Pin_13"
+					(at 0 -15.24 0)
+					(length 5.08)
+					(name "13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1176,9 +969,9 @@
 					)
 				)
 				(pin passive line
-					(at 6.35 -7.62 180)
-					(length 3.81)
-					(name "Pin_14"
+					(at 22.86 -15.24 180)
+					(length 5.08)
+					(name "14"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1466,7 +1259,7 @@
 		(uuid "39dcf39a-99b7-4c0c-acd5-b32f6c9eaccd")
 	)
 	(no_connect
-		(at 146.05 52.07)
+		(at 156.21 52.07)
 		(uuid "9593c9ed-1c8a-4ed0-8646-d780584311c0")
 	)
 	(no_connect
@@ -1474,7 +1267,7 @@
 		(uuid "9d3ebc41-d14a-45e1-909f-7282f1142371")
 	)
 	(no_connect
-		(at 146.05 62.23)
+		(at 156.21 62.23)
 		(uuid "ec6c0a92-f6a9-4d21-b132-72a978f4d42a")
 	)
 	(no_connect
@@ -1482,7 +1275,7 @@
 		(uuid "f98b3cd3-0daa-4381-bf7b-f3166782de1a")
 	)
 	(bus_entry
-		(at 166.37 57.15)
+		(at 176.53 57.15)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
@@ -1491,7 +1284,7 @@
 		(uuid "5e8e4940-afbf-4df7-9ad6-beab48a2873a")
 	)
 	(bus_entry
-		(at 166.37 62.23)
+		(at 176.53 62.23)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
@@ -1500,7 +1293,7 @@
 		(uuid "b52c6c7c-aaf9-4a35-8079-064c05e83d9a")
 	)
 	(bus_entry
-		(at 166.37 67.31)
+		(at 176.53 67.31)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
@@ -1509,7 +1302,7 @@
 		(uuid "c436e5f1-18b5-48e7-bf9a-942325bcf401")
 	)
 	(bus_entry
-		(at 166.37 59.69)
+		(at 176.53 59.69)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
@@ -1529,7 +1322,7 @@
 	)
 	(bus
 		(pts
-			(xy 166.37 67.31) (xy 166.37 68.58)
+			(xy 176.53 67.31) (xy 176.53 68.58)
 		)
 		(stroke
 			(width 0)
@@ -1569,7 +1362,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 64.77) (xy 163.83 64.77)
+			(xy 156.21 64.77) (xy 173.99 64.77)
 		)
 		(stroke
 			(width 0)
@@ -1627,9 +1420,19 @@
 		)
 		(uuid "709feb3c-2f62-484c-b95c-5ea6e0eabb75")
 	)
+	(wire
+		(pts
+			(xy 158.75 67.31) (xy 156.21 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74be12bb-b400-4ffe-92e5-819446d26d6d")
+	)
 	(bus
 		(pts
-			(xy 166.37 57.15) (xy 166.37 59.69)
+			(xy 176.53 57.15) (xy 176.53 59.69)
 		)
 		(stroke
 			(width 0)
@@ -1639,7 +1442,7 @@
 	)
 	(bus
 		(pts
-			(xy 166.37 59.69) (xy 166.37 62.23)
+			(xy 176.53 59.69) (xy 176.53 62.23)
 		)
 		(stroke
 			(width 0)
@@ -1649,7 +1452,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 59.69) (xy 163.83 59.69)
+			(xy 156.21 59.69) (xy 173.99 59.69)
 		)
 		(stroke
 			(width 0)
@@ -1669,7 +1472,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 57.15) (xy 163.83 57.15)
+			(xy 156.21 57.15) (xy 173.99 57.15)
 		)
 		(stroke
 			(width 0)
@@ -1709,7 +1512,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 54.61) (xy 163.83 54.61)
+			(xy 156.21 54.61) (xy 173.99 54.61)
 		)
 		(stroke
 			(width 0)
@@ -1719,7 +1522,7 @@
 	)
 	(bus
 		(pts
-			(xy 166.37 68.58) (xy 173.99 68.58)
+			(xy 176.53 68.58) (xy 184.15 68.58)
 		)
 		(stroke
 			(width 0)
@@ -1729,7 +1532,7 @@
 	)
 	(bus
 		(pts
-			(xy 166.37 62.23) (xy 166.37 67.31)
+			(xy 176.53 62.23) (xy 176.53 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1766,16 +1569,6 @@
 			(type default)
 		)
 		(uuid "d81e0564-d4cc-4c11-9bf8-a253e9ce2b05")
-	)
-	(wire
-		(pts
-			(xy 146.05 67.31) (xy 148.59 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9bbd461-8dfc-4569-bc6d-81496cd0e821")
 	)
 	(wire
 		(pts
@@ -1828,7 +1621,7 @@
 		(uuid "ff6b35c6-50e6-4c6d-9584-b82174b6cea1")
 	)
 	(label "SWDIO"
-		(at 147.32 54.61 0)
+		(at 157.48 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1848,7 +1641,7 @@
 		(uuid "1729e50b-90b8-46a2-9ec5-dcdeecc2c1e8")
 	)
 	(label "SWO"
-		(at 147.32 59.69 0)
+		(at 157.48 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1878,7 +1671,7 @@
 		(uuid "b709fdce-f7f2-45cb-9094-76fdbc04877e")
 	)
 	(label "NRST"
-		(at 147.32 64.77 0)
+		(at 157.48 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1888,7 +1681,7 @@
 		(uuid "c3e7586f-4cc5-4c39-afc8-950687fe3a68")
 	)
 	(label "SWCLK"
-		(at 147.32 57.15 0)
+		(at 157.48 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1929,7 +1722,7 @@
 	)
 	(hierarchical_label "UART_TX_PROG"
 		(shape input)
-		(at 148.59 67.31 0)
+		(at 158.75 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1940,7 +1733,7 @@
 	)
 	(hierarchical_label "{ST-LINK}"
 		(shape output)
-		(at 173.99 68.58 0)
+		(at 184.15 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1961,7 +1754,6 @@
 		(uuid "f2942c75-bd8e-46d5-b05b-32e9cffb0924")
 	)
 	(symbol
-		(lib_name "ESDA5V3SC5_3")
 		(lib_id "Power_Protection:ESDA5V3SC5")
 		(at 171.45 114.3 0)
 		(unit 1)
@@ -1994,7 +1786,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 			(at 179.07 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2006,7 +1798,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "www.ti.com/lit/gpn/esds302"
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/esda5v3sc6.pdf"
 			(at 174.625 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -2017,7 +1809,7 @@
 				)
 			)
 		)
-		(property "Description" "ESD Protection Diodes / TVS Diodes Quad 2.3-pF 3.6-V +/-30-kV ESD protect"
+		(property "Description" "Quad TVS Diode Array, 5.3V Standoff, 4 Channels, 400W, ±30kV, SOT-23-5"
 			(at 171.45 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2107,9 +1899,6 @@
 		)
 		(pin "5"
 			(uuid "ecdc9d86-d5b0-4624-aa4e-ed0755ddee98")
-		)
-		(pin "6"
-			(uuid "af2d615c-d35c-414d-b304-b6e7e8cb63f7")
 		)
 		(instances
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
@@ -2354,7 +2143,6 @@
 		)
 	)
 	(symbol
-		(lib_name "ESDA5V3SC5_3")
 		(lib_id "Power_Protection:ESDA5V3SC5")
 		(at 127 106.68 0)
 		(unit 1)
@@ -2387,7 +2175,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 			(at 134.62 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -2399,7 +2187,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "www.ti.com/lit/gpn/esds302"
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/esda5v3sc6.pdf"
 			(at 130.175 103.505 0)
 			(hide yes)
 			(show_name no)
@@ -2410,7 +2198,7 @@
 				)
 			)
 		)
-		(property "Description" "ESD Protection Diodes / TVS Diodes Quad 2.3-pF 3.6-V +/-30-kV ESD protect"
+		(property "Description" "Quad TVS Diode Array, 5.3V Standoff, 4 Channels, 400W, ±30kV, SOT-23-5"
 			(at 127 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2500,9 +2288,6 @@
 		)
 		(pin "5"
 			(uuid "bae8fe36-54bc-44b2-aba6-21180c753bf6")
-		)
-		(pin "6"
-			(uuid "0af0bb7e-3575-422d-b908-e60e781827f8")
 		)
 		(instances
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
@@ -2775,8 +2560,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Samacsys_kicad_sym:FTSH-107-01-L-D-K")
-		(at 139.7 59.69 0)
+		(lib_id "Tester:FTSH-107-01-L-D-K")
+		(at 133.35 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2786,7 +2571,7 @@
 		(dnp no)
 		(uuid "f8105739-3e0f-450f-9d63-fb3f6e4007f5")
 		(property "Reference" "J3"
-			(at 139.7 45.72 0)
+			(at 146.05 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2796,7 +2581,7 @@
 			)
 		)
 		(property "Value" "FTSH-107-01-L-D-K"
-			(at 139.7 48.26 0)
+			(at 146.05 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2805,8 +2590,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Samacsys:FTSH-107-XX-YYY-D-K"
-			(at 158.75 154.61 0)
+		(property "Footprint" "Tester:FTSH-107-XX-YYY-D-K"
+			(at 152.4 146.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2818,7 +2603,7 @@
 			)
 		)
 		(property "Datasheet" "http://suddendocs.samtec.com/prints/ftsh-1xx-xx-xxx-d-xxx-xx-mkt.pdf"
-			(at 158.75 254.61 0)
+			(at 152.4 246.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2830,7 +2615,7 @@
 			)
 		)
 		(property "Description" "14 Position, High Reliability Header Strips, 0.050&quot; pitch"
-			(at 139.7 59.69 0)
+			(at 133.35 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2841,7 +2626,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 158.75 454.61 0)
+			(at 152.4 446.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2853,7 +2638,7 @@
 			)
 		)
 		(property "Mouser Part Number" "200-FTSH10701LDK"
-			(at 158.75 554.61 0)
+			(at 152.4 546.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2865,7 +2650,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samtec/FTSH-107-01-L-D-K?qs=%252BZP6%2F%252BtExtDf9U3LcTl7MA%3D%3D"
-			(at 158.75 654.61 0)
+			(at 152.4 646.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2877,7 +2662,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "SAMTEC"
-			(at 158.75 754.61 0)
+			(at 152.4 746.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2889,7 +2674,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "FTSH-107-01-L-D-K"
-			(at 158.75 854.61 0)
+			(at 152.4 846.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2901,7 +2686,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 139.7 59.69 0)
+			(at 133.35 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2912,7 +2697,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 139.7 59.69 0)
+			(at 133.35 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2923,7 +2708,7 @@
 			)
 		)
 		(property "DigiKey Part Number" ""
-			(at 139.7 59.69 0)
+			(at 133.35 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

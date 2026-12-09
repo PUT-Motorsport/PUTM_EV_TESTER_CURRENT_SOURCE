@@ -508,243 +508,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Tester:865080457015"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 8.89 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "865080457015"
-				(at 8.89 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "CAPAE1030X1050N"
-				(at 8.89 -96.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" ""
-				(at 8.89 -196.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" "WCAP-ASLI Aluminum Electrolytic Capacitors ASEF105471M025DVCTEB000; SMT V-Chip; 470 F +/- 20%; 25 V(DC); 2000 h; -55C / +105C; size DxL 10.0 x 10.5; Max. Iripple 650 mA @100 kHz; LC 117.5 A; DF 14 %"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "10.5"
-				(at 8.89 -396.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" "710-865080457015"
-				(at 8.89 -496.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/865080457015?qs=0KOYDY2FL2%252BEKTJa1jxjAQ%3D%3D"
-				(at 8.89 -596.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Name" "Wurth Elektronik"
-				(at 8.89 -696.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "865080457015"
-				(at 8.89 -796.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "865080457015_1_1"
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.064 1.778) (xy 4.064 0.762)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.572 1.27) (xy 3.556 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 5.08 2.54)
-					(end 5.842 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 7.62 -2.54) (xy 6.858 -2.54) (xy 6.858 2.54) (xy 7.62 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 10.16 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 0 180)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Tester:AL8843QSP-13"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2074,12 +1837,6 @@
 		(uuid "2b9ead1c-5cbc-4399-84a8-0f935f4d93d9")
 	)
 	(junction
-		(at 134.62 30.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2f8f2037-e9fc-4f4b-88df-1895801df5e5")
-	)
-	(junction
 		(at 152.4 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2162,6 +1919,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78a29c73-d712-4b83-8cc3-3e2587b41492")
+	)
+	(junction
+		(at 135.89 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7993015d-f86a-448a-b72a-86a41c50e8df")
 	)
 	(junction
 		(at 134.62 76.2)
@@ -2451,6 +2214,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 119.38) (xy 45.72 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09eb55f8-c858-4cf5-87aa-3b4bd64d656e")
+	)
+	(wire
+		(pts
 			(xy 35.56 142.24) (xy 45.72 142.24)
 		)
 		(stroke
@@ -2478,16 +2251,6 @@
 			(type default)
 		)
 		(uuid "123ba871-7446-4149-ae80-22f8db2d83e2")
-	)
-	(wire
-		(pts
-			(xy 45.72 137.16) (xy 45.72 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12aa03bb-86cd-4d33-bd8a-822ceb0a75de")
 	)
 	(wire
 		(pts
@@ -2548,6 +2311,16 @@
 			(type default)
 		)
 		(uuid "17bda73b-08b9-4d6e-9ed4-7c04fcb5238a")
+	)
+	(wire
+		(pts
+			(xy 45.72 177.8) (xy 45.72 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19b2896b-538b-4479-b00a-f1b157862376")
 	)
 	(wire
 		(pts
@@ -2638,6 +2411,16 @@
 			(type default)
 		)
 		(uuid "269248ef-06fb-4540-8089-65951f28c21d")
+	)
+	(wire
+		(pts
+			(xy 45.72 91.44) (xy 45.72 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26b7a4c2-f9b0-4c84-9411-b06f9967a1c2")
 	)
 	(wire
 		(pts
@@ -2741,7 +2524,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 53.34) (xy 134.62 53.34)
+			(xy 124.46 53.34) (xy 135.89 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2771,23 +2554,33 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 168.91) (xy 45.72 162.56)
+			(xy 45.72 76.2) (xy 45.72 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "470979cc-583d-4635-8b5e-cfbe4f76395d")
+	)
+	(wire
+		(pts
+			(xy 135.89 30.48) (xy 144.78 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47296bdd-3704-437c-a2f9-1a0c504a7dff")
+	)
+	(wire
+		(pts
+			(xy 45.72 162.56) (xy 45.72 172.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "47595b81-241a-413b-a57b-a0384cc049ae")
-	)
-	(wire
-		(pts
-			(xy 45.72 81.28) (xy 45.72 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47ad458e-3c9c-4b2d-845b-c9a2af50cef7")
 	)
 	(wire
 		(pts
@@ -2831,7 +2624,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 38.1) (xy 134.62 30.48)
+			(xy 135.89 38.1) (xy 135.89 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3001,6 +2794,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 30.48) (xy 45.72 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6acad1fd-7671-454e-8110-879a2ac4f976")
+	)
+	(wire
+		(pts
 			(xy 45.72 186.69) (xy 55.88 186.69)
 		)
 		(stroke
@@ -3008,16 +2811,6 @@
 			(type default)
 		)
 		(uuid "6bdb3056-e6bf-4151-aa57-3522a579188b")
-	)
-	(wire
-		(pts
-			(xy 45.72 181.61) (xy 45.72 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ea3c6e3-e16d-4546-9942-fe7a28f98df1")
 	)
 	(wire
 		(pts
@@ -3211,13 +3004,23 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 48.26) (xy 45.72 53.34)
+			(xy 45.72 44.45) (xy 45.72 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "88f05026-be65-4a6d-9ff6-dacfdfdb10d6")
+	)
+	(wire
+		(pts
+			(xy 45.72 133.35) (xy 45.72 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a31c207-ea8a-499f-8edb-9efb73788070")
 	)
 	(bus
 		(pts
@@ -3391,16 +3194,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 35.56) (xy 45.72 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a88ff3d3-5fad-4bc4-a8b4-85036ef58359")
-	)
-	(wire
-		(pts
 			(xy 45.72 76.2) (xy 55.88 76.2)
 		)
 		(stroke
@@ -3508,16 +3301,6 @@
 			(type default)
 		)
 		(uuid "bf4453a8-8230-43f0-9ea5-b77fef259ba7")
-	)
-	(wire
-		(pts
-			(xy 134.62 30.48) (xy 144.78 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c441442a-630c-4aa8-a402-ca50926af454")
 	)
 	(wire
 		(pts
@@ -3741,7 +3524,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 45.72) (xy 134.62 53.34)
+			(xy 135.89 45.72) (xy 135.89 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3791,16 +3574,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 93.98) (xy 45.72 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "edf1f06c-97ba-48e8-b4d2-64aad0badbc7")
-	)
-	(wire
-		(pts
 			(xy 55.88 99.06) (xy 64.77 99.06)
 		)
 		(stroke
@@ -3818,16 +3591,6 @@
 			(type default)
 		)
 		(uuid "f22d1ffa-0063-44ac-b419-399ae6df4e11")
-	)
-	(wire
-		(pts
-			(xy 45.72 124.46) (xy 45.72 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f254abea-5674-4a00-94a9-24de6ce9feb9")
 	)
 	(wire
 		(pts
@@ -3871,7 +3634,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 30.48) (xy 134.62 30.48)
+			(xy 105.41 30.48) (xy 135.89 30.48)
 		)
 		(stroke
 			(width 0)
@@ -4256,7 +4019,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOP65P640X120-14N"
+		(property "Footprint" "Tester:SOP65P640X120-14N"
 			(at 234.95 187.63 0)
 			(hide yes)
 			(show_name no)
@@ -4953,7 +4716,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 35.56 175.26 180)
+		(at 45.72 130.81 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4961,9 +4724,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "15aac8e6-3d1d-44c1-bfe3-975580c0ee55")
-		(property "Reference" "C34"
-			(at 33.02 174.2186 0)
+		(uuid "235c4707-d957-4b7b-9d9c-45e3af582f87")
+		(property "Reference" "C44"
+			(at 43.18 129.7686 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4973,8 +4736,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 33.02 176.53 0)
+		(property "Value" "22uF"
+			(at 43.18 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4984,8 +4747,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 35.56 175.26 0)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 45.72 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4995,8 +4758,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 35.56 175.26 0)
+		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL32A226MAJNNN"
+			(at 45.72 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5007,7 +4770,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 35.56 175.26 0)
+			(at 45.72 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5018,7 +4781,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "--"
-			(at 35.56 175.26 0)
+			(at 45.72 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5028,8 +4791,8 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "C0603C104J3RACTU"
-			(at 35.56 175.26 0)
+		(property "Manufacturer_Part_Number" "CL32A226MAJNNNE"
+			(at 45.72 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5040,7 +4803,7 @@
 			)
 		)
 		(property "In Order" ""
-			(at 35.56 175.26 0)
+			(at 45.72 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5050,8 +4813,8 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "--"
-			(at 35.56 175.26 0)
+		(property "Mouser Part Number" "187-CL32A226MAJNNNE"
+			(at 45.72 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5061,8 +4824,8 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/KEMET/C0603C104J3RACTU?qs=EHsFn6hSx4W0Oy0I8JUofQ%3D%3D"
-			(at 35.56 175.26 0)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/en/ProductDetail/Samsung-Electro-Mechanics/CL32A226MAJNNNE?qs=sGAEpiMZZMt7gvpyg0xT8tCg5CynaY7NJn8X%252B2LgnAQRpY%252BK%2FI5wlg%3D%3D"
+			(at 45.72 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5073,7 +4836,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 35.56 175.26 0)
+			(at 45.72 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5084,7 +4847,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 35.56 175.26 0)
+			(at 45.72 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5095,15 +4858,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "6623f774-6d69-447d-8bc4-9998c4e85537")
+			(uuid "51839ea4-bd6a-4778-923f-fa69656c581c")
 		)
 		(pin "2"
-			(uuid "4f4c1a6b-b51d-408a-8c9c-656d230f6ac0")
+			(uuid "fdcef3f4-3f17-4a51-912b-c2ff792400c2")
 		)
 		(instances
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
-					(reference "C34")
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -5587,6 +5350,164 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 35.56 175.26 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2eacae5a-c285-492f-ac10-f0b24437a4d0")
+		(property "Reference" "C43"
+			(at 33.02 174.2186 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 33.02 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 35.56 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL32A226MAJNNN"
+			(at 35.56 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "--"
+			(at 35.56 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL32A226MAJNNNE"
+			(at 35.56 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "In Order" ""
+			(at 35.56 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "187-CL32A226MAJNNNE"
+			(at 35.56 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/en/ProductDetail/Samsung-Electro-Mechanics/CL32A226MAJNNNE?qs=sGAEpiMZZMt7gvpyg0xT8tCg5CynaY7NJn8X%252B2LgnAQRpY%252BK%2FI5wlg%3D%3D"
+			(at 35.56 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 35.56 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 35.56 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b0ead06-407c-4d68-9b5f-405e077dd347")
+		)
+		(pin "2"
+			(uuid "b5cc1d89-fa09-494a-bc39-72bd3ead54bc")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
+					(reference "C43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 68.58 25.4 270)
 		(unit 1)
@@ -5666,8 +5587,149 @@
 		)
 	)
 	(symbol
+		(lib_id "Tester:IFDC5050JZER470M")
+		(at 64.77 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3dffde52-81ab-4484-8fa0-b2745da978ee")
+		(property "Reference" "L3"
+			(at 74.422 96.774 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47u"
+			(at 74.676 100.584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprints:ETQ-P4M_KFM"
+			(at 81.28 195.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AGL0000/AGL0000C73.pdf"
+			(at 81.28 295.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "FIXED IND 47UH 3.8A 72 MOHM SMD"
+			(at 64.77 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "10"
+			(at 81.28 495.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "667-ETQ-P4M470KFM"
+			(at 81.28 595.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/en/ProductDetail/Panasonic-Industry/ETQ-P4M470KFM?qs=PqoDHHvF64%252BZFh2Y0Z5cng%3D%3D"
+			(at 81.28 695.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic Industry"
+			(at 81.28 795.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ETQ-P4M470KFM"
+			(at 81.28 895.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1"
+			(uuid "09102c1a-ba09-4b12-86dc-86f737e49518")
+		)
+		(pin "2"
+			(uuid "cea0e9ce-e345-4111-9b65-3452900488db")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
+					(reference "L3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:B340")
-		(at 134.62 41.91 270)
+		(at 135.89 41.91 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5677,7 +5739,7 @@
 		(dnp no)
 		(uuid "466ce708-b0fe-4cb3-a846-e2e0350c1bb2")
 		(property "Reference" "D1"
-			(at 129.032 39.37 90)
+			(at 129.54 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5687,8 +5749,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "B340"
-			(at 127.508 42.672 90)
+		(property "Value" "PMEG60T20ELPX"
+			(at 133.35 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5698,8 +5760,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMC"
-			(at 130.175 41.91 0)
+		(property "Footprint" "Diode_SMD:D_SOD-128"
+			(at 131.445 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5709,8 +5771,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0002833289/DIOD-S-A0002833289-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6"
-			(at 134.62 41.91 0)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG60T20ELP.pdf"
+			(at 135.89 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5720,8 +5782,8 @@
 				)
 			)
 		)
-		(property "Description" "40V 3A Schottky Barrier Rectifier Diode, SMC"
-			(at 134.62 41.91 0)
+		(property "Description" "Schottky Diodes & Rectifiers PMEG60T20ELP/SOD128/FlatPower"
+			(at 135.89 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5731,8 +5793,8 @@
 				)
 			)
 		)
-		(property "Mouser part number" "621-B340AF-13"
-			(at 134.62 41.91 0)
+		(property "Mouser part number" "771-PMEG60T20ELPX"
+			(at 135.89 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5742,8 +5804,8 @@
 				)
 			)
 		)
-		(property "Mouser price/stock" "https://www.mouser.pl/pl/ProductDetail/Diodes-Incorporated/B340AF-13?qs=lqAf%2FiVYw9huCbbmW2KJVg%3D%3D"
-			(at 134.62 41.91 0)
+		(property "Mouser price/stock" "https://www.mouser.pl/en/ProductDetail/Nexperia/PMEG60T20ELPX?qs=MLItCLRbWswkKtR%252BWB%252ByHg%3D%3D"
+			(at 135.89 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5928,8 +5990,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:B340")
-		(at 134.62 87.63 270)
+		(lib_id "Tester:IFDC5050JZER470M")
+		(at 66.04 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5937,31 +5999,53 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "52a91f11-d2b0-4f6f-a7b0-27dbf0698720")
-		(property "Reference" "D3"
-			(at 129.032 85.09 90)
+		(uuid "4f76cb41-18e5-4078-9dc8-dca70b6c0333")
+		(property "Reference" "L4"
+			(at 75.692 139.954 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "B340"
-			(at 127.508 88.392 90)
+		(property "Value" "47u"
+			(at 75.946 143.764 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMC"
-			(at 130.175 87.63 0)
+		(property "Footprint" "footprints:ETQ-P4M_KFM"
+			(at 82.55 238.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AGL0000/AGL0000C73.pdf"
+			(at 82.55 338.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "FIXED IND 47UH 3.8A 72 MOHM SMD"
+			(at 66.04 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5971,8 +6055,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0002833289/DIOD-S-A0002833289-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6"
-			(at 134.62 87.63 0)
+		(property "Height" "10"
+			(at 82.55 538.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5980,10 +6064,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
-		(property "Description" "40V 3A Schottky Barrier Rectifier Diode, SMC"
-			(at 134.62 87.63 0)
+		(property "Mouser Part Number" "667-ETQ-P4M470KFM"
+			(at 82.55 638.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5991,10 +6076,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
-		(property "Mouser part number" "621-B340AF-13"
-			(at 134.62 87.63 0)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/en/ProductDetail/Panasonic-Industry/ETQ-P4M470KFM?qs=PqoDHHvF64%252BZFh2Y0Z5cng%3D%3D"
+			(at 82.55 738.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6002,10 +6088,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
-		(property "Mouser price/stock" "https://www.mouser.pl/pl/ProductDetail/Diodes-Incorporated/B340AF-13?qs=lqAf%2FiVYw9huCbbmW2KJVg%3D%3D"
-			(at 134.62 87.63 0)
+		(property "Manufacturer_Name" "Panasonic Industry"
+			(at 82.55 838.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6013,18 +6100,31 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ETQ-P4M470KFM"
+			(at 82.55 938.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
 			)
 		)
 		(pin "1"
-			(uuid "0d342c38-f736-434c-98e6-ccf64cd5f441")
+			(uuid "14748ecd-bd28-4f21-a495-08f8b18b220b")
 		)
 		(pin "2"
-			(uuid "f53b0680-92aa-4d90-84ac-55e6cb6934d5")
+			(uuid "5bc7dbe3-f340-4dce-929a-80b6729c47c1")
 		)
 		(instances
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
-					(reference "D3")
+					(reference "L4")
 					(unit 1)
 				)
 			)
@@ -6102,149 +6202,6 @@
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
 					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Tester:865080457015")
-		(at 45.72 35.56 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "54b80791-9d46-405a-b8d2-305d2a3a4578")
-		(property "Reference" "C13"
-			(at 49.784 40.6399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "865080457015"
-			(at 42.164 34.798 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "CAPAE1030X1050N"
-			(at -50.47 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" ""
-			(at -150.47 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "WCAP-ASLI Aluminum Electrolytic Capacitors ASEF105471M025DVCTEB000; SMT V-Chip; 470 F +/- 20%; 25 V(DC); 2000 h; -55C / +105C; size DxL 10.0 x 10.5; Max. Iripple 650 mA @100 kHz; LC 117.5 A; DF 14 %"
-			(at 45.72 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "10.5"
-			(at -350.47 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "710-865080457015"
-			(at -450.47 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/865080457015?qs=0KOYDY2FL2%252BEKTJa1jxjAQ%3D%3D"
-			(at -550.47 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Wurth Elektronik"
-			(at -650.47 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "865080457015"
-			(at -750.47 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "1"
-			(uuid "9568d800-dba5-412d-bf33-9a48826bfa53")
-		)
-		(pin "2"
-			(uuid "117d4e20-888a-433b-8e6b-b4e14bb954a5")
-		)
-		(instances
-			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
-					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -6487,252 +6444,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Tester:865080457015")
-		(at 45.72 124.46 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "65e9c077-5647-44c6-ab8a-8ab8a1caa060")
-		(property "Reference" "C31"
-			(at 49.784 129.5399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "865080457015"
-			(at 42.164 123.698 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "CAPAE1030X1050N"
-			(at -50.47 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" ""
-			(at -150.47 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "WCAP-ASLI Aluminum Electrolytic Capacitors ASEF105471M025DVCTEB000; SMT V-Chip; 470 F +/- 20%; 25 V(DC); 2000 h; -55C / +105C; size DxL 10.0 x 10.5; Max. Iripple 650 mA @100 kHz; LC 117.5 A; DF 14 %"
-			(at 45.72 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "10.5"
-			(at -350.47 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "710-865080457015"
-			(at -450.47 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/865080457015?qs=0KOYDY2FL2%252BEKTJa1jxjAQ%3D%3D"
-			(at -550.47 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Wurth Elektronik"
-			(at -650.47 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "865080457015"
-			(at -750.47 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "1"
-			(uuid "70b9f951-c233-4920-8f42-4b5f27f3f10d")
-		)
-		(pin "2"
-			(uuid "48e73890-7698-468f-9a3e-5f57aa20d70a")
-		)
-		(instances
-			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
-					(reference "C31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:B340")
-		(at 135.89 130.81 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "67bc7da3-0292-4e66-aa75-7dc00a8c1083")
-		(property "Reference" "D5"
-			(at 130.302 128.27 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "B340"
-			(at 128.778 131.572 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMC"
-			(at 131.445 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0002833289/DIOD-S-A0002833289-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6"
-			(at 135.89 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "40V 3A Schottky Barrier Rectifier Diode, SMC"
-			(at 135.89 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser part number" "621-B340AF-13"
-			(at 135.89 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser price/stock" "https://www.mouser.pl/pl/ProductDetail/Diodes-Incorporated/B340AF-13?qs=lqAf%2FiVYw9huCbbmW2KJVg%3D%3D"
-			(at 135.89 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d7ba182c-2667-42a9-af02-812383a55b3f")
-		)
-		(pin "2"
-			(uuid "f8fdc808-16d2-4d2a-9151-264d80c1573e")
-		)
-		(instances
-			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
-					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 158.75 175.26 180)
 		(unit 1)
@@ -6922,7 +6633,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC127P600X170-9N"
+		(property "Footprint" "Tester:SOIC127P600X170-9N"
 			(at 101.6 209.22 0)
 			(hide yes)
 			(show_name no)
@@ -7132,252 +6843,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:B340")
-		(at 135.89 173.99 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7e3c84fa-8b65-4314-be5a-ff9294059961")
-		(property "Reference" "D6"
-			(at 130.302 171.45 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "B340"
-			(at 128.778 174.752 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMC"
-			(at 131.445 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0002833289/DIOD-S-A0002833289-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6"
-			(at 135.89 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "40V 3A Schottky Barrier Rectifier Diode, SMC"
-			(at 135.89 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser part number" "621-B340AF-13"
-			(at 135.89 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser price/stock" "https://www.mouser.pl/pl/ProductDetail/Diodes-Incorporated/B340AF-13?qs=lqAf%2FiVYw9huCbbmW2KJVg%3D%3D"
-			(at 135.89 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "59c022ea-4e7e-42e0-bb2e-8c30bf6035e3")
-		)
-		(pin "2"
-			(uuid "95d007bd-7dd8-4afc-9f30-bd8dd3042cac")
-		)
-		(instances
-			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
-					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Tester:865080457015")
-		(at 45.72 168.91 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7f956492-f848-4565-99a8-afdd8d68fc0d")
-		(property "Reference" "C35"
-			(at 49.784 173.9899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "865080457015"
-			(at 42.164 168.148 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "CAPAE1030X1050N"
-			(at -50.47 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" ""
-			(at -150.47 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "WCAP-ASLI Aluminum Electrolytic Capacitors ASEF105471M025DVCTEB000; SMT V-Chip; 470 F +/- 20%; 25 V(DC); 2000 h; -55C / +105C; size DxL 10.0 x 10.5; Max. Iripple 650 mA @100 kHz; LC 117.5 A; DF 14 %"
-			(at 45.72 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "10.5"
-			(at -350.47 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "710-865080457015"
-			(at -450.47 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/865080457015?qs=0KOYDY2FL2%252BEKTJa1jxjAQ%3D%3D"
-			(at -550.47 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Wurth Elektronik"
-			(at -650.47 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "865080457015"
-			(at -750.47 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "1"
-			(uuid "4db4da79-cbde-4749-a3a7-e347c7aebf89")
-		)
-		(pin "2"
-			(uuid "a3b62ade-675a-4bd0-8eec-1f13bf641d03")
-		)
-		(instances
-			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
-					(reference "C35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Tester:AL8843QSP-13")
 		(at 74.93 25.4 0)
 		(unit 1)
@@ -7408,7 +6873,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC127P600X170-9N"
+		(property "Footprint" "Tester:SOIC127P600X170-9N"
 			(at 101.6 120.32 0)
 			(hide yes)
 			(show_name no)
@@ -7620,6 +7085,267 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
+		(at 45.72 41.91 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "83e7b70d-cb5d-49d6-aa04-41377429cc17")
+		(property "Reference" "C38"
+			(at 43.18 40.8686 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 43.18 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL32A226MAJNNN"
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "--"
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL32A226MAJNNNE"
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "In Order" ""
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "187-CL32A226MAJNNNE"
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/en/ProductDetail/Samsung-Electro-Mechanics/CL32A226MAJNNNE?qs=sGAEpiMZZMt7gvpyg0xT8tCg5CynaY7NJn8X%252B2LgnAQRpY%252BK%2FI5wlg%3D%3D"
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f02f353-35ee-4ba5-be17-6a684a6d76dc")
+		)
+		(pin "2"
+			(uuid "8a522229-0cf8-46ad-96ce-923c64eb9866")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
+					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:B340")
+		(at 135.89 130.81 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8b47228e-75ad-4e29-bb4a-afa0e5ad9bdd")
+		(property "Reference" "D5"
+			(at 129.54 132.08 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PMEG60T20ELPX"
+			(at 133.35 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-128"
+			(at 131.445 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG60T20ELP.pdf"
+			(at 135.89 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky Diodes & Rectifiers PMEG60T20ELP/SOD128/FlatPower"
+			(at 135.89 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser part number" "771-PMEG60T20ELPX"
+			(at 135.89 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser price/stock" "https://www.mouser.pl/en/ProductDetail/Nexperia/PMEG60T20ELPX?qs=MLItCLRbWswkKtR%252BWB%252ByHg%3D%3D"
+			(at 135.89 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "308d2afe-1d16-4c79-ad98-70dec197e1b7")
+		)
+		(pin "2"
+			(uuid "c25b342f-3fc5-4bf7-a01d-2f24ad1be563")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
 		(at 158.75 43.18 180)
 		(unit 1)
 		(body_style 1)
@@ -7771,6 +7497,164 @@
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
 					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 45.72 175.26 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91641835-eac1-4e81-a458-4b144789b0bf")
+		(property "Reference" "C45"
+			(at 43.18 174.2186 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 43.18 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 45.72 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL32A226MAJNNN"
+			(at 45.72 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "--"
+			(at 45.72 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL32A226MAJNNNE"
+			(at 45.72 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "In Order" ""
+			(at 45.72 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "187-CL32A226MAJNNNE"
+			(at 45.72 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/en/ProductDetail/Samsung-Electro-Mechanics/CL32A226MAJNNNE?qs=sGAEpiMZZMt7gvpyg0xT8tCg5CynaY7NJn8X%252B2LgnAQRpY%252BK%2FI5wlg%3D%3D"
+			(at 45.72 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 45.72 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 45.72 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e6022ab9-02c8-4789-9ad3-4a4b3f15039f")
+		)
+		(pin "2"
+			(uuid "4b4d6e37-c983-4995-856d-eb5292ee17ac")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
+					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -7935,446 +7819,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 35.56 88.9 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9368aa34-ac3e-40c7-865f-8b8dd8cfd3e7")
-		(property "Reference" "C17"
-			(at 33.02 87.8586 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 33.02 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 35.56 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 35.56 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 35.56 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "--"
-			(at 35.56 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "C0603C104J3RACTU"
-			(at 35.56 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "In Order" ""
-			(at 35.56 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" "--"
-			(at 35.56 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/KEMET/C0603C104J3RACTU?qs=EHsFn6hSx4W0Oy0I8JUofQ%3D%3D"
-			(at 35.56 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 35.56 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 35.56 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2267ac02-cdf7-4206-8800-56084c08ab8d")
-		)
-		(pin "2"
-			(uuid "631605af-8d58-4d35-823a-509771bab22e")
-		)
-		(instances
-			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
-					(reference "C17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Tester:IFDC5050JZER470M")
-		(at 66.04 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "950028a1-8145-4b04-9d06-1d1683559840")
-		(property "Reference" "L4"
-			(at 75.692 139.954 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "IFDC5050JZER470M"
-			(at 75.946 143.764 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "IFDC5050JZER470M"
-			(at 82.55 238.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/34635/ifdc5050jz.pdf"
-			(at 82.55 338.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "FIXED IND 47UH 3.8A 72 MOHM SMD"
-			(at 66.04 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "10"
-			(at 82.55 538.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "70-IFDC5050JZER470M"
-			(at 82.55 638.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/IFDC5050JZER470M?qs=iLKYxzqNS745EBE8d7MMsw%3D%3D"
-			(at 82.55 738.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Vishay"
-			(at 82.55 838.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "IFDC5050JZER470M"
-			(at 82.55 938.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "1"
-			(uuid "683401f6-e2e7-40b5-b046-2c632bbbec99")
-		)
-		(pin "2"
-			(uuid "5fbe62fc-1f08-4d79-a1f2-866285bebf1a")
-		)
-		(instances
-			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
-					(reference "L4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Tester:IFDC5050JZER470M")
-		(at 66.04 186.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9b597e9e-5338-4ade-b37b-6580519c3a0e")
-		(property "Reference" "L5"
-			(at 75.692 184.404 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "IFDC5050JZER470M"
-			(at 75.946 188.214 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "IFDC5050JZER470M"
-			(at 82.55 282.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/34635/ifdc5050jz.pdf"
-			(at 82.55 382.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "FIXED IND 47UH 3.8A 72 MOHM SMD"
-			(at 66.04 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "10"
-			(at 82.55 582.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "70-IFDC5050JZER470M"
-			(at 82.55 682.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/IFDC5050JZER470M?qs=iLKYxzqNS745EBE8d7MMsw%3D%3D"
-			(at 82.55 782.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Vishay"
-			(at 82.55 882.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "IFDC5050JZER470M"
-			(at 82.55 982.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "1"
-			(uuid "f4d6a1f6-e573-47e8-8170-2d799b8448fa")
-		)
-		(pin "2"
-			(uuid "3cb80ce7-250a-4de8-a2f3-6cd1b4b62f15")
-		)
-		(instances
-			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
-					(reference "L5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
 		(at 60.96 129.54 180)
 		(unit 1)
@@ -8477,7 +7921,7 @@
 				)
 			)
 		)
-		(property "Value" "IFDC5050JZER470M"
+		(property "Value" "47u"
 			(at 74.676 54.864 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8487,7 +7931,7 @@
 				)
 			)
 		)
-		(property "Footprint" "IFDC5050JZER470M"
+		(property "Footprint" "footprints:ETQ-P4M_KFM"
 			(at 81.28 149.53 0)
 			(hide yes)
 			(show_name no)
@@ -8499,7 +7943,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/34635/ifdc5050jz.pdf"
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AGL0000/AGL0000C73.pdf"
 			(at 81.28 249.53 0)
 			(hide yes)
 			(show_name no)
@@ -8534,7 +7978,7 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Part Number" "70-IFDC5050JZER470M"
+		(property "Mouser Part Number" "667-ETQ-P4M470KFM"
 			(at 81.28 549.53 0)
 			(hide yes)
 			(show_name no)
@@ -8546,7 +7990,7 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/IFDC5050JZER470M?qs=iLKYxzqNS745EBE8d7MMsw%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/en/ProductDetail/Panasonic-Industry/ETQ-P4M470KFM?qs=PqoDHHvF64%252BZFh2Y0Z5cng%3D%3D"
 			(at 81.28 649.53 0)
 			(hide yes)
 			(show_name no)
@@ -8558,7 +8002,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Name" "Vishay"
+		(property "Manufacturer_Name" "Panasonic Industry"
 			(at 81.28 749.53 0)
 			(hide yes)
 			(show_name no)
@@ -8570,7 +8014,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Part_Number" "IFDC5050JZER470M"
+		(property "Manufacturer_Part_Number" "ETQ-P4M470KFM"
 			(at 81.28 849.53 0)
 			(hide yes)
 			(show_name no)
@@ -8599,7 +8043,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 35.56 130.81 180)
+		(at 35.56 88.9 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8607,9 +8051,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a440ee36-0825-4f72-94a7-0f0c17862f93")
-		(property "Reference" "C30"
-			(at 33.02 129.7686 0)
+		(uuid "9f7e462d-e353-48c6-af7e-2b87190bf022")
+		(property "Reference" "C41"
+			(at 33.02 87.8586 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8619,8 +8063,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 33.02 132.08 0)
+		(property "Value" "22uF"
+			(at 33.02 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8630,8 +8074,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 35.56 130.81 0)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 35.56 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8641,8 +8085,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 35.56 130.81 0)
+		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL32A226MAJNNN"
+			(at 35.56 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8653,7 +8097,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 35.56 130.81 0)
+			(at 35.56 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8664,7 +8108,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "--"
-			(at 35.56 130.81 0)
+			(at 35.56 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8674,8 +8118,8 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "C0603C104J3RACTU"
-			(at 35.56 130.81 0)
+		(property "Manufacturer_Part_Number" "CL32A226MAJNNNE"
+			(at 35.56 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8686,7 +8130,7 @@
 			)
 		)
 		(property "In Order" ""
-			(at 35.56 130.81 0)
+			(at 35.56 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8696,8 +8140,8 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "--"
-			(at 35.56 130.81 0)
+		(property "Mouser Part Number" "187-CL32A226MAJNNNE"
+			(at 35.56 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8707,8 +8151,8 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/KEMET/C0603C104J3RACTU?qs=EHsFn6hSx4W0Oy0I8JUofQ%3D%3D"
-			(at 35.56 130.81 0)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/en/ProductDetail/Samsung-Electro-Mechanics/CL32A226MAJNNNE?qs=sGAEpiMZZMt7gvpyg0xT8tCg5CynaY7NJn8X%252B2LgnAQRpY%252BK%2FI5wlg%3D%3D"
+			(at 35.56 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8719,7 +8163,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 35.56 130.81 0)
+			(at 35.56 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8730,7 +8174,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 35.56 130.81 0)
+			(at 35.56 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8741,15 +8185,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "820e8055-8737-4962-aeb5-21fbc3ef4555")
+			(uuid "908316b7-7e14-4a3b-997f-9142b99ec9b7")
 		)
 		(pin "2"
-			(uuid "fc4bae08-9a99-4b59-beb2-7db075ce069c")
+			(uuid "e63728e8-96d0-42ec-945c-ff93c16da3b3")
 		)
 		(instances
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
-					(reference "C30")
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -8766,7 +8210,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9b68d8a-e73e-41e8-9dc7-be82c05ba7d6")
-		(property "Reference" "C14"
+		(property "Reference" "C39"
 			(at 33.02 40.8686 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8777,7 +8221,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "22uF"
 			(at 33.02 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8788,7 +8232,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 35.56 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8799,7 +8243,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL32A226MAJNNN"
 			(at 35.56 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8832,7 +8276,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "C0603C104J3RACTU"
+		(property "Manufacturer_Part_Number" "CL32A226MAJNNNE"
 			(at 35.56 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8854,7 +8298,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "--"
+		(property "Mouser Part Number" "187-CL32A226MAJNNNE"
 			(at 35.56 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8865,7 +8309,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/KEMET/C0603C104J3RACTU?qs=EHsFn6hSx4W0Oy0I8JUofQ%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/en/ProductDetail/Samsung-Electro-Mechanics/CL32A226MAJNNNE?qs=sGAEpiMZZMt7gvpyg0xT8tCg5CynaY7NJn8X%252B2LgnAQRpY%252BK%2FI5wlg%3D%3D"
 			(at 35.56 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8907,7 +8351,7 @@
 		(instances
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
-					(reference "C14")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -8945,7 +8389,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC127P600X170-9N"
+		(property "Footprint" "Tester:SOIC127P600X170-9N"
 			(at 101.6 252.4 0)
 			(hide yes)
 			(show_name no)
@@ -9071,149 +8515,6 @@
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
 					(reference "IC6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Tester:865080457015")
-		(at 45.72 81.28 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b374fc26-7041-4da1-b163-d55b204532de")
-		(property "Reference" "C18"
-			(at 49.784 86.3599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "865080457015"
-			(at 42.164 80.518 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "CAPAE1030X1050N"
-			(at -50.47 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" ""
-			(at -150.47 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "WCAP-ASLI Aluminum Electrolytic Capacitors ASEF105471M025DVCTEB000; SMT V-Chip; 470 F +/- 20%; 25 V(DC); 2000 h; -55C / +105C; size DxL 10.0 x 10.5; Max. Iripple 650 mA @100 kHz; LC 117.5 A; DF 14 %"
-			(at 45.72 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "10.5"
-			(at -350.47 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "710-865080457015"
-			(at -450.47 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/865080457015?qs=0KOYDY2FL2%252BEKTJa1jxjAQ%3D%3D"
-			(at -550.47 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Wurth Elektronik"
-			(at -650.47 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "865080457015"
-			(at -750.47 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "1"
-			(uuid "cb531078-8bfe-4a2c-a87a-6d879a3ebc0f")
-		)
-		(pin "2"
-			(uuid "bdc18606-2b5b-4da9-a3a7-676a9ecf36e9")
-		)
-		(instances
-			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
-					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -9377,6 +8678,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:B340")
+		(at 134.62 87.63 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c7e7f4f2-5e09-4ead-b88a-d82f455066c7")
+		(property "Reference" "D3"
+			(at 128.27 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PMEG60T20ELPX"
+			(at 132.08 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-128"
+			(at 130.175 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG60T20ELP.pdf"
+			(at 134.62 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky Diodes & Rectifiers PMEG60T20ELP/SOD128/FlatPower"
+			(at 134.62 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser part number" "771-PMEG60T20ELPX"
+			(at 134.62 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser price/stock" "https://www.mouser.pl/en/ProductDetail/Nexperia/PMEG60T20ELPX?qs=MLItCLRbWswkKtR%252BWB%252ByHg%3D%3D"
+			(at 134.62 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f0248b3-b0bd-44f7-b3f0-481b66a4b5a4")
+		)
+		(pin "2"
+			(uuid "3ab6614e-1fdc-4e2c-b11a-2092ac5c0bb5")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 90.17 137.16 0)
 		(unit 1)
@@ -9455,147 +8859,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Tester:IFDC5050JZER470M")
-		(at 64.77 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d83c5225-2703-4056-8246-4a6dd8b3f4b7")
-		(property "Reference" "L3"
-			(at 74.422 96.774 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "IFDC5050JZER470M"
-			(at 74.676 100.584 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "IFDC5050JZER470M"
-			(at 81.28 195.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/34635/ifdc5050jz.pdf"
-			(at 81.28 295.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "FIXED IND 47UH 3.8A 72 MOHM SMD"
-			(at 64.77 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "10"
-			(at 81.28 495.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "70-IFDC5050JZER470M"
-			(at 81.28 595.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/IFDC5050JZER470M?qs=iLKYxzqNS745EBE8d7MMsw%3D%3D"
-			(at 81.28 695.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Vishay"
-			(at 81.28 795.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "IFDC5050JZER470M"
-			(at 81.28 895.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "1"
-			(uuid "b35a5bd8-72e6-4d09-bfa5-5afe40173f79")
-		)
-		(pin "2"
-			(uuid "2f243e5f-4d23-4643-b7be-13de2a99cf9e")
-		)
-		(instances
-			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
-					(reference "L3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
 		(at 60.96 86.36 180)
 		(unit 1)
@@ -9629,7 +8892,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x02_P4.8mm_D0.9mm_OD2.3mm"
 			(at 60.96 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9672,6 +8935,147 @@
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Tester:IFDC5050JZER470M")
+		(at 66.04 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "db1de41d-77a1-418d-b83e-79e5388cc19c")
+		(property "Reference" "L5"
+			(at 75.692 184.404 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47u"
+			(at 75.946 188.214 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprints:ETQ-P4M_KFM"
+			(at 82.55 282.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AGL0000/AGL0000C73.pdf"
+			(at 82.55 382.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "FIXED IND 47UH 3.8A 72 MOHM SMD"
+			(at 66.04 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "10"
+			(at 82.55 582.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "667-ETQ-P4M470KFM"
+			(at 82.55 682.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/en/ProductDetail/Panasonic-Industry/ETQ-P4M470KFM?qs=PqoDHHvF64%252BZFh2Y0Z5cng%3D%3D"
+			(at 82.55 782.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic Industry"
+			(at 82.55 882.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ETQ-P4M470KFM"
+			(at 82.55 982.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1"
+			(uuid "a3b72956-64a2-4f0f-a0d4-c2dc7ddc1e91")
+		)
+		(pin "2"
+			(uuid "c5c826c2-d360-4f09-96f4-0dfce8b43cf7")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
+					(reference "L5")
 					(unit 1)
 				)
 			)
@@ -9751,6 +9155,425 @@
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 45.72 88.9 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e5d6ae60-4048-4167-a46d-d29de49e44eb")
+		(property "Reference" "C40"
+			(at 43.18 87.8586 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 43.18 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 45.72 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL32A226MAJNNN"
+			(at 45.72 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "--"
+			(at 45.72 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL32A226MAJNNNE"
+			(at 45.72 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "In Order" ""
+			(at 45.72 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "187-CL32A226MAJNNNE"
+			(at 45.72 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/en/ProductDetail/Samsung-Electro-Mechanics/CL32A226MAJNNNE?qs=sGAEpiMZZMt7gvpyg0xT8tCg5CynaY7NJn8X%252B2LgnAQRpY%252BK%2FI5wlg%3D%3D"
+			(at 45.72 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 45.72 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 45.72 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34ab3d37-3505-4829-823b-446e0f0f5e81")
+		)
+		(pin "2"
+			(uuid "612d1524-463c-4703-80ea-836eee747bab")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
+					(reference "C40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 35.56 130.81 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e64f842a-34df-47a6-a1a2-c70869dbb544")
+		(property "Reference" "C42"
+			(at 33.02 129.7686 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 33.02 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 35.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL32A226MAJNNN"
+			(at 35.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "--"
+			(at 35.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL32A226MAJNNNE"
+			(at 35.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "In Order" ""
+			(at 35.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "187-CL32A226MAJNNNE"
+			(at 35.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/en/ProductDetail/Samsung-Electro-Mechanics/CL32A226MAJNNNE?qs=sGAEpiMZZMt7gvpyg0xT8tCg5CynaY7NJn8X%252B2LgnAQRpY%252BK%2FI5wlg%3D%3D"
+			(at 35.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 35.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 35.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35be470f-0470-477c-848e-526c8fb5c651")
+		)
+		(pin "2"
+			(uuid "321ed84a-ae67-43c2-92a5-7cfb63099086")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
+					(reference "C42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:B340")
+		(at 135.89 173.99 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ed04d1aa-323e-4e55-b939-4ee08f19308c")
+		(property "Reference" "D6"
+			(at 129.54 175.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PMEG60T20ELPX"
+			(at 133.35 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-128"
+			(at 131.445 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG60T20ELP.pdf"
+			(at 135.89 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky Diodes & Rectifiers PMEG60T20ELP/SOD128/FlatPower"
+			(at 135.89 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser part number" "771-PMEG60T20ELPX"
+			(at 135.89 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser price/stock" "https://www.mouser.pl/en/ProductDetail/Nexperia/PMEG60T20ELPX?qs=MLItCLRbWswkKtR%252BWB%252ByHg%3D%3D"
+			(at 135.89 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b5b5150a-4049-4d92-936a-cc52bef8c2be")
+		)
+		(pin "2"
+			(uuid "1dc4f735-3f24-4ad7-9dba-39e3f61bf2ab")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/018d76e4-3bb8-45ed-9a42-2c553c133ab8"
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -9865,7 +9688,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC127P600X170-9N"
+		(property "Footprint" "Tester:SOIC127P600X170-9N"
 			(at 101.6 166.04 0)
 			(hide yes)
 			(show_name no)
