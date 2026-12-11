@@ -808,7 +808,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Tester:IFDC5050JZER470M"
+		(symbol "Tester:ETQ-P4M470KFM"
 			(pin_names
 				(hide yes)
 			)
@@ -828,7 +828,7 @@
 					(justify left top)
 				)
 			)
-			(property "Value" "IFDC5050JZER470M"
+			(property "Value" "ETQ-P4M470KFM"
 				(at 16.51 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -839,7 +839,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "IFDC5050JZER470M"
+			(property "Footprint" "ETQ-P4M_KFM"
 				(at 16.51 -96.19 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -863,7 +863,7 @@
 					(justify left top)
 				)
 			)
-			(property "Description" "FIXED IND 47UH 3.8A 72 MOHM SMD"
+			(property "Description" "Power Choke Coil, Automotive Grade, 47uF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -874,7 +874,7 @@
 					)
 				)
 			)
-			(property "Height" "10"
+			(property "Height" "4.8"
 				(at 16.51 -396.19 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -886,7 +886,7 @@
 					(justify left top)
 				)
 			)
-			(property "Mouser Part Number" "70-IFDC5050JZER470M"
+			(property "Mouser Part Number" "667-ETQ-P4M470KFM"
 				(at 16.51 -496.19 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -898,7 +898,7 @@
 					(justify left top)
 				)
 			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/IFDC5050JZER470M?qs=iLKYxzqNS745EBE8d7MMsw%3D%3D"
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ETQ-P4M470KFM?qs=PqoDHHvF64%252BZFh2Y0Z5cng%3D%3D"
 				(at 16.51 -596.19 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -910,7 +910,7 @@
 					(justify left top)
 				)
 			)
-			(property "Manufacturer_Name" "Vishay"
+			(property "Manufacturer_Name" "Panasonic"
 				(at 16.51 -696.19 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -922,7 +922,7 @@
 					(justify left top)
 				)
 			)
-			(property "Manufacturer_Part_Number" "IFDC5050JZER470M"
+			(property "Manufacturer_Part_Number" "ETQ-P4M470KFM"
 				(at 16.51 -796.19 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -934,7 +934,7 @@
 					(justify left top)
 				)
 			)
-			(symbol "IFDC5050JZER470M_1_1"
+			(symbol "ETQ-P4M470KFM_1_1"
 				(arc
 					(start 5.08 0)
 					(mid 6.35 1.219)
@@ -3932,7 +3932,7 @@
 		)
 		(uuid "fbfd1663-f5e4-4bf1-805c-bbbaf528b298")
 	)
-	(hierarchical_label "{Current Preset Value}"
+	(hierarchical_label "{Current_Preset_Values}"
 		(shape input)
 		(at 110.49 91.44 180)
 		(effects
@@ -3943,7 +3943,7 @@
 		)
 		(uuid "12fc306b-7498-4b6a-92a3-8f8efddb742f")
 	)
-	(hierarchical_label "{Current Preset Value}"
+	(hierarchical_label "{Current_Preset_Values}"
 		(shape input)
 		(at 110.49 45.72 180)
 		(effects
@@ -3954,7 +3954,7 @@
 		)
 		(uuid "730f01d5-8834-4c91-a7de-c3d6b524049b")
 	)
-	(hierarchical_label "{Current Preset Value}"
+	(hierarchical_label "{Current_Preset_Values}"
 		(shape input)
 		(at 110.49 177.8 180)
 		(effects
@@ -3965,7 +3965,7 @@
 		)
 		(uuid "938f46e3-6951-4e46-b3e3-53637592b64a")
 	)
-	(hierarchical_label "{Current Values}"
+	(hierarchical_label "{Current_Values}"
 		(shape input)
 		(at 223.52 123.19 270)
 		(effects
@@ -3976,7 +3976,7 @@
 		)
 		(uuid "98ad177f-f325-4c2d-aed1-3d2fd58862af")
 	)
-	(hierarchical_label "{Current Preset Value}"
+	(hierarchical_label "{Current_Preset_Values}"
 		(shape input)
 		(at 110.49 134.62 180)
 		(effects
@@ -5587,7 +5587,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Tester:IFDC5050JZER470M")
+		(lib_id "Tester:ETQ-P4M470KFM")
 		(at 64.77 99.06 0)
 		(unit 1)
 		(body_style 1)
@@ -5641,7 +5641,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "FIXED IND 47UH 3.8A 72 MOHM SMD"
+		(property "Description" "Power Choke Coil, Automotive Grade, 47uF"
 			(at 64.77 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5990,7 +5990,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Tester:IFDC5050JZER470M")
+		(lib_id "Tester:ETQ-P4M470KFM")
 		(at 66.04 142.24 0)
 		(unit 1)
 		(body_style 1)
@@ -6044,7 +6044,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "FIXED IND 47UH 3.8A 72 MOHM SMD"
+		(property "Description" "Power Choke Coil, Automotive Grade, 47uF"
 			(at 66.04 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7901,7 +7901,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Tester:IFDC5050JZER470M")
+		(lib_id "Tester:ETQ-P4M470KFM")
 		(at 64.77 53.34 0)
 		(unit 1)
 		(body_style 1)
@@ -7955,7 +7955,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "FIXED IND 47UH 3.8A 72 MOHM SMD"
+		(property "Description" "Power Choke Coil, Automotive Grade, 47uF"
 			(at 64.77 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -7966,7 +7966,7 @@
 				)
 			)
 		)
-		(property "Height" "10"
+		(property "Height" "4.8"
 			(at 81.28 449.53 0)
 			(hide yes)
 			(show_name no)
@@ -7990,7 +7990,7 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/en/ProductDetail/Panasonic-Industry/ETQ-P4M470KFM?qs=PqoDHHvF64%252BZFh2Y0Z5cng%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ETQ-P4M470KFM?qs=PqoDHHvF64%252BZFh2Y0Z5cng%3D%3D"
 			(at 81.28 649.53 0)
 			(hide yes)
 			(show_name no)
@@ -8002,7 +8002,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Name" "Panasonic Industry"
+		(property "Manufacturer_Name" "Panasonic"
 			(at 81.28 749.53 0)
 			(hide yes)
 			(show_name no)
@@ -8941,7 +8941,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Tester:IFDC5050JZER470M")
+		(lib_id "Tester:ETQ-P4M470KFM")
 		(at 66.04 186.69 0)
 		(unit 1)
 		(body_style 1)
@@ -8995,7 +8995,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "FIXED IND 47UH 3.8A 72 MOHM SMD"
+		(property "Description" "Power Choke Coil, Automotive Grade, 47uF"
 			(at 66.04 186.69 0)
 			(hide yes)
 			(show_name no)

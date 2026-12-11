@@ -22,6 +22,16 @@
 	)
 	(bus
 		(pts
+			(xy 148.59 76.2) (xy 168.91 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c79e29b-015b-4e6b-a036-120b2c6233cc")
+	)
+	(bus
+		(pts
 			(xy 218.44 106.68) (xy 236.22 106.68)
 		)
 		(stroke
@@ -204,7 +214,7 @@
 				(justify left)
 			)
 		)
-		(pin "{Current Preset Value}" input
+		(pin "{Current_Preset_Values}" input
 			(at 222.25 60.96 0)
 			(uuid "c91d6d1f-d9ac-4dc7-babc-6b1f7f79bc3d")
 			(effects
@@ -214,7 +224,7 @@
 				(justify right)
 			)
 		)
-		(pin "{Current Values}" input
+		(pin "{Current_Values}" input
 			(at 222.25 68.58 0)
 			(uuid "e146a996-17a9-4339-99be-b5cb486c876d")
 			(effects
@@ -234,6 +244,16 @@
 				(justify left)
 			)
 		)
+		(pin "{USB}" input
+			(at 168.91 76.2 180)
+			(uuid "9dca0a9e-cf80-4317-836b-d6a00c42708b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
@@ -244,7 +264,7 @@
 	)
 	(sheet
 		(at 116.84 53.34)
-		(size 31.75 22.86)
+		(size 31.75 26.67)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -270,7 +290,7 @@
 			)
 		)
 		(property "Sheetfile" "Connectors.kicad_sch"
-			(at 116.84 76.7846 0)
+			(at 116.84 80.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -303,6 +323,16 @@
 		(pin "{ST-LINK}" output
 			(at 148.59 69.85 0)
 			(uuid "6a540d48-a886-4eb5-999e-6ed75e91206c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{USB}" input
+			(at 148.59 76.2 0)
+			(uuid "637b545e-aa8b-424c-bbf2-a21f1d31491d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -356,7 +386,7 @@
 				(justify left top)
 			)
 		)
-		(pin "{Current Values}" input
+		(pin "{Current_Values}" input
 			(at 218.44 100.33 0)
 			(uuid "2a3954be-d78b-45c3-a406-01e4942650be")
 			(effects
@@ -366,7 +396,7 @@
 				(justify right)
 			)
 		)
-		(pin "{Current Preset Value}" input
+		(pin "{Current_Preset_Values}" input
 			(at 218.44 106.68 0)
 			(uuid "9808359a-3532-46da-bf88-6535176cb4a7")
 			(effects

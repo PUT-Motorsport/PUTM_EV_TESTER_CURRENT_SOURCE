@@ -25,7 +25,7 @@
 		)
 		(uuid "df49364f-c1fb-49a0-9937-55b82adb7616")
 	)
-	(hierarchical_label "{Current Preset Value}"
+	(hierarchical_label "{Current_Preset_Values}"
 		(shape input)
 		(at 64.77 58.42 180)
 		(effects
@@ -36,7 +36,7 @@
 		)
 		(uuid "5092f023-d3de-4ab6-ba90-40428db09b4d")
 	)
-	(hierarchical_label "{Current Values}"
+	(hierarchical_label "{Current_Values}"
 		(shape input)
 		(at 64.77 67.31 180)
 		(effects
@@ -85,7 +85,7 @@
 				(justify left top)
 			)
 		)
-		(pin "{Current Preset Value}" input
+		(pin "{Current_Preset_Values}" input
 			(at 74.93 58.42 180)
 			(uuid "f1eb9583-27ec-4249-8f6e-984a5a0344fb")
 			(effects
@@ -95,7 +95,7 @@
 				(justify left)
 			)
 		)
-		(pin "{Current Values}" input
+		(pin "{Current_Values}" input
 			(at 74.93 67.31 180)
 			(uuid "45d68cc3-88fc-4360-be4c-b970bb0b4cc1")
 			(effects

@@ -668,11 +668,41 @@
         "Source_19_Current",
         "Source_20_Current"
       ],
+      "Current_Preset_Values": [
+        "Preset_Current_1",
+        "Preset_Current_2"
+      ],
+      "Current_Values": [
+        "Source_1_Current",
+        "Source_2_Current",
+        "Source_3_Current",
+        "Source_4_Current",
+        "Source_5_Current",
+        "Source_6_Current",
+        "Source_7_Current",
+        "Source_8_Current",
+        "Source_9_Current",
+        "Source_10_Current",
+        "Source_11_Current",
+        "Source_12_Current",
+        "Source_13_Current",
+        "Source_14_Current",
+        "Source_15_Current",
+        "Source_16_Current",
+        "Source_17_Current",
+        "Source_18_Current",
+        "Source_19_Current",
+        "Source_20_Current"
+      ],
       "ST-LINK": [
         "SWDIO",
         "SWO",
         "SWCLK",
         "NRST"
+      ],
+      "USB": [
+        "D-",
+        "D+"
       ]
     },
     "connection_grid_size": 50.0,
@@ -729,7 +759,7 @@
         "uuid": "b652b05a-4e3d-4ad1-b032-18886abe7d45"
       }
     ],
-    "used_designators": "C38,C40-45,D3,D5-6,L3-5",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
