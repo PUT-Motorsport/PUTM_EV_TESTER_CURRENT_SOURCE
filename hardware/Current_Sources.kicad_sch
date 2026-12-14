@@ -7,6 +7,66 @@
 	(lib_symbols)
 	(bus
 		(pts
+			(xy 194.31 59.69) (xy 204.47 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "191a2a78-20a6-42bc-9970-46e81b821724")
+	)
+	(bus
+		(pts
+			(xy 64.77 105.41) (xy 76.2 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ba288e0-28d0-411c-967f-99d90ee3ea1d")
+	)
+	(bus
+		(pts
+			(xy 195.58 104.14) (xy 205.74 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25e931c5-9898-470c-91d8-23d295ff171a")
+	)
+	(bus
+		(pts
+			(xy 97.79 148.59) (xy 110.49 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55610b58-b2dd-44b8-9392-4063e818db6e")
+	)
+	(bus
+		(pts
+			(xy 97.79 156.21) (xy 110.49 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a6b3d0f-2e64-4b0d-9013-73a5cac039cb")
+	)
+	(bus
+		(pts
+			(xy 195.58 113.03) (xy 205.74 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6815579c-0b1f-4c4b-8288-81ea1b3e534e")
+	)
+	(bus
+		(pts
 			(xy 64.77 67.31) (xy 74.93 67.31)
 		)
 		(stroke
@@ -17,6 +77,16 @@
 	)
 	(bus
 		(pts
+			(xy 194.31 68.58) (xy 204.47 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf96ed95-3de8-4c8b-9b5b-3c9d29275a2b")
+	)
+	(bus
+		(pts
 			(xy 64.77 58.42) (xy 74.93 58.42)
 		)
 		(stroke
@@ -24,6 +94,27 @@
 			(type default)
 		)
 		(uuid "df49364f-c1fb-49a0-9937-55b82adb7616")
+	)
+	(bus
+		(pts
+			(xy 64.77 113.03) (xy 76.2 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6e75033-5e64-438a-bd01-3fc70d3957d1")
+	)
+	(hierarchical_label "{Current_Preset_Values}"
+		(shape input)
+		(at 204.47 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2cff9f4b-f1cc-42ec-9c9f-d0a6b943e4be")
 	)
 	(hierarchical_label "{Current_Preset_Values}"
 		(shape input)
@@ -46,6 +137,83 @@
 			(justify right)
 		)
 		(uuid "5cec339f-f6a0-4d09-ae6c-c7b0282c18a3")
+	)
+	(hierarchical_label "{Current_Preset_Values}"
+		(shape input)
+		(at 97.79 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "692a4497-1653-451a-b2c1-1b5948583bcb")
+	)
+	(hierarchical_label "{Current_Preset_Values}"
+		(shape input)
+		(at 205.74 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8b36d81f-7e08-4091-a221-284f98848dbf")
+	)
+	(hierarchical_label "{Current_Preset_Values}"
+		(shape input)
+		(at 64.77 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8fab0376-21ea-4070-824f-c0b993b39dbe")
+	)
+	(hierarchical_label "{Current_Values}"
+		(shape input)
+		(at 97.79 156.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a8246a13-9ba4-4b05-bf6b-3347e17c251e")
+	)
+	(hierarchical_label "{Current_Values}"
+		(shape input)
+		(at 64.77 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b340e399-cdc3-4eec-beda-a2900b02ac79")
+	)
+	(hierarchical_label "{Current_Values}"
+		(shape input)
+		(at 204.47 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b47a78c1-bbfc-42ad-b3f6-22ef3f7e97ff")
+	)
+	(hierarchical_label "{Current_Values}"
+		(shape input)
+		(at 205.74 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b79e428a-1110-4a7c-baeb-313f42ffcd87")
 	)
 	(sheet
 		(at 74.93 50.8)
@@ -109,6 +277,270 @@
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47"
 					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 95.25)
+		(size 43.18 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "48ece309-fb8c-4258-9d2a-71949faf13d9")
+		(property "Sheetname" "Sources_13_to_16"
+			(at 152.4 94.5384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sources_13_to_16.kicad_sch"
+			(at 152.4 119.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{Current_Preset_Values}" input
+			(at 195.58 104.14 0)
+			(uuid "653fc4ea-b5e5-42c8-a0e9-4c8e07f4a04c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{Current_Values}" input
+			(at 195.58 113.03 0)
+			(uuid "b4036775-0b18-45a1-8a03-aff181df1c84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 50.8)
+		(size 41.91 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "728100d1-c0c6-42ed-aaf0-bd244f0f1097")
+		(property "Sheetname" "Sources_5_to_8"
+			(at 152.4 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sources_5_to_8.kicad_sch"
+			(at 152.4 75.5146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{Current_Preset_Values}" input
+			(at 194.31 59.69 0)
+			(uuid "adeb8c05-26ab-4810-a06a-79e9b24b4ce1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{Current_Values}" input
+			(at 194.31 68.58 0)
+			(uuid "9756ff0a-8140-44b9-907e-877c2015a5c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 110.49 140.97)
+		(size 43.18 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ce63845f-78a9-4b86-8b6d-67e29486c18f")
+		(property "Sheetname" "Sources_17_to_20"
+			(at 110.49 140.2584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sources_17_to_20.kicad_sch"
+			(at 110.49 164.4146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{Current_Preset_Values}" input
+			(at 110.49 148.59 180)
+			(uuid "24149d56-030a-45c0-a1f2-d3241df8ff5b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{Current_Values}" input
+			(at 110.49 156.21 180)
+			(uuid "12c52288-42f4-437d-ad76-1e102e331267")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 76.2 96.52)
+		(size 39.37 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d83d1cd1-0a39-4fae-a8db-8ea4f2ffbf2b")
+		(property "Sheetname" "Sources_9_to_12"
+			(at 76.2 95.8084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sources_9_to_12.kicad_sch"
+			(at 76.2 119.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{Current_Preset_Values}" input
+			(at 76.2 105.41 180)
+			(uuid "1aa5ff36-49c1-4361-aaf2-2504c013f421")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{Current_Values}" input
+			(at 76.2 113.03 180)
+			(uuid "a714dd22-028b-4c64-94c1-97d47720d084")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47"
+					(page "8")
 				)
 			)
 		)
