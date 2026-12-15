@@ -451,6 +451,196 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_Small"
 			(pin_numbers
 				(hide yes)
@@ -3743,6 +3933,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "MCU"
 		(exclude_from_sim no)
@@ -3945,7 +4250,7 @@
 		(uuid "fb4ed011-c70f-4fa4-a4ed-f78407621889")
 	)
 	(bus_entry
-		(at 49.53 130.81)
+		(at 48.26 116.84)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -3972,7 +4277,7 @@
 		(uuid "28404994-328f-4413-a34d-90caeb327794")
 	)
 	(bus_entry
-		(at 59.69 151.13)
+		(at 53.34 124.46)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -4017,7 +4322,7 @@
 		(uuid "3782a22c-48ad-4beb-a477-be4d0b665894")
 	)
 	(bus_entry
-		(at 49.53 119.38)
+		(at 48.26 105.41)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -4026,7 +4331,7 @@
 		(uuid "42e67ab8-9bd8-4da2-b39e-469dbb909510")
 	)
 	(bus_entry
-		(at 49.53 123.19)
+		(at 48.26 109.22)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -4035,7 +4340,7 @@
 		(uuid "4f0605db-c1d9-4f48-8b24-1f39cafee643")
 	)
 	(bus_entry
-		(at 49.53 127)
+		(at 48.26 113.03)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -4098,7 +4403,7 @@
 		(uuid "8be298e7-87d7-4b3f-b220-f0689a690fe8")
 	)
 	(bus_entry
-		(at 59.69 156.21)
+		(at 53.34 129.54)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -4238,6 +4543,16 @@
 	)
 	(wire
 		(pts
+			(xy 44.45 162.56) (xy 44.45 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "081a6770-a162-4233-80b8-47f997d87eb3")
+	)
+	(wire
+		(pts
 			(xy 139.7 147.32) (xy 173.99 147.32)
 		)
 		(stroke
@@ -4265,6 +4580,16 @@
 			(type default)
 		)
 		(uuid "0d000433-8d88-484c-8b48-7856a6e69878")
+	)
+	(wire
+		(pts
+			(xy 53.34 154.94) (xy 57.15 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ee3ddb2-1ae5-43b2-929f-049d35d36ff2")
 	)
 	(wire
 		(pts
@@ -4308,7 +4633,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 120.65) (xy 54.61 120.65)
+			(xy 50.8 106.68) (xy 53.34 106.68)
 		)
 		(stroke
 			(width 0)
@@ -4355,6 +4680,16 @@
 			(type default)
 		)
 		(uuid "1ed4d8b9-223c-4908-982f-523aca7c9499")
+	)
+	(wire
+		(pts
+			(xy 62.23 184.15) (xy 66.04 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f442ed2-59d5-4969-b2ed-282d6892ab79")
 	)
 	(wire
 		(pts
@@ -4448,6 +4783,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 173.99) (xy 57.15 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31502de2-93e0-4e50-bc8f-f4d6403dfc5c")
+	)
+	(wire
+		(pts
 			(xy 96.52 111.76) (xy 104.14 111.76)
 		)
 		(stroke
@@ -4516,9 +4861,19 @@
 		)
 		(uuid "3d266dd2-d308-4160-a790-805314f9490f")
 	)
+	(wire
+		(pts
+			(xy 62.23 173.99) (xy 66.04 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4884313e-7c61-4e0a-841a-7feeb03af335")
+	)
 	(bus
 		(pts
-			(xy 49.53 127) (xy 49.53 130.81)
+			(xy 48.26 113.03) (xy 48.26 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4528,7 +4883,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 128.27) (xy 54.61 128.27)
+			(xy 50.8 114.3) (xy 53.34 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4588,6 +4943,26 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 163.83) (xy 57.15 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51082277-8604-40c2-975d-22838a1b9ca0")
+	)
+	(wire
+		(pts
+			(xy 45.72 154.94) (xy 44.45 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51f619a0-6418-4756-8b7d-ad40ad89b85d")
+	)
+	(wire
+		(pts
 			(xy 227.33 128.27) (xy 229.87 128.27)
 		)
 		(stroke
@@ -4638,7 +5013,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 151.13) (xy 62.23 151.13)
+			(xy 53.34 124.46) (xy 55.88 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4665,6 +5040,16 @@
 			(type default)
 		)
 		(uuid "5e0dafe1-ee50-4eae-b229-eb7198c1b651")
+	)
+	(wire
+		(pts
+			(xy 62.23 163.83) (xy 66.04 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "630a61f4-3a71-4eca-bb8e-0fe6b10dfe84")
 	)
 	(wire
 		(pts
@@ -4728,7 +5113,17 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 116.84) (xy 54.61 116.84)
+			(xy 53.34 184.15) (xy 57.15 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "767854e2-3bdb-4096-b360-96916ebf8d55")
+	)
+	(wire
+		(pts
+			(xy 50.8 102.87) (xy 53.34 102.87)
 		)
 		(stroke
 			(width 0)
@@ -4778,7 +5173,7 @@
 	)
 	(bus
 		(pts
-			(xy 49.53 119.38) (xy 49.53 123.19)
+			(xy 48.26 105.41) (xy 48.26 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4858,7 +5253,7 @@
 	)
 	(bus
 		(pts
-			(xy 46.99 130.81) (xy 49.53 130.81)
+			(xy 45.72 116.84) (xy 48.26 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4885,6 +5280,16 @@
 			(type default)
 		)
 		(uuid "8f16cf23-9a48-44e4-b906-4856a5092a79")
+	)
+	(wire
+		(pts
+			(xy 45.72 163.83) (xy 44.45 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9024a2f9-e9e3-4dbc-b69b-60251d79a356")
 	)
 	(wire
 		(pts
@@ -4928,13 +5333,33 @@
 	)
 	(bus
 		(pts
-			(xy 57.15 161.29) (xy 53.34 161.29)
+			(xy 50.8 134.62) (xy 46.99 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9845313f-0e21-4b03-bc70-ca87eee3f49f")
+	)
+	(wire
+		(pts
+			(xy 45.72 182.88) (xy 45.72 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9afbd0b1-fa52-4feb-9936-c40089ec83ef")
+	)
+	(wire
+		(pts
+			(xy 62.23 154.94) (xy 66.04 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b626136-9baf-4dff-899b-18c4fd7bce7d")
 	)
 	(wire
 		(pts
@@ -4978,6 +5403,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 172.72) (xy 45.72 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a048ba64-4834-4fd6-bb45-08bb197386fb")
+	)
+	(wire
+		(pts
 			(xy 168.91 34.29) (xy 168.91 35.56)
 		)
 		(stroke
@@ -5018,7 +5453,7 @@
 	)
 	(bus
 		(pts
-			(xy 49.53 123.19) (xy 49.53 127)
+			(xy 48.26 109.22) (xy 48.26 113.03)
 		)
 		(stroke
 			(width 0)
@@ -5118,7 +5553,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 156.21) (xy 62.23 156.21)
+			(xy 53.34 129.54) (xy 55.88 129.54)
 		)
 		(stroke
 			(width 0)
@@ -5168,7 +5603,7 @@
 	)
 	(bus
 		(pts
-			(xy 57.15 153.67) (xy 57.15 161.29)
+			(xy 50.8 127) (xy 50.8 134.62)
 		)
 		(stroke
 			(width 0)
@@ -5248,7 +5683,17 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 124.46) (xy 54.61 124.46)
+			(xy 44.45 152.4) (xy 44.45 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3808b25-ec11-498d-8fd9-fe17ea5a1ccb")
+	)
+	(wire
+		(pts
+			(xy 50.8 110.49) (xy 53.34 110.49)
 		)
 		(stroke
 			(width 0)
@@ -5567,7 +6012,7 @@
 		(uuid "0961197e-4eb3-4201-867e-f854115d2b12")
 	)
 	(label "SWO"
-		(at 54.61 124.46 0)
+		(at 53.34 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5637,7 +6082,7 @@
 		(uuid "188ab64c-e5b5-4056-bf78-f47d7b72ffe6")
 	)
 	(label "SWDIO"
-		(at 54.61 116.84 0)
+		(at 53.34 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5776,6 +6221,16 @@
 		)
 		(uuid "53c12f50-f192-4afc-8b9b-725c64ad41b1")
 	)
+	(label "DEBUG_LED4"
+		(at 66.04 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "55fe969c-0fd0-41f0-9177-b52538a30399")
+	)
 	(label "Source_10_Current"
 		(at 170.18 83.82 180)
 		(effects
@@ -5817,7 +6272,7 @@
 		(uuid "5d480fee-8250-4ad3-b698-44a88960e47a")
 	)
 	(label "Preset_Current_2"
-		(at 62.23 156.21 0)
+		(at 55.88 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5825,6 +6280,16 @@
 			(justify left bottom)
 		)
 		(uuid "5e2b5ce9-0812-42c3-80f3-92f1062e2186")
+	)
+	(label "DEBUG_LED2"
+		(at 66.04 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5ff44bbc-f566-457f-89f9-22576db2f1d3")
 	)
 	(label "NRST"
 		(at 99.06 71.12 0)
@@ -5867,7 +6332,7 @@
 		(uuid "6b558905-2345-45b8-a2dd-847d607aaa73")
 	)
 	(label "NRST"
-		(at 54.61 128.27 0)
+		(at 53.34 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5875,6 +6340,16 @@
 			(justify left bottom)
 		)
 		(uuid "6b912643-c6b3-402c-926f-2b621bef4b2a")
+	)
+	(label "DEBUG_LED3"
+		(at 66.04 173.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6d4eec4d-e625-46c8-b399-3fff6b0e840c")
 	)
 	(label "Source_14_Current"
 		(at 144.78 111.76 0)
@@ -5976,6 +6451,16 @@
 		)
 		(uuid "a0ff7ca1-58d0-4769-bc0a-41000cda5552")
 	)
+	(label "DEBUG_LED1"
+		(at 66.04 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3a9e241-69a8-4f43-9a60-f049c36f34ce")
+	)
 	(label "Preset_Current_1"
 		(at 143.51 76.2 0)
 		(effects
@@ -6047,7 +6532,7 @@
 		(uuid "c2dd7623-daae-45f3-b124-ee794f3005e8")
 	)
 	(label "SWCLK"
-		(at 54.61 120.65 0)
+		(at 53.34 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6127,7 +6612,7 @@
 		(uuid "f2437164-5ebe-4036-95aa-1dd33319b9ee")
 	)
 	(label "Preset_Current_1"
-		(at 62.23 151.13 0)
+		(at 55.88 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6148,7 +6633,7 @@
 	)
 	(hierarchical_label "{Current_Preset_Values}"
 		(shape input)
-		(at 53.34 161.29 180)
+		(at 46.99 134.62 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6181,7 +6666,7 @@
 	)
 	(hierarchical_label "{ST-LINK}"
 		(shape input)
-		(at 46.99 130.81 180)
+		(at 45.72 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6211,6 +6696,84 @@
 			(justify left)
 		)
 		(uuid "e03427e0-14ae-42f2-a735-31d35522cb2b")
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 45.72 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "04098902-5f63-4a88-ba9f-fb14862b9562")
+		(property "Reference" "#PWR0130"
+			(at 45.72 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 45.72 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1581376-fbd7-44b6-8ce7-bbf5a9068f4c")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR0130")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -6692,6 +7255,342 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 45.72 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1209e347-9df1-48b7-b4cb-0cd7f0c29f35")
+		(property "Reference" "#PWR0129"
+			(at 45.72 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 45.72 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "970390f7-db02-47a6-a9de-3f4c30bb33ee")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR0129")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 59.69 163.83 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "13cf28dc-81cd-4baa-8424-c4c9afd4a994")
+		(property "Reference" "R11"
+			(at 59.69 159.385 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 59.69 161.925 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 59.69 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 59.69 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 59.69 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60b83859-3724-4259-a253-f563a652e40d")
+		)
+		(pin "2"
+			(uuid "0d89af03-9b7f-4931-821e-c5ab13ad820f")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 49.53 154.94 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1df6ea3a-62a9-4ed0-a087-079aa9b9a267")
+		(property "Reference" "D27"
+			(at 51.054 148.971 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 51.1175 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+			(at 49.53 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Wurth-Elektronik/150060AS75000?qs=sGAEpiMZZMvyj6n1w4pZDz9nvxQ%2FaIylZD%2FH%2F%252BnGuWT1TpDIi0D2Jw%3D%3D"
+			(at 49.53 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 49.53 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 49.53 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43ac4711-8643-4855-ab9f-23fdb450e38c")
+		)
+		(pin "2"
+			(uuid "1bcf011c-f459-472f-a846-cb6a7c720f85")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "D27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 229.87 35.56 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "21404d03-3b97-40c5-9657-34e83e5adb5d")
+		(property "Reference" "#FLG07"
+			(at 231.775 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 233.68 35.5599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.87 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 229.87 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "24a945bf-f4f8-41ee-aa91-3981dc48f5ec")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#FLG07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "R_Small_1")
 		(lib_id "Device:R_Small")
 		(at 62.23 62.23 0)
@@ -6779,6 +7678,174 @@
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 49.53 184.15 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "258ba85c-1337-443a-8173-c1246c950f51")
+		(property "Reference" "D30"
+			(at 51.1175 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 51.1175 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+			(at 49.53 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Wurth-Elektronik/150060AS75000?qs=sGAEpiMZZMvyj6n1w4pZDz9nvxQ%2FaIylZD%2FH%2F%252BnGuWT1TpDIi0D2Jw%3D%3D"
+			(at 49.53 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 49.53 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 49.53 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6f283d4-4f57-4183-9370-efd904a63828")
+		)
+		(pin "2"
+			(uuid "90972d61-9e42-497e-818f-f294d878222b")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "D30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 44.45 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2dd6e1a0-955d-41b1-a068-ec1a686eee45")
+		(property "Reference" "#PWR0128"
+			(at 44.45 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 44.45 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 44.45 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b5c79ce3-b0c8-4491-b53e-17e59ed67d41")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
@@ -7804,6 +8871,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 49.53 163.83 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "76ac5558-48a1-4f86-95d8-b60f1f8193dd")
+		(property "Reference" "D28"
+			(at 51.1175 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 51.1175 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+			(at 49.53 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Wurth-Elektronik/150060AS75000?qs=sGAEpiMZZMvyj6n1w4pZDz9nvxQ%2FaIylZD%2FH%2F%252BnGuWT1TpDIi0D2Jw%3D%3D"
+			(at 49.53 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 49.53 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 49.53 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92eb08aa-1452-4d79-806f-ec0662ca80c9")
+		)
+		(pin "2"
+			(uuid "d7f31fe5-0fca-479c-84c6-af904a27049b")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "D28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 184.15 124.46 0)
 		(unit 1)
@@ -7876,6 +9033,84 @@
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
 					(reference "#PWR051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 44.45 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ccea6f1-51cd-4b33-9673-6f75c46e014e")
+		(property "Reference" "#PWR0127"
+			(at 44.45 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 44.45 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 44.45 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72feabb8-aafc-46dc-8c02-7124e3b0217e")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
@@ -7974,6 +9209,95 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 59.69 154.94 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "949039af-f5ff-40da-a089-fc729366ffab")
+		(property "Reference" "R10"
+			(at 59.69 150.495 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 59.69 153.162 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 59.69 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 59.69 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 59.69 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3516962-66e5-4c2a-9e7e-e6ee35531ffc")
+		)
+		(pin "2"
+			(uuid "a84be83b-ee8a-4523-a28c-b1b67edfa29e")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 254 66.04 0)
 		(unit 1)
@@ -8046,6 +9370,96 @@
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
 					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 59.69 173.99 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9df517eb-cfcc-45ec-92c6-d1f31d422641")
+		(property "Reference" "R12"
+			(at 59.69 169.545 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 59.69 172.085 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 59.69 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 59.69 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 59.69 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d68d783-93d0-405e-b789-e12a1cb5eb07")
+		)
+		(pin "2"
+			(uuid "eaea4b75-89d3-4a73-972e-f3420261c30f")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -8830,6 +10244,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 49.53 173.99 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e526cfc3-f752-4f2b-98df-52501247ef46")
+		(property "Reference" "D29"
+			(at 51.1175 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 51.1175 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+			(at 49.53 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.pl/ProductDetail/Wurth-Elektronik/150060AS75000?qs=sGAEpiMZZMvyj6n1w4pZDz9nvxQ%2FaIylZD%2FH%2F%252BnGuWT1TpDIi0D2Jw%3D%3D"
+			(at 49.53 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 49.53 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 49.53 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "88e500cc-40ae-4746-a348-982549e6a0cb")
+		)
+		(pin "2"
+			(uuid "2629ed21-b0dd-4234-8e85-2b2fb66c67f5")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "D29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3VA")
 		(at 129.54 54.61 0)
 		(unit 1)
@@ -8902,6 +10406,96 @@
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
 					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 59.69 184.15 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e99fadca-3134-405f-8b91-122c7349012b")
+		(property "Reference" "R13"
+			(at 59.69 179.705 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 59.69 182.245 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 59.69 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 59.69 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "."
+			(at 59.69 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e63cbdb7-da44-4cee-97dd-b52f53afb345")
+		)
+		(pin "2"
+			(uuid "516c2546-4d0b-4667-a264-10c481801e20")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/8cd4f3ef-3a98-4f31-809d-057605df5c61"
+					(reference "R13")
 					(unit 1)
 				)
 			)
