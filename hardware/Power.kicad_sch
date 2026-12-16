@@ -9519,7 +9519,7 @@
 				)
 			)
 		)
-		(property "Value" "43k"
+		(property "Value" "100k"
 			(at 140.7414 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9540,7 +9540,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.pl/datasheet/3/1099/1/SEI-RNCF.pdf"
 			(at 135.89 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9573,7 +9573,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RT0603DRD07510KL"
+		(property "Manufacturer_Part_Number" "RNCF0603DTE100K"
 			(at 135.89 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9595,7 +9595,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RT0603DRD07510KL"
+		(property "Mouser Part Number" "708-RNCF0603DTE100K"
 			(at 135.89 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9606,7 +9606,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/YAGEO/RT0603DRD07510KL?qs=sGAEpiMZZMvdGkrng054ty4ODOmm8zHWC2NtN%2FxoXMDt5RcWrhCwTg%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/en/ProductDetail/SEI-Stackpole/RNCF0603DTE100K?qs=sGAEpiMZZMvdGkrng054tzrpBd13L%252B8i%252BVVBF9F%252BDQ6EC28mSuAA9g%3D%3D"
 			(at 135.89 96.52 0)
 			(hide yes)
 			(show_name no)
