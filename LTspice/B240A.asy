@@ -1,0 +1,19 @@
+Version 4
+SymbolType BLOCK
+LINE Normal -32 24 -32 -24
+LINE Normal -32 24 -32 24
+LINE Normal 32 0 -32 24
+LINE Normal 32 0 32 0
+LINE Normal -32 -24 32 0
+LINE Normal 32 -24 32 25
+WINDOW 0 0 -24 Bottom 2
+WINDOW 3 0 24 Top 2
+SYMATTR Value B240A
+SYMATTR Prefix X
+SYMATTR ModelFile .\AL8843Q.LIB
+PIN -32 0 LEFT 8
+PINATTR PinName A
+PINATTR SpiceOrder 1
+PIN 32 0 RIGHT 8
+PINATTR PinName B
+PINATTR SpiceOrder 2

@@ -167,14 +167,14 @@
 	(footprint "MountingHole:MountingHole_3mm_Pad_Via"
 		(layer "F.Cu")
 		(uuid "578773fc-b43e-4909-9c01-16b9a62a23ea")
-		(at 141.75 48)
+		(at 182.5 47.25)
 		(descr "Mounting Hole 3mm")
 		(tags "mounting hole 3mm")
 		(property "Reference" "REF**"
 			(at 0 -4 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "1147c580-9b6a-47a2-a7d7-d4e80371e76d")
+			(uuid "d9ac097b-327f-4923-812f-be403cf7c270")
 			(effects
 				(font
 					(size 1 1)
@@ -185,7 +185,7 @@
 		(property "Value" "MountingHole_3mm_Pad_Via"
 			(at 0 4 0)
 			(layer "F.Fab")
-			(uuid "c5dbd90f-3784-4232-9291-da0f544953f8")
+			(uuid "153d3598-e373-4ea8-aca2-82971fc104a2")
 			(effects
 				(font
 					(size 1 1)
@@ -197,7 +197,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b34828b3-d6c2-4350-964b-f58a4b000ae7")
+			(uuid "12c5d543-2aff-4435-82c5-3e1b0b62403b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -208,7 +208,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "64f7a2d2-19fc-4a6a-9336-2e8fe0f8fd12")
+			(uuid "3689a76a-b247-4b3a-9b50-9889caada6e6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -327,14 +327,14 @@
 	(footprint "MountingHole:MountingHole_3mm_Pad_Via"
 		(layer "F.Cu")
 		(uuid "838a4d0e-f261-4cfd-8acf-3ab0b87cb847")
-		(at 91.75 78)
+		(at 91 138.7)
 		(descr "Mounting Hole 3mm")
 		(tags "mounting hole 3mm")
 		(property "Reference" "REF**"
 			(at 0 -4 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "56ae9b8b-5be6-40ca-9924-86fd856ba466")
+			(uuid "a733b0c5-85af-4199-a174-74cc4fbd7df2")
 			(effects
 				(font
 					(size 1 1)
@@ -345,7 +345,7 @@
 		(property "Value" "MountingHole_3mm_Pad_Via"
 			(at 0 4 0)
 			(layer "F.Fab")
-			(uuid "4816f7f8-520b-4205-8bb1-68cdedf32545")
+			(uuid "0b1547bf-35ee-4185-ac97-ae59480247d5")
 			(effects
 				(font
 					(size 1 1)
@@ -357,7 +357,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bca4ae40-3ed6-4f0f-ab9c-537ed45f7c05")
+			(uuid "d7536107-455d-4b75-9a58-eed11090c8a3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -368,7 +368,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9b46979d-c1ca-4891-814f-25e7e348f51d")
+			(uuid "eb3078af-1f7b-487c-83fa-b18125b28c6e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -487,14 +487,14 @@
 	(footprint "MountingHole:MountingHole_3mm_Pad_Via"
 		(layer "F.Cu")
 		(uuid "a80e7363-ef7e-4d32-a6b5-9acef3f9558f")
-		(at 91.75 48)
+		(at 91 47.3)
 		(descr "Mounting Hole 3mm")
 		(tags "mounting hole 3mm")
 		(property "Reference" "REF**"
 			(at 0 -4 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "2f3afaf3-8a4d-4588-b8e0-2caf2feb2491")
+			(uuid "67ef3b8a-413f-45c3-977b-9e0dcdc8f4d8")
 			(effects
 				(font
 					(size 1 1)
@@ -505,7 +505,7 @@
 		(property "Value" "MountingHole_3mm_Pad_Via"
 			(at 0 4 0)
 			(layer "F.Fab")
-			(uuid "981fb80d-cfdd-400e-9e62-e51fa5e3b01f")
+			(uuid "88b31219-0697-4ab7-a2c9-ea3b0563ccea")
 			(effects
 				(font
 					(size 1 1)
@@ -517,7 +517,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2941c096-58bc-40ee-ad1c-f50dab08c23d")
+			(uuid "f24aaa42-159d-4c3b-aaaa-3d44196c8ff3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -528,7 +528,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bd8fc96d-b6a3-4083-8aa1-ae379f34e418")
+			(uuid "2e5e67d4-b08c-4eee-a7d8-5be16d1f2fd8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -647,14 +647,14 @@
 	(footprint "MountingHole:MountingHole_3mm_Pad_Via"
 		(layer "F.Cu")
 		(uuid "e7866623-3718-4832-b5f1-d18feddd6ec7")
-		(at 141.75 78)
+		(at 182.5 138.7)
 		(descr "Mounting Hole 3mm")
 		(tags "mounting hole 3mm")
 		(property "Reference" "REF**"
 			(at 0 -4 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ca2b76c3-0de0-4140-9f5c-ceb90fdb94fb")
+			(uuid "68abc0e9-5ad2-424a-8024-094a51fb099c")
 			(effects
 				(font
 					(size 1 1)
@@ -665,7 +665,7 @@
 		(property "Value" "MountingHole_3mm_Pad_Via"
 			(at 0 4 0)
 			(layer "F.Fab")
-			(uuid "8333cf52-1119-479e-a325-d9e0bd6112de")
+			(uuid "977de4e7-0451-4d5b-9347-4e0647b88604")
 			(effects
 				(font
 					(size 1 1)
@@ -677,7 +677,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "84b17c90-f472-4d12-9e6e-a102f1baff69")
+			(uuid "86a40687-0fd6-4b03-b4c2-e6555292873d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -688,7 +688,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6dace97d-b103-4e5b-ae15-a1830bc24ece")
+			(uuid "8136a7f4-8065-4416-aa1f-77cd7d25cbf0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -836,9 +836,9 @@
 		(uuid "50e7a8dd-5b81-42b0-bc4d-1c239393e377")
 	)
 	(gr_arc
-		(start 88.814214 143.064214)
-		(mid 87.354594 142.45962)
-		(end 86.75 141)
+		(start 88.814214 143.004594)
+		(mid 87.354594 142.4)
+		(end 86.75 140.94038)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -869,7 +869,7 @@
 	)
 	(gr_arc
 		(start 186.685786 140.985786)
-		(mid 186.1 142.4)
+		(mid 186.100004 142.400004)
 		(end 184.685786 142.985786)
 		(stroke
 			(width 0.1)
@@ -887,31 +887,6 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "7405ac2d-f94f-409f-a806-dbfe1795118f")
-	)
-	(gr_text "v${REVISION}"
-		(at 116.75 81 0)
-		(layer "F.SilkS")
-		(uuid "7aec6c76-b5f7-446f-9417-fb725641127b")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify bottom)
-		)
-	)
-	(gr_text "Template"
-		(at 116.75 79 0)
-		(layer "F.SilkS")
-		(uuid "5ba3910d-c4f2-472e-8687-e99a4b526b88")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify bottom)
-		)
 	)
 	(dimension
 		(type aligned)
@@ -986,10 +961,6 @@
 				)
 			)
 		)
-	)
-	(group ""
-		(uuid "423d4aa3-e0ae-4d5e-8b84-ecca8a4a8613")
-		(members "5ba3910d-c4f2-472e-8687-e99a4b526b88" "7aec6c76-b5f7-446f-9417-fb725641127b")
 	)
 	(embedded_fonts no)
 )

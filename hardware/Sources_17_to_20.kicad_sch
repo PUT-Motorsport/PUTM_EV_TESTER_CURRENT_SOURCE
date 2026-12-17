@@ -342,6 +342,147 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Value" "R_Small"
+				(at 1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_0_1"
+				(rectangle
+					(start -0.762 1.778)
+					(end 0.762 -1.778)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Diode:B340"
 			(pin_numbers
 				(hide yes)
@@ -1867,6 +2008,12 @@
 		(uuid "368551b9-8d54-4924-b084-9e8a1822ea4e")
 	)
 	(junction
+		(at 57.15 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "46ae4b8d-8b14-4203-8237-a875fa9c6ba3")
+	)
+	(junction
 		(at 81.28 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1987,6 +2134,12 @@
 		(uuid "b2548370-0538-4220-8d36-419d53fdaf9e")
 	)
 	(junction
+		(at 57.15 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b2bf7129-3ff3-4385-9dd1-43acd9829063")
+	)
+	(junction
 		(at 158.75 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1997,6 +2150,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b3eb3cd4-5c2f-4571-ab33-f5b9fc785ba0")
+	)
+	(junction
+		(at 57.15 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca9903a1-372c-41d7-b5ce-4cfa54bcaa05")
 	)
 	(junction
 		(at 52.07 119.38)
@@ -2045,6 +2204,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e40f1fe4-f242-409a-bc23-f5b1721e018b")
+	)
+	(junction
+		(at 57.15 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9a82795-4354-4689-b25e-c13b0da6e4c3")
 	)
 	(junction
 		(at 130.81 53.34)
@@ -2404,6 +2569,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 21.59) (xy 57.15 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dd324c4-64ed-444e-974a-e742d404063e")
+	)
+	(wire
+		(pts
 			(xy 158.75 186.69) (xy 165.1 186.69)
 		)
 		(stroke
@@ -2441,6 +2616,26 @@
 			(type default)
 		)
 		(uuid "32f79406-2986-4ed7-a59d-0d44a319d615")
+	)
+	(wire
+		(pts
+			(xy 57.15 119.38) (xy 62.23 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3433003a-704c-4885-bedc-9d5dd599e8c9")
+	)
+	(wire
+		(pts
+			(xy 140.97 67.31) (xy 140.97 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36de53e6-00f9-41e6-b4e6-65646f2ccafe")
 	)
 	(wire
 		(pts
@@ -2594,7 +2789,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 76.2) (xy 62.23 76.2)
+			(xy 52.07 76.2) (xy 57.15 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2704,6 +2899,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 67.31) (xy 140.97 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ff958f1-976a-409b-a8f7-a218f1c39510")
+	)
+	(wire
+		(pts
 			(xy 245.11 100.33) (xy 264.16 100.33)
 		)
 		(stroke
@@ -2741,6 +2946,16 @@
 			(type default)
 		)
 		(uuid "6381d186-0ed3-4df9-a312-d3723e8ef0e5")
+	)
+	(wire
+		(pts
+			(xy 57.15 110.49) (xy 57.15 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64f3510c-ada8-4ed3-879b-76b7f3c145b1")
 	)
 	(wire
 		(pts
@@ -2851,6 +3066,26 @@
 			(type default)
 		)
 		(uuid "71bb2ebf-00ca-433f-a631-e547ec128fd4")
+	)
+	(wire
+		(pts
+			(xy 120.65 21.59) (xy 142.24 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72769097-1a36-4fec-aad3-3f882b958a53")
+	)
+	(wire
+		(pts
+			(xy 57.15 67.31) (xy 57.15 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73bf437c-4b01-446c-80c0-c71246322163")
 	)
 	(wire
 		(pts
@@ -2974,6 +3209,26 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 76.2) (xy 62.23 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89f8d276-9d99-40e6-ab7d-108df83a35eb")
+	)
+	(wire
+		(pts
+			(xy 142.24 110.49) (xy 142.24 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a410e7e-9351-45ee-b9e1-49862cd39f3a")
+	)
+	(wire
+		(pts
 			(xy 165.1 53.34) (xy 165.1 45.72)
 		)
 		(stroke
@@ -3024,6 +3279,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 21.59) (xy 142.24 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "966ebc3a-50ec-4f7f-80c4-9ad53d1916a8")
+	)
+	(wire
+		(pts
 			(xy 96.52 134.62) (xy 96.52 137.16)
 		)
 		(stroke
@@ -3051,6 +3316,26 @@
 			(type default)
 		)
 		(uuid "98686cbc-eda3-4bd1-a4a0-26b9c9f1a273")
+	)
+	(wire
+		(pts
+			(xy 57.15 162.56) (xy 62.23 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e208c12-13d8-4ebc-a2cc-c34ce5a584bc")
+	)
+	(wire
+		(pts
+			(xy 57.15 30.48) (xy 62.23 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e2fb6c6-d7f0-4945-87ee-78a1394b1f1a")
 	)
 	(wire
 		(pts
@@ -3094,6 +3379,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 67.31) (xy 57.15 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6cab8e4-3e7d-4388-b2eb-1c738ef854e8")
+	)
+	(wire
+		(pts
 			(xy 92.71 186.69) (xy 130.81 186.69)
 		)
 		(stroke
@@ -3124,13 +3419,23 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 162.56) (xy 62.23 162.56)
+			(xy 52.07 162.56) (xy 57.15 162.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "accc59af-0b29-4c6b-9ace-58b11a6e5582")
+	)
+	(wire
+		(pts
+			(xy 115.57 153.67) (xy 57.15 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afe5691f-1d37-4bc5-a3f6-eb620a4bfeda")
 	)
 	(wire
 		(pts
@@ -3184,6 +3489,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 110.49) (xy 57.15 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b95c5301-620e-44cf-8647-601d2dc21128")
+	)
+	(wire
+		(pts
 			(xy 245.11 107.95) (xy 274.32 107.95)
 		)
 		(stroke
@@ -3231,6 +3546,16 @@
 			(type default)
 		)
 		(uuid "c069652d-0533-4847-a52b-9b6759dc1634")
+	)
+	(wire
+		(pts
+			(xy 57.15 153.67) (xy 57.15 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0c2f40b-3da6-4cfe-b980-225568e40636")
 	)
 	(wire
 		(pts
@@ -3304,7 +3629,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 30.48) (xy 62.23 30.48)
+			(xy 52.07 30.48) (xy 57.15 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3324,13 +3649,23 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 119.38) (xy 62.23 119.38)
+			(xy 52.07 119.38) (xy 57.15 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "cfb6e378-a668-4c87-9f1a-e4ed8bdc666f")
+	)
+	(wire
+		(pts
+			(xy 115.57 21.59) (xy 57.15 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d03af880-78a1-4ca5-bbb4-4cc77b6215fa")
 	)
 	(wire
 		(pts
@@ -3544,6 +3879,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 153.67) (xy 142.24 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e60fd1b4-fe1a-43c0-84b0-cde444a717ad")
+	)
+	(wire
+		(pts
 			(xy 142.24 177.8) (xy 142.24 186.69)
 		)
 		(stroke
@@ -3551,6 +3896,16 @@
 			(type default)
 		)
 		(uuid "e7f1adcd-86d5-47b4-81b9-fca8bdd2816b")
+	)
+	(wire
+		(pts
+			(xy 120.65 110.49) (xy 142.24 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea1f8ab9-47f0-470e-a7a0-18d17bd10ff0")
 	)
 	(wire
 		(pts
@@ -3611,6 +3966,16 @@
 			(type default)
 		)
 		(uuid "f2c4d768-f784-4be1-a95c-2162f2f00b68")
+	)
+	(wire
+		(pts
+			(xy 120.65 153.67) (xy 142.24 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f372c911-0039-4e44-af2e-61ff1ac09b7b")
 	)
 	(wire
 		(pts
@@ -5525,6 +5890,210 @@
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/ce63845f-78a9-4b86-8b6d-67e29486c18f"
 					(reference "C99")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 118.11 153.67 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "314bb386-3bc4-4cd7-98ec-866092fea39a")
+		(property "Reference" "R35"
+			(at 118.11 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "50m"
+			(at 118.11 151.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 118.11 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.pl/datasheet/3/132/1/res_kdv.pdf"
+			(at 118.11 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 118.11 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser part number" "588-KDV12FR050ET"
+			(at 118.11 153.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser price / stock" "https://www.mouser.pl/en/ProductDetail/Ohmite/KDV12FR050ET?qs=sGAEpiMZZMvdGkrng054t7z4BkURc4LzmpK4I%2F1fA6sd%252BLs1VUJHng%3D%3D"
+			(at 118.11 153.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a0139923-8c0d-4637-bd76-d203544dd129")
+		)
+		(pin "2"
+			(uuid "65d9c74d-6623-4939-abce-409c1af27895")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/ce63845f-78a9-4b86-8b6d-67e29486c18f"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 118.11 67.31 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3f5d7226-f329-4f15-829d-27e14a1faa07")
+		(property "Reference" "R33"
+			(at 118.11 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "50m"
+			(at 118.11 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 118.11 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.pl/datasheet/3/132/1/res_kdv.pdf"
+			(at 118.11 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 118.11 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser part number" "588-KDV12FR050ET"
+			(at 118.11 67.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser price / stock" "https://www.mouser.pl/en/ProductDetail/Ohmite/KDV12FR050ET?qs=sGAEpiMZZMvdGkrng054t7z4BkURc4LzmpK4I%2F1fA6sd%252BLs1VUJHng%3D%3D"
+			(at 118.11 67.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f67fb857-0a9a-47cf-ae22-b8678159065c")
+		)
+		(pin "2"
+			(uuid "d134b7bb-4271-4aa4-b9b4-4778e47c0d48")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/ce63845f-78a9-4b86-8b6d-67e29486c18f"
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -8424,6 +8993,108 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 118.11 21.59 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac4136f2-25ff-480a-b082-178346fdb319")
+		(property "Reference" "R32"
+			(at 118.11 16.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "50m"
+			(at 118.11 19.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 118.11 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.pl/datasheet/3/132/1/res_kdv.pdf"
+			(at 118.11 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 118.11 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser part number" "588-KDV12FR050ET"
+			(at 118.11 21.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser price / stock" "https://www.mouser.pl/en/ProductDetail/Ohmite/KDV12FR050ET?qs=sGAEpiMZZMvdGkrng054t7z4BkURc4LzmpK4I%2F1fA6sd%252BLs1VUJHng%3D%3D"
+			(at 118.11 21.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "01357ebc-68e8-49b3-8af9-7d1a10c893b4")
+		)
+		(pin "2"
+			(uuid "33ac30d2-84e2-4554-9eb5-21d992b9c83a")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/ce63845f-78a9-4b86-8b6d-67e29486c18f"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+24V")
 		(at 167.64 119.38 270)
 		(unit 1)
@@ -9511,6 +10182,108 @@
 			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/ce63845f-78a9-4b86-8b6d-67e29486c18f"
 					(reference "C98")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 118.11 110.49 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f81d4411-38d2-4387-8425-9e2dbecd854f")
+		(property "Reference" "R34"
+			(at 118.11 105.41 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "50m"
+			(at 118.11 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 118.11 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.pl/datasheet/3/132/1/res_kdv.pdf"
+			(at 118.11 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 118.11 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser part number" "588-KDV12FR050ET"
+			(at 118.11 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser price / stock" "https://www.mouser.pl/en/ProductDetail/Ohmite/KDV12FR050ET?qs=sGAEpiMZZMvdGkrng054t7z4BkURc4LzmpK4I%2F1fA6sd%252BLs1VUJHng%3D%3D"
+			(at 118.11 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f9f143d-9d30-407c-925a-9d6315207650")
+		)
+		(pin "2"
+			(uuid "3cf180a2-0919-451f-8cb2-c74c5fb791f7")
+		)
+		(instances
+			(project "PUTM_EV_TESTER_CURRENT_SOURCE"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/cf7b52a6-2ecf-4566-bc0b-f628322d8d47/ce63845f-78a9-4b86-8b6d-67e29486c18f"
+					(reference "R34")
 					(unit 1)
 				)
 			)
