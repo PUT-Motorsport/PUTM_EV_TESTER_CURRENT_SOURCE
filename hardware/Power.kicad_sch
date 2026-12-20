@@ -9908,7 +9908,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5A"
+		(property "Value" "3A"
 			(at 118.11 28.194 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9918,7 +9918,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1812_4532Metric"
+		(property "Footprint" "Fuse:Fuse_2920_7451Metric_Pad2.10x5.45mm_HandSolder"
 			(at 123.19 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9930,7 +9930,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.pl/datasheet/2/87/eaton_pts1812_6_60_volt_dc_surface_mount_resettabl-1608747.pdf"
+		(property "Datasheet" "https://www.mouser.pl/datasheet/3/40/1/mf_lsmf.pdf"
 			(at 118.11 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -9952,7 +9952,7 @@
 				)
 			)
 		)
-		(property "Component" "PTS181233V075"
+		(property "Component" "MF-LSMF300/16X-2"
 			(at 118.11 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -9963,8 +9963,19 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "504-PTS181233V075"
+		(property "Mouser Part Number" "652-MF-LSMF300/16X-2"
 			(at 118.11 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser price / stock" "https://www.mouser.pl/en/ProductDetail/Bourns/MF-LSMF300-16X-2?qs=Li%252BoUPsLEnt42vrpHMXiJA%3D%3D"
+			(at 118.11 30.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
