@@ -4265,7 +4265,7 @@
 		)
 		(uuid "ffb207f8-19e5-4ea0-a176-784cef918697")
 	)
-	(label "Load_9_Current+"
+	(label "Load_10_Current+"
 		(at 214.63 97.79 180)
 		(effects
 			(font
@@ -4315,7 +4315,7 @@
 		)
 		(uuid "1339d96f-e7f5-4e2d-88b8-aac8f485ed5f")
 	)
-	(label "Source_9_Current"
+	(label "Source_10_Current"
 		(at 214.63 92.71 180)
 		(effects
 			(font
@@ -4365,7 +4365,7 @@
 		)
 		(uuid "4f402a07-c120-4161-92bf-2087011f34fa")
 	)
-	(label "Load_9_Current-"
+	(label "Load_10_Current-"
 		(at 214.63 95.25 180)
 		(effects
 			(font
@@ -4385,7 +4385,7 @@
 		)
 		(uuid "66765379-2c14-4647-9707-386a5f638326")
 	)
-	(label "Source_10_Current"
+	(label "Source_9_Current"
 		(at 213.36 107.95 180)
 		(effects
 			(font
@@ -4445,7 +4445,7 @@
 		)
 		(uuid "cf9d660f-fd16-48f6-865d-7a7af4132fa3")
 	)
-	(label "Load_10_Current-"
+	(label "Load_9_Current-"
 		(at 214.63 105.41 180)
 		(effects
 			(font
@@ -4495,7 +4495,7 @@
 		)
 		(uuid "f50b4b05-5408-4517-bbbd-d3e45abff553")
 	)
-	(label "Load_10_Current+"
+	(label "Load_9_Current+"
 		(at 214.63 102.87 180)
 		(effects
 			(font
@@ -6495,7 +6495,7 @@
 			)
 		)
 		(property "Value" "PMEG60T20ELPX"
-			(at 138.43 81.28 0)
+			(at 139.192 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9631,7 +9631,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x02_P4.8mm_D0.9mm_OD2.3mm"
 			(at 67.31 40.64 0)
 			(hide yes)
 			(show_name no)

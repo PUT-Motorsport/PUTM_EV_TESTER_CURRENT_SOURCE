@@ -4325,16 +4325,6 @@
 		)
 		(uuid "4de778c6-bedb-4438-9735-c40062bf435c")
 	)
-	(label "Load_5_Voltage-"
-		(at 54.61 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5205e250-336f-40ba-8e99-c442d8c7a0fe")
-	)
 	(label "Load_8_Current-"
 		(at 245.11 92.71 0)
 		(effects
@@ -10437,7 +10427,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x02_P4.8mm_D0.9mm_OD2.3mm"
 			(at 67.31 38.1 0)
 			(hide yes)
 			(show_name no)
